@@ -642,6 +642,7 @@
           <button class="filter-btn" data-preset="white" onclick="setPreset('white')">白 (神記事: 高関心×共感×事実)</button>
           <button class="filter-btn" data-preset="magenta" onclick="setPreset('magenta')">マゼンタ (刺激的異論: 高関心×異論)</button>
           <button class="filter-btn" data-preset="cyan" onclick="setPreset('cyan')">シアン (未知の事実: 低関心×事実)</button>
+          <button class="filter-btn" data-preset="expand" onclick="setPreset('expand')">🧭 視野拡張 (未知×逆視点)</button>
         </div>
         <div style="font-size:0.8rem; color:var(--text-sub);" id="articleCount">読み込み中...</div>
       </div>
@@ -711,8 +712,8 @@
     let currentFactFilter = 0;
     let selectedId = null;
     let activePreset = 'all';
-    const PRESET_ORDER = ['all', 'white', 'magenta', 'cyan'];
-    let scrollPositions = { all: 0, white: 0, magenta: 0, cyan: 0 };
+    const PRESET_ORDER = ['all', 'white', 'magenta', 'cyan', 'expand'];
+    let scrollPositions = { all: 0, white: 0, magenta: 0, cyan: 0, expand: 0 };
 
     function isMobileLayout() {
       return window.innerWidth <= 900;
@@ -735,15 +736,23 @@
       }
     }
 
-    // 読了ログ & リアクションの管理 (localStorage)
+    // 読了ログ & リアクション & カテゴリ傾向の管理 (localStorage)
     let readingHistory = [];
     let userReactions = {};
+    let categoryCounts = {};
     try {
       readingHistory = JSON.parse(localStorage.getItem('newsprism_reading_log') || '[]');
       userReactions = JSON.parse(localStorage.getItem('newsprism_reactions') || '{}');
+      categoryCounts = JSON.parse(localStorage.getItem('newsprism_category_counts') || '{}');
     } catch (e) {
       readingHistory = [];
       userReactions = {};
+      categoryCounts = {};
+    }
+
+    function extractCategory(source) {
+      if (!source) return 'その他';
+      return source.includes(' / ') ? source.split(' / ').pop().trim() : source.trim();
     }
 
     // リアクション保存
@@ -771,12 +780,22 @@
       return (yiq >= 145) ? '#0f172a' : '#ffffff';
     }
 
-    // 記事読了の記録
+    // 記事読了の記録（カテゴリ傾向も学習）
     function recordArticleRead(item) {
+      const cat = extractCategory(item.source);
+      const alreadyRead = readingHistory.some(h => h.id === item.id);
+      if (!alreadyRead) {
+        categoryCounts[cat] = (categoryCounts[cat] || 0) + 1;
+        try {
+          localStorage.setItem('newsprism_category_counts', JSON.stringify(categoryCounts));
+        } catch (e) {}
+      }
+
       readingHistory = readingHistory.filter(h => h.id !== item.id);
       readingHistory.unshift({
         id: item.id,
         title: item.title,
+        category: cat,
         r: item.r,
         g: item.g,
         b: item.b,
@@ -787,6 +806,75 @@
         localStorage.setItem('newsprism_reading_log', JSON.stringify(readingHistory));
       } catch (e) {}
       updateUserBalance();
+    }
+
+    // ユーザーの現在の興味・思想プロファイル算出
+    function getUserProfile() {
+      const count = readingHistory.length;
+      let totalR = 0, totalG = 0, totalB = 0;
+      readingHistory.forEach(d => {
+        totalR += d.r; totalG += d.g; totalB += d.b;
+      });
+      const avgR = count > 0 ? totalR / count : 150;
+      const avgG = count > 0 ? totalG / count : 150;
+      const avgB = count > 0 ? totalB / count : 150;
+      const totalCatReads = Object.values(categoryCounts).reduce((a, b) => a + b, 0);
+      return { count, avgR, avgG, avgB, categoryCounts, totalCatReads };
+    }
+
+    // 「未知・逆視点」視野拡張スコア算出
+    let currentExpansionMap = new Map();
+    function computeExpansionRecommendations(articles) {
+      currentExpansionMap = new Map();
+      if (!articles || articles.length === 0) return;
+
+      const profile = getUserProfile();
+      const maxCat = Math.max(1, ...Object.values(profile.categoryCounts));
+
+      const scored = articles.map(item => {
+        const isFactQualified = (item.b >= 120 || item.is_constructive);
+        const cat = extractCategory(item.source);
+        const catRead = profile.categoryCounts[cat] || 0;
+        const isRead = readingHistory.some(h => h.id === item.id);
+
+        // 1. 未知度（普段読まないジャンル＋一般関心度Rが低い）
+        const catNovelty = profile.totalCatReads > 0 ? ((maxCat - catRead) / maxCat) * 45 : 20;
+        const lowInterestBonus = ((255 - item.r) / 255) * 35;
+
+        // 2. 逆視点距離（平均G・Rからの乖離＋良質異論）
+        const gDiff = Math.abs(item.g - profile.avgG);
+        const rDiff = Math.abs(item.r - profile.avgR);
+        const reverseIdeologyBonus = (gDiff / 255) * 45 + (rDiff / 255) * 20;
+        const constructiveBonus = item.is_constructive ? 20 : 0;
+
+        // 3. 事実担保ボーナス＆既読ペナルティ
+        const factBonus = (item.b / 255) * 15;
+        const readPenalty = isRead ? -100 : 0;
+
+        const score = isFactQualified
+          ? (catNovelty + lowInterestBonus + reverseIdeologyBonus + constructiveBonus + factBonus + readPenalty)
+          : -999;
+
+        const reasons = [];
+        if (profile.totalCatReads > 0 && catRead === 0) reasons.push('🆕 未開拓ジャンル');
+        else if (profile.totalCatReads > 0 && catRead < maxCat * 0.5) reasons.push('🆕 少読ジャンル');
+        if (gDiff >= 50 || item.is_constructive) reasons.push('🔄 逆視点・異論');
+        if (item.r <= 145) reasons.push('🔭 低関心・穴場');
+        if (reasons.length === 0 && isFactQualified) reasons.push('💎 良質ファクト');
+
+        return { id: item.id, score, isFactQualified, reasons: reasons.slice(0, 2) };
+      });
+
+      scored.sort((a, b) => b.score - a.score);
+      const limit = Math.min(14, Math.max(6, Math.ceil(articles.length * 0.35)));
+      scored.forEach((entry, idx) => {
+        const isRecommended = entry.isFactQualified && entry.score > 0 && idx < limit;
+        currentExpansionMap.set(entry.id, {
+          isRecommended,
+          score: entry.score,
+          reasons: entry.reasons
+        });
+      });
     }
 
     // DOM要素
@@ -917,7 +1005,8 @@
     function loadDateData(dateStr, data) {
       currentNewsData = data;
       selectedId = null;
-      scrollPositions = { all: 0, white: 0, magenta: 0, cyan: 0 };
+      scrollPositions = { all: 0, white: 0, magenta: 0, cyan: 0, expand: 0 };
+      computeExpansionRecommendations(currentNewsData);
       renderCards();
       drawScatter();
       updateUserBalance();
@@ -948,6 +1037,10 @@
       } else if (activePreset === 'cyan') {
         // シアン: 低関心 × 高事実
         return item.r <= 140 && item.b >= 140;
+      } else if (activePreset === 'expand') {
+        // 視野拡張: 未知ジャンル × 逆視点 × 事実担保
+        const info = currentExpansionMap.get(item.id);
+        return info ? info.isRecommended : false;
       }
       return true; // 'all'
     }
@@ -1025,10 +1118,19 @@
 
     // 記事リストのレンダリング
     function renderCards() {
+      computeExpansionRecommendations(currentNewsData);
       cardList.innerHTML = '';
       let visibleCount = 0;
 
-      currentNewsData.forEach(item => {
+      const displayList = activePreset === 'expand'
+        ? [...currentNewsData].sort((a, b) => {
+            const sa = currentExpansionMap.get(a.id)?.score ?? -999;
+            const sb = currentExpansionMap.get(b.id)?.score ?? -999;
+            return sb - sa;
+          })
+        : currentNewsData;
+
+      displayList.forEach(item => {
         const isVisible = isItemVisible(item);
         if (isVisible) visibleCount++;
 
@@ -1053,6 +1155,7 @@
           <div class="card-header-meta">
             <div class="badge-wrap">
               <span class="color-tag" style="background: rgb(${item.r}, ${item.g}, ${item.b}); color: ${contrastColor};">${colorTone}</span>
+              ${activePreset === 'expand' && currentExpansionMap.get(item.id)?.reasons?.length ? currentExpansionMap.get(item.id).reasons.map(r => `<span style="font-size:0.68rem; color:#38bdf8; background:rgba(56,189,248,0.12); border:1px solid rgba(56,189,248,0.45); padding:1px 6px; border-radius:3px;">${r}</span>`).join('') : ''}
               ${item.is_constructive ? '<span style="font-size:0.68rem; color:#f472b6; border:1px solid #f472b6; padding:1px 5px; border-radius:3px;">★ 良質異論</span>' : ''}
               ${isRead ? '<span style="font-size:0.7rem; color:#4ade80; background:rgba(74,222,128,0.15); padding:1px 6px; border-radius:3px;">✓ 読了</span>' : ''}
               ${reactionBadge}
