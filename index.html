@@ -282,6 +282,48 @@
     .card-list.slide-left {
       animation: slideFromLeft 0.24s cubic-bezier(0.22, 1, 0.36, 1);
     }
+    .survey-chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .survey-chip {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--card-border);
+      color: var(--text-sub);
+      padding: 6px 12px;
+      border-radius: 16px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.18s;
+      user-select: none;
+    }
+    .survey-chip.active {
+      background: rgba(99, 102, 241, 0.25);
+      border-color: #818cf8;
+      color: #ffffff;
+      font-weight: 600;
+    }
+    .survey-slider-row {
+      margin-top: 12px;
+      padding: 10px 12px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+    }
+    .survey-slider-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.74rem;
+      color: var(--text-sub);
+      margin-bottom: 6px;
+      gap: 8px;
+    }
+    .survey-slider-row input[type="range"] {
+      width: 100%;
+      accent-color: #818cf8;
+    }
     .swipe-hint {
       display: none;
       font-size: 0.72rem;
@@ -600,6 +642,7 @@
       <span>摂取バランス:</span>
       <div class="balance-orb" id="userBalanceOrb"></div>
       <span id="balanceText" style="color:#fcd34d;">計算中...</span>
+      <button class="share-btn" onclick="openSurveyModal()" title="趣味趣向・価値観アンケートを回答して視野拡張を最適化">📝 趣向診断</button>
       <button class="share-btn" onclick="generateShareCard()" title="本日の摂取バランス画像を生成して共有">📤 シェア</button>
     </div>
   </header>
@@ -700,6 +743,60 @@
     </div>
   </div>
 
+  <!-- 趣味趣向・価値観アンケートモーダル -->
+  <div class="modal-overlay" id="surveyModal" onclick="if (event.target === this) closeSurveyModal();">
+    <div class="modal-box" style="max-width:560px;">
+      <div class="modal-header" style="margin-bottom:10px;">
+        <span class="color-tag" style="background:rgba(99,102,241,0.25); color:#c7d2fe; border:1px solid #818cf8;">🧭 視野拡張パーソナライズ</span>
+        <span style="font-size:0.78rem; color:var(--text-sub);">所要時間 約30秒</span>
+      </div>
+      <h2 style="font-size:1.15rem; margin-bottom:6px; color:#f8fafc;">趣味趣向・価値観アンケート</h2>
+      <p style="font-size:0.82rem; color:var(--text-sub); line-height:1.5; margin-bottom:14px;">
+        普段興味のある分野や価値観を登録すると、<strong>あえて未選択の分野や逆の視点のニュース</strong>を「🧭 視野拡張」タブで優先提案し、散布図上にあなたの現在地（⭐）を表示します。
+      </p>
+
+      <div style="margin-bottom:16px;">
+        <div style="font-size:0.82rem; font-weight:700; color:#e2e8f0;">Q1. 普段よく読む・関心があるジャンル（複数選択）</div>
+        <div class="survey-chip-group" id="surveyGenreChips">
+          <button type="button" class="survey-chip" data-genre="テクノロジー・科学" onclick="this.classList.toggle('active')">💻 テクノロジー・科学</button>
+          <button type="button" class="survey-chip" data-genre="経済・ビジネス" onclick="this.classList.toggle('active')">📈 経済・ビジネス</button>
+          <button type="button" class="survey-chip" data-genre="政治・社会" onclick="this.classList.toggle('active')">🏛️ 政治・社会</button>
+          <button type="button" class="survey-chip" data-genre="国際情勢" onclick="this.classList.toggle('active')">🌍 国際情勢</button>
+          <button type="button" class="survey-chip" data-genre="文化・エンタメ" onclick="this.classList.toggle('active')">🎬 文化・エンタメ</button>
+          <button type="button" class="survey-chip" data-genre="スポーツ" onclick="this.classList.toggle('active')">⚽ スポーツ</button>
+        </div>
+      </div>
+
+      <div>
+        <div style="font-size:0.82rem; font-weight:700; color:#e2e8f0; margin-bottom:4px;">Q2. あなたの価値観・スタンス（各スライダーで選択）</div>
+        <div class="survey-slider-row">
+          <div class="survey-slider-labels"><span>🛡️ 慎重・安全性・伝統重視</span><span>🚀 革新・スピード・規制緩和</span></div>
+          <input type="range" id="svInnovation" min="1" max="5" step="1" value="3">
+        </div>
+        <div class="survey-slider-row">
+          <div class="survey-slider-labels"><span>🤝 社会保障・再分配重視</span><span>💹 市場競争・経済成長重視</span></div>
+          <input type="range" id="svMarket" min="1" max="5" step="1" value="3">
+        </div>
+        <div class="survey-slider-row">
+          <div class="survey-slider-labels"><span>🏠 国内・生活密着視点</span><span>🌐 グローバル・地政学視点</span></div>
+          <input type="range" id="svGlobal" min="1" max="5" step="1" value="3">
+        </div>
+        <div class="survey-slider-row">
+          <div class="survey-slider-labels"><span>💖 現場の声・共感ストーリー派</span><span>📊 数値・データ・論理派</span></div>
+          <input type="range" id="svLogic" min="1" max="5" step="1" value="3">
+        </div>
+      </div>
+
+      <div class="modal-actions" style="margin-top:18px; justify-content:space-between;">
+        <button type="button" class="btn-close" onclick="resetSurvey()" style="background:rgba(239,68,68,0.12); border-color:rgba(239,68,68,0.35); color:#fca5a5;">回答をリセット</button>
+        <div style="display:flex; gap:8px;">
+          <button type="button" class="btn-close" onclick="closeSurveyModal()">キャンセル</button>
+          <button type="button" class="btn-original" onclick="saveSurvey()" style="border:none; cursor:pointer;">保存して視野を広げる 🧭</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script>
     // 状態管理（防御的プログラミング：多重フォールバック）
     if (!window.NEWS_ARCHIVE) window.NEWS_ARCHIVE = {};
@@ -740,14 +837,82 @@
     let readingHistory = [];
     let userReactions = {};
     let categoryCounts = {};
+    let userSurvey = null;
     try {
       readingHistory = JSON.parse(localStorage.getItem('newsprism_reading_log') || '[]');
       userReactions = JSON.parse(localStorage.getItem('newsprism_reactions') || '{}');
       categoryCounts = JSON.parse(localStorage.getItem('newsprism_category_counts') || '{}');
+      userSurvey = JSON.parse(localStorage.getItem('newsprism_user_survey') || 'null');
     } catch (e) {
       readingHistory = [];
       userReactions = {};
       categoryCounts = {};
+      userSurvey = null;
+    }
+
+    function openSurveyModal() {
+      const modal = document.getElementById('surveyModal');
+      if (!modal) return;
+      const genres = userSurvey?.preferredGenres || [];
+      document.querySelectorAll('#surveyGenreChips .survey-chip').forEach(ch => {
+        ch.classList.toggle('active', genres.includes(ch.dataset.genre));
+      });
+      document.getElementById('svInnovation').value = userSurvey?.axes?.innovation ?? 3;
+      document.getElementById('svMarket').value = userSurvey?.axes?.market ?? 3;
+      document.getElementById('svGlobal').value = userSurvey?.axes?.global ?? 3;
+      document.getElementById('svLogic').value = userSurvey?.axes?.logic ?? 3;
+      modal.classList.add('active');
+    }
+
+    function closeSurveyModal() {
+      const modal = document.getElementById('surveyModal');
+      if (modal) modal.classList.remove('active');
+    }
+
+    function saveSurvey() {
+      const preferredGenres = [...document.querySelectorAll('#surveyGenreChips .survey-chip.active')]
+        .map(ch => ch.dataset.genre);
+      const innovation = parseInt(document.getElementById('svInnovation').value, 10) || 3;
+      const market = parseInt(document.getElementById('svMarket').value, 10) || 3;
+      const global = parseInt(document.getElementById('svGlobal').value, 10) || 3;
+      const logic = parseInt(document.getElementById('svLogic').value, 10) || 3;
+
+      // スライダー値(1..5)から初期座標 (baseR, baseG, baseB) を算出
+      const baseG = Math.round(70 + ((innovation + market + (6 - logic)) / 15) * 150);
+      const baseR = Math.round(90 + ((global + innovation) / 10) * 130);
+      const baseB = Math.round(80 + (logic / 5) * 150);
+
+      userSurvey = {
+        preferredGenres,
+        axes: { innovation, market, global, logic },
+        baseR,
+        baseG,
+        baseB,
+        updatedAt: Date.now()
+      };
+      try {
+        localStorage.setItem('newsprism_user_survey', JSON.stringify(userSurvey));
+      } catch (e) {}
+
+      closeSurveyModal();
+      computeExpansionRecommendations(currentNewsData);
+      if (activePreset !== 'expand') {
+        setPreset('expand', 'right');
+      } else {
+        renderCards();
+        drawScatter();
+      }
+    }
+
+    function resetSurvey() {
+      userSurvey = null;
+      try {
+        localStorage.removeItem('newsprism_user_survey');
+      } catch (e) {}
+      closeSurveyModal();
+      computeExpansionRecommendations(currentNewsData);
+      renderCards();
+      drawScatter();
     }
 
     function extractCategory(source) {
@@ -808,18 +973,33 @@
       updateUserBalance();
     }
 
-    // ユーザーの現在の興味・思想プロファイル算出
+    // ユーザーの現在の興味・思想プロファイル算出（アンケート初期座標 × 閲覧履歴のハイブリッド）
     function getUserProfile() {
       const count = readingHistory.length;
-      let totalR = 0, totalG = 0, totalB = 0;
-      readingHistory.forEach(d => {
-        totalR += d.r; totalG += d.g; totalB += d.b;
-      });
-      const avgR = count > 0 ? totalR / count : 150;
-      const avgG = count > 0 ? totalG / count : 150;
-      const avgB = count > 0 ? totalB / count : 150;
+      let histR = 150, histG = 150, histB = 150;
+      if (count > 0) {
+        let totalR = 0, totalG = 0, totalB = 0;
+        readingHistory.forEach(d => {
+          totalR += d.r; totalG += d.g; totalB += d.b;
+        });
+        histR = totalR / count;
+        histG = totalG / count;
+        histB = totalB / count;
+      }
+
+      let avgR = histR, avgG = histG, avgB = histB;
+      const hasSurvey = Boolean(userSurvey);
+      if (hasSurvey) {
+        const wHist = count > 0 ? Math.min(0.6, count / 25) : 0;
+        const wSurv = 1 - wHist;
+        avgR = userSurvey.baseR * wSurv + histR * wHist;
+        avgG = userSurvey.baseG * wSurv + histG * wHist;
+        avgB = userSurvey.baseB * wSurv + histB * wHist;
+      }
+
+      const preferredGenres = userSurvey?.preferredGenres || [];
       const totalCatReads = Object.values(categoryCounts).reduce((a, b) => a + b, 0);
-      return { count, avgR, avgG, avgB, categoryCounts, totalCatReads };
+      return { count, hasSurvey, preferredGenres, avgR, avgG, avgB, categoryCounts, totalCatReads };
     }
 
     // 「未知・逆視点」視野拡張スコア算出
@@ -836,12 +1016,17 @@
         const cat = extractCategory(item.source);
         const catRead = profile.categoryCounts[cat] || 0;
         const isRead = readingHistory.some(h => h.id === item.id);
+        const isSurveySelected = profile.preferredGenres.includes(cat);
 
-        // 1. 未知度（普段読まないジャンル＋一般関心度Rが低い）
-        const catNovelty = profile.totalCatReads > 0 ? ((maxCat - catRead) / maxCat) * 45 : 20;
-        const lowInterestBonus = ((255 - item.r) / 255) * 35;
+        // 1. 未知度（アンケート未選択ジャンル + 普段読まないジャンル + 低関心ボーナス）
+        let surveyNovelty = 0;
+        if (profile.preferredGenres.length > 0) {
+          surveyNovelty = isSurveySelected ? -15 : 50;
+        }
+        const catNovelty = profile.totalCatReads > 0 ? ((maxCat - catRead) / maxCat) * 35 : 15;
+        const lowInterestBonus = ((255 - item.r) / 255) * 30;
 
-        // 2. 逆視点距離（平均G・Rからの乖離＋良質異論）
+        // 2. 逆視点距離（ハイブリッド平均G・Rからの乖離＋良質異論）
         const gDiff = Math.abs(item.g - profile.avgG);
         const rDiff = Math.abs(item.r - profile.avgR);
         const reverseIdeologyBonus = (gDiff / 255) * 45 + (rDiff / 255) * 20;
@@ -852,11 +1037,12 @@
         const readPenalty = isRead ? -100 : 0;
 
         const score = isFactQualified
-          ? (catNovelty + lowInterestBonus + reverseIdeologyBonus + constructiveBonus + factBonus + readPenalty)
+          ? (surveyNovelty + catNovelty + lowInterestBonus + reverseIdeologyBonus + constructiveBonus + factBonus + readPenalty)
           : -999;
 
         const reasons = [];
-        if (profile.totalCatReads > 0 && catRead === 0) reasons.push('🆕 未開拓ジャンル');
+        if (profile.preferredGenres.length > 0 && !isSurveySelected) reasons.push('🆕 未開拓ジャンル');
+        else if (profile.totalCatReads > 0 && catRead === 0) reasons.push('🆕 未開拓ジャンル');
         else if (profile.totalCatReads > 0 && catRead < maxCat * 0.5) reasons.push('🆕 少読ジャンル');
         if (gDiff >= 50 || item.is_constructive) reasons.push('🔄 逆視点・異論');
         if (item.r <= 145) reasons.push('🔭 低関心・穴場');
@@ -1090,6 +1276,30 @@
           ctx.fill();
         }
       });
+
+      // ユーザーの現在地（⭐）を散布図上にプロット（アンケート回答済み or 1件以上読了時）
+      const profile = getUserProfile();
+      if (profile.hasSurvey || profile.count > 0) {
+        const ux = 40 + (profile.avgG / 255) * (canvas.width - 80);
+        const uy = canvas.height - (40 + (profile.avgR / 255) * (canvas.height - 80));
+        ctx.save();
+        ctx.strokeStyle = '#fbbf24';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(ux, uy, 12, 0, Math.PI * 2);
+        ctx.stroke();
+
+        ctx.fillStyle = '#fbbf24';
+        ctx.font = 'bold 13px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('★', ux, uy + 1);
+
+        ctx.font = 'bold 10px sans-serif';
+        ctx.fillStyle = '#fde68a';
+        ctx.fillText('あなた', ux, uy - 18);
+        ctx.restore();
+      }
     }
 
     // キャンバスクリック判定
@@ -1454,7 +1664,8 @@
         return;
       }
       const modal = document.getElementById('detailModal');
-      if (modal && modal.classList.contains('active')) {
+      const surveyModal = document.getElementById('surveyModal');
+      if ((modal && modal.classList.contains('active')) || (surveyModal && surveyModal.classList.contains('active'))) {
         isSwipeIgnored = true;
         return;
       }
