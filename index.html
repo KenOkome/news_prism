@@ -758,12 +758,18 @@
       <div style="margin-bottom:16px;">
         <div style="font-size:0.82rem; font-weight:700; color:#e2e8f0;">Q1. 普段よく読む・関心があるジャンル（複数選択）</div>
         <div class="survey-chip-group" id="surveyGenreChips">
-          <button type="button" class="survey-chip" data-genre="テクノロジー・科学" onclick="this.classList.toggle('active')">💻 テクノロジー・科学</button>
-          <button type="button" class="survey-chip" data-genre="経済・ビジネス" onclick="this.classList.toggle('active')">📈 経済・ビジネス</button>
-          <button type="button" class="survey-chip" data-genre="政治・社会" onclick="this.classList.toggle('active')">🏛️ 政治・社会</button>
-          <button type="button" class="survey-chip" data-genre="国際情勢" onclick="this.classList.toggle('active')">🌍 国際情勢</button>
-          <button type="button" class="survey-chip" data-genre="文化・エンタメ" onclick="this.classList.toggle('active')">🎬 文化・エンタメ</button>
-          <button type="button" class="survey-chip" data-genre="スポーツ" onclick="this.classList.toggle('active')">⚽ スポーツ</button>
+          <button type="button" class="survey-chip" data-genre="ai" onclick="this.classList.toggle('active')">🤖 AI・生成AI</button>
+          <button type="button" class="survey-chip" data-genre="it" onclick="this.classList.toggle('active')">💻 IT・ガジェット</button>
+          <button type="button" class="survey-chip" data-genre="science" onclick="this.classList.toggle('active')">🔬 科学・宇宙・環境</button>
+          <button type="button" class="survey-chip" data-genre="finance" onclick="this.classList.toggle('active')">📈 経済・金融・株</button>
+          <button type="button" class="survey-chip" data-genre="business" onclick="this.classList.toggle('active')">💼 企業経営・働き方</button>
+          <button type="button" class="survey-chip" data-genre="politics" onclick="this.classList.toggle('active')">🏛️ 国内政治・社会</button>
+          <button type="button" class="survey-chip" data-genre="world" onclick="this.classList.toggle('active')">🌍 欧米・アジア情勢</button>
+          <button type="button" class="survey-chip" data-genre="middle_east" onclick="this.classList.toggle('active')">🕌 中東・安全保障</button>
+          <button type="button" class="survey-chip" data-genre="entertainment" onclick="this.classList.toggle('active')">🎬 映画・音楽・エンタメ</button>
+          <button type="button" class="survey-chip" data-genre="subculture" onclick="this.classList.toggle('active')">📚 マンガ・アニメ・ゲーム</button>
+          <button type="button" class="survey-chip" data-genre="sports" onclick="this.classList.toggle('active')">⚾ 野球・サッカー・スポーツ</button>
+          <button type="button" class="survey-chip" data-genre="lifestyle" onclick="this.classList.toggle('active')">🏠 暮らし・教育</button>
         </div>
       </div>
 
@@ -920,6 +926,45 @@
       return source.includes(' / ') ? source.split(' / ').pop().trim() : source.trim();
     }
 
+    // 12トピック細分化分類エンジン（タイトル・要約・ソースから自動判定）
+    const TOPIC_RULES = [
+      { id: 'ai', re: /(?:\bai\b|生成ai|chatgpt|openai|claude|anthropic|gemini|llm|nvidia|deepseek|機械学習|人工知能|itmedia ai\+)/i },
+      { id: 'it', re: /(?:\bit\b|スマホ|iphone|android|apple|google|microsoft|半導体|サイバー|セキュリティ|ハッキング|pc watch|techcrunch|ars technica|the verge|ソフトウェア|アプリ|クラウド)/i },
+      { id: 'science', re: /(?:科学|宇宙|nasa|jaxa|気候|温暖化|環境|医療|研究|論文|ウイルス|生命|物理|量子|脱炭素|エネルギー)/i },
+      { id: 'finance', re: /(?:株|日経平均|為替|円安|円高|金利|利上げ|日銀|frb|インフレ|gdp|決算|投資|市場|暗号資産|ビットコイン|物価)/i },
+      { id: 'business', re: /(?:企業|経営|買収|m&a|働き方|転職|キャリア|採用|スタートアップ|東洋経済|business insider|社長|ceo|マーケティング|売上)/i },
+      { id: 'politics', re: /(?:首相|内閣|国会|選挙|法案|政府|与党|野党|自治体|警察|裁判|判決|厚生労働|文部科学|税制|年金|少子化)/i },
+      { id: 'middle_east', re: /(?:中東|ガザ|イスラエル|イラン|パレスチナ|シリア|レバノン|サウジ|al jazeera|times of israel|停戦|安全保障|軍事|ミサイル|防衛|ウクライナ)/i },
+      { id: 'world', re: /(?:米国|アメリカ|トランプ|バイデン|中国|欧州|eu|ドイツ|フランス|イギリス|韓国|北朝鮮|bbc|dw news|france 24|guardian|npr|国際情勢)/i },
+      { id: 'subculture', re: /(?:マンガ|漫画|アニメ|ゲーム|コミックナタリー|声優|ラノベ|nintendo|playstation|switch|vtuber)/i },
+      { id: 'entertainment', re: /(?:映画|音楽|ドラマ|俳優|女優|ライブ|コンサート|映画ナタリー|音楽ナタリー|紅白|アカデミー|文化・エンタメ)/i },
+      { id: 'sports', re: /(?:野球|プロ野球|mlb|大谷|サッカー|jリーグ|w杯|ワールドカップ|五輪|オリンピック|フィギュア|ゴルフ|テニス|the answer|サッカーキング|ベースボールキング|スポーツ)/i },
+      { id: 'lifestyle', re: /(?:暮らし|生活|教育|子育て|学校|受験|健康|グルメ|旅行|観光|家計|住宅|ハフポスト)/i }
+    ];
+
+    // 旧6カテゴリとの後方互換マップ
+    const LEGACY_TOPIC_MAP = {
+      'テクノロジー・科学': ['ai', 'it', 'science'],
+      '経済・ビジネス': ['finance', 'business'],
+      '政治・社会': ['politics', 'lifestyle'],
+      '国際情勢': ['world', 'middle_east'],
+      '文化・エンタメ': ['entertainment', 'subculture'],
+      'スポーツ': ['sports']
+    };
+
+    function extractTopics(item) {
+      const text = `${item.title || ''} ${item.summary || ''} ${item.source || ''}`;
+      const matched = [];
+      for (const rule of TOPIC_RULES) {
+        if (rule.re.test(text)) matched.push(rule.id);
+      }
+      if (matched.length === 0) {
+        const cat = extractCategory(item.source);
+        return LEGACY_TOPIC_MAP[cat] || ['world'];
+      }
+      return matched;
+    }
+
     // リアクション保存
     function saveReaction(type) {
       if (!selectedId) return;
@@ -1014,9 +1059,17 @@
       const scored = articles.map(item => {
         const isFactQualified = (item.b >= 120 || item.is_constructive);
         const cat = extractCategory(item.source);
+        const itemTopics = extractTopics(item);
         const catRead = profile.categoryCounts[cat] || 0;
         const isRead = readingHistory.some(h => h.id === item.id);
-        const isSurveySelected = profile.preferredGenres.includes(cat);
+
+        // 旧6カテゴリ回答との後方互換展開
+        const expandedPreferred = new Set();
+        profile.preferredGenres.forEach(g => {
+          if (LEGACY_TOPIC_MAP[g]) LEGACY_TOPIC_MAP[g].forEach(t => expandedPreferred.add(t));
+          else expandedPreferred.add(g);
+        });
+        const isSurveySelected = itemTopics.some(t => expandedPreferred.has(t));
 
         // 1. 未知度（アンケート未選択ジャンル + 普段読まないジャンル + 低関心ボーナス）
         let surveyNovelty = 0;
