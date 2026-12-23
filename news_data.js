@@ -1,806 +1,806 @@
-// 生成されたニュースデータ (2026-12-22)
-window.AVAILABLE_DATES = ["2026-12-22", "2026-12-21", "2026-12-20", "2026-12-19", "2026-12-18", "2026-12-17", "2026-12-16", "2026-12-14", "2026-12-13", "2026-12-12", "2026-12-11", "2026-12-10", "2026-12-09", "2026-12-08", "2026-12-07", "2026-12-06", "2026-12-05", "2026-12-04", "2026-12-03", "2026-12-01", "2026-11-30", "2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21", "2026-11-20", "2026-11-19", "2026-11-18", "2026-11-17", "2026-11-16", "2026-11-15", "2026-11-14", "2026-11-13", "2026-11-12", "2026-11-11", "2026-11-10", "2026-11-09", "2026-11-08", "2026-11-07", "2026-11-06", "2026-11-05", "2026-11-04", "2026-11-03", "2026-11-02", "2026-11-01", "2026-10-31", "2026-10-30", "2026-10-29", "2026-10-28", "2026-10-27", "2026-10-26", "2026-10-25", "2026-10-24"];
-window.CURRENT_DATE = '2026-12-22';
+// 生成されたニュースデータ (2026-12-23)
+window.AVAILABLE_DATES = ["2026-12-23", "2026-12-22", "2026-12-21", "2026-12-20", "2026-12-19", "2026-12-18", "2026-12-17", "2026-12-16", "2026-12-14", "2026-12-13", "2026-12-12", "2026-12-11", "2026-12-10", "2026-12-09", "2026-12-08", "2026-12-07", "2026-12-06", "2026-12-05", "2026-12-04", "2026-12-03", "2026-12-01", "2026-11-30", "2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21", "2026-11-20", "2026-11-19", "2026-11-18", "2026-11-17", "2026-11-16", "2026-11-15", "2026-11-14", "2026-11-13", "2026-11-12", "2026-11-11", "2026-11-10", "2026-11-09", "2026-11-08", "2026-11-07", "2026-11-06", "2026-11-05", "2026-11-04", "2026-11-03", "2026-11-02", "2026-11-01", "2026-10-31", "2026-10-30", "2026-10-29", "2026-10-28", "2026-10-27", "2026-10-26", "2026-10-25", "2026-10-24"];
+window.CURRENT_DATE = '2026-12-23';
 window.NEWS_DATA_TODAY = [
   {
     "id": 1,
-    "title": "年末年始は「Claude」の利用枠が2倍に 「Opus 5.6を楽しんで」 有料ユーザー向け",
+    "title": "「AIによる投票禁止」音楽ナタリーが注意喚起 「Museで懸賞に大量応募」の動き広がる中",
     "source": "ITmedia AI+ [日] / テクノロジー・科学",
-    "published_at": "2026/12/22 11:28",
-    "link": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
+    "published_at": "2026/12/23 10:54",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004321/",
     "r": 211,
     "g": 161,
     "b": 250,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.75,
-    "summary": "米Anthropicが、AIサービス「Claude」の利用枠を2倍にする期間限定キャンペーンを開催中だ。",
+    "summary": "編集部では投票内容を確認し、代理投票と判断した回答を順次、集計・抽選の対象外にする。",
     "summary_3lines": [
-      "【事象の核心】米Anthropicが、AIサービス「Claude」の利用枠を2倍にする期間限定キャンペーンを開催中だ。",
-      "【要因・経緯】2027年1月4日午前9時（日本時間、以下同）まで、5時間および1週間ごとの利用上限に対し、使用量を半分でカウントする。",
-      "【結論・具体的効果】無期限、無監視で動くエージェントを支える5つの基本構成要素 Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開 動画入力にも対応。"
+      "【事象の核心】編集部では投票内容を確認し、代理投票と判断した回答を順次、集計・抽選の対象外にする。",
+      "【要因・経緯】音楽ナタリーの読者投票は、投票に参加した人の中から抽選で20人に、1000円分のAmazonギフトカードを贈る企画で、Googleフォームで応募を受け付けている。",
+      "【結論・具体的効果】AIで職を離れる人、残って役割を変える人、燃え尽きを訴える人 振込手数料95円でも「消耗戦になる」 三菱UFJが最後発で挑む、3メガ法人口座の争奪戦 Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性。"
     ],
     "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
-    "body": "【報道詳細・本文】\n米Anthropicが、AIサービス「Claude」の利用枠を2倍にする期間限定キャンペーンを開催中だ。2027年1月4日午前9時（日本時間、以下同）まで、5時間および1週間ごとの利用上限に対し、使用量を半分でカウントする。\n対象は、Pro、Max、Ultra、Team、シートベースのEnterpriseプランのユーザーで、自動的に適用される。ただし、26年12月22日午前3時までに登録したアカウント・組織に限る。\nITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\n生成AI・機械学習のビジネス活用事例から最新の技術解説、導入ノウハウまで、実務に直結するAI活用の知見が手に入ります。\nMeta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性\n全社員の年収一律50万円アップ、Claude＆Copilotで実現 京都の旅館が実践する驚きのAI活用\nAnthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開 価格は据え置き、年末年始は利用枠が2倍に\nOpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も 独自の目標を追求し、稼働停止に\n「国内フルスクラッチで最高水準の性能」うたうAIモデル公開、Third Intelligence 商用利用も可\nAI文字起こし「Notta」一時サービス停止 「外部からの攻撃を検知」 再開見通し立たず\n来年もソフトウェア開発を続けますか？ AIで職を離れる人、残って役割を変える人、燃え尽きを訴える人\nAIが「アイス販売を禁止せよ」と言う理由――相関と因果を混同する『AIの罠』\nAIトークンを浪費しない「常時稼働」とは？ 無期限、無監視で動くエージェントを支える5つの基本構成要素\nMeta、ローカルで動作するA\n\n【配信日時】2026/12/22 11:28\n【情報ソース】ITmedia AI+ [日] (テクノロジー・科学)\n【元記事リンク】https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/"
+    "body": "【報道詳細・本文】\n編集部では投票内容を確認し、代理投票と判断した回答を順次、集計・抽選の対象外にする。\n音楽ナタリーの読者投票は、投票に参加した人の中から抽選で20人に、1000円分のAmazonギフトカードを贈る企画で、Googleフォームで応募を受け付けている。投票者は候補記事から1つを選び、選んだ理由とメールアドレスを入力するだけで応募できる。投票は1人1回限りとしている。\nネット懸賞への応募や投票を、AIエージェントに代行させる動きは広がっている。こうした用途によく使われているとみられるのが、米MetaのパーソナルAIエージェント「Muse」だ。\nMuseはブラウザの操作やフォームへの入力まで代行できるため、Museを使って懸賞に大量応募したり、投票企画に大量投票した、という報告がSNSで相次いでいる。\n音楽ナタリーの読者投票でも、AIエージェントを通じて気に入った記事への投票を自動化するだけでなく、ギフトカード目当てで応募させる動きもありそうだ。\nITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\n生成AI・機械学習のビジネス活用事例から最新の技術解説、導入ノウハウまで、実務に直結するAI活用の知見が手に入ります。\n「全エンジニアにDGX Spark配布」から1年……費用対効果は？ 数千万投資の不動産テック企業に聞いた\n「使い捨てアプリ」の時代が来る？ Microsoft「Copilot Code」から読み解く転換点\nGoogleの「Antigravity」にスマホ版登場 クラウドでエージェント実行、ローカルマシンの遠隔操作も\nMicrosoft Copilot使い倒し術 「5万超のAIエージェント」を内製開発した製薬会社\n来年もソフトウェア開発を続けますか？ AIで職を離れる人、残って役割を変える人、燃え尽きを訴える人\n振込手数料\n\n【配信日時】2026/12/23 10:54\n【情報ソース】ITmedia AI+ [日] (テクノロジー・科学)\n【元記事リンク】https://www.itmedia.co.jp/aiplus/article/2612/23/2000004321/"
   },
   {
     "id": 2,
-    "title": "エージェンティックAIで72％が予算超過 見落とされがちな「推論以外」のコストとは",
+    "title": "富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？",
     "source": "ITmedia AI+ [日] / テクノロジー・科学",
-    "published_at": "2026/12/22 11:28",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
+    "published_at": "2026/12/23 09:00",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+    "r": 211,
+    "g": 161,
+    "b": 250,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.5,
+    "summary": "人月計算で見積もるITサービスの値付けが、AIの登場で変わり始めた。",
+    "summary_3lines": [
+      "【事象の核心】人月計算で見積もるITサービスの値付けが、AIの登場で変わり始めた。",
+      "【要因・経緯】成果に払うのか、使った分だけ払うのか。",
+      "【結論・具体的効果】ITmediaはアイティメディア株式会社の登録商標です。"
+    ],
+    "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
+    "body": "【報道詳細・本文】\n人月計算で見積もるITサービスの値付けが、AIの登場で変わり始めた。成果に払うのか、使った分だけ払うのか。ベンダーの価格モデル転換と、値上げや従量課金に向き合うユーザーの視点から、2027年に向けたIT調達のヒントを探る。\n2027年度のIT予算を組む時期、ベンダーの見積もりを前に「この金額は何に対する対価なのか」と首をかしげるIT部門も多いはずだ。\n富士通は、ITサービスの値付けを人月計算から顧客が得る価値を基準にした形へ切り替えると打ち出した。工数では測れない「価値」に値段を付けるとき、ベンダーは何を物差しにし、ユーザーはその妥当性をどう判断すべきか。\n本ブックレットでは他にも、AIの従量課金や値上げを巡る調査会社の予測・分析を紹介する記事を収録した。これまでの値付けの在り方が揺らぐ中、調達判断の手がかりを探る。\n本ブックレット（全15ページ）は、ITmedia エンタープライズで掲載した解説記事を基に再構成しています。\nITmediaはアイティメディア株式会社の登録商標です。\n\n【配信日時】2026/12/23 09:00\n【情報ソース】ITmedia AI+ [日] (テクノロジー・科学)\n【元記事リンク】https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html"
+  },
+  {
+    "id": 3,
+    "title": "「不正アクセス受けた」企業13.2％ 2年で4ポイントの急増 対策は「ソフト導入」",
+    "source": "ITmedia NEWS [日] / テクノロジー・科学",
+    "published_at": "2026/12/23 10:55",
+    "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004322/",
     "r": 211,
     "g": 225,
     "b": 250,
     "is_constructive": true,
     "sensationalism": 0.0,
     "grounding": 0.75,
-    "summary": "エージェンティックAIへの支出が過去12カ月間で予算を超過した組織は72％に上ることを、IDCが明らかにした。",
+    "summary": "東京商工リサーチは12月21日、企業の13.2％が不正アクセスを受けたことがあるという調査結果を発表した。",
     "summary_3lines": [
-      "【事象の核心】エージェンティックAIへの支出が過去12カ月間で予算を超過した組織は72％に上ることを、IDCが明らかにした。",
-      "【要因・経緯】推論コストは支出の一部にとどまり、品質評価やレッドチーミング、人材の確保にかかる費用を予算計画に計上していない組織が多いという。",
-      "【結論・具体的効果】ITmediaはアイティメディア株式会社の登録商標です。"
+      "【事象の核心】東京商工リサーチは12月21日、企業の13.2％が不正アクセスを受けたことがあるという調査結果を発表した。",
+      "【要因・経緯】2024年8月の前回調査（9.2％）から4.0ポイント増と大きく上昇した。",
+      "【結論・具体的効果】「不正アクセス受けた」企業13.2％ 2年で4ポイントの急増 対策は「ソフト導入」 ユナイテッドアローズ、約542万人の個人情報漏えい クレカ情報の一部も EC管理・分析システムに不正アクセス OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開 ”こっそり持ち込みAI”のリスク 漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】 NHK ONEに不正アクセス、個人情報1871件流出 パスワードが不正に再設定される。"
     ],
     "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
-    "body": "【報道詳細・本文】\nエージェンティックAIへの支出が過去12カ月間で予算を超過した組織は72％に上ることを、IDCが明らかにした。推論コストは支出の一部にとどまり、品質評価やレッドチーミング、人材の確保にかかる費用を予算計画に計上していない組織が多いという。\nエージェンティックAIを業務に利用する組織では、推論コストに加えて、品質評価やレッドチーミング、人材の確保にかかる費用をどのように見積もり、管理するかがIT部門の課題になる。\nIDCによると、過去12カ月間にエージェンティックAIの支出が予算を超えた組織は、世界の全業界で72％だった。26％の組織は超過幅が25％を超え、50％を超えた組織もある。\nIDCのアレッサンドロ・ペリッリ氏（AIエコノミクス担当リサーチバイスプレジデント）によると、予算超過の大半は意図したものではなく、予算を超過する組織は増え続けている。同氏は、推論コストがAI製品やサービスに対する支出全体の一部にすぎず、組織の成熟度によっては、関連コストを予算計画に計上していないケースもあると指摘した。\n具体的には、入力トークンと出力トークンの費用のほかに、出力のばらつきを抑える品質評価、AI実装のセキュリティを継続的に検証するレッドチーミング、品質フィルターを通過してエンドユーザーに届いたハルシネーション（もっともらしい虚偽の出力）への事後対応といった費用が発生する。これらに加え、組織にとって想定外だった費用の上位に入ったのが人材の獲得や定着、社内での育成にかかる費用だ。多くの組織が、この人材関連の費用を予算の見通しに入れていない。\n部門別では、エージェンティックAIの利用が多い領域ほど予算超過も多い。トリアージやインシデント対応を担うIT運用部門が最多で、ソフトウェア開発部門が続く。サプライチェーン領域でも多く利用されている。\n推論コスト自体も多額だ。世界平均は1組織当たり\n\n【配信日時】2026/12/22 11:28\n【情報ソース】ITmedia AI+ [日] (テクノロジー・科学)\n【元記事リンク】https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html"
+    "body": "【報道詳細・本文】\n東京商工リサーチは12月21日、企業の13.2％が不正アクセスを受けたことがあるという調査結果を発表した。2024年8月の前回調査（9.2％）から4.0ポイント増と大きく上昇した。対策については、約半数が「セキュリティ対策ソフトの導入、見直し」を挙げた。\n調査は12月1～8日に、4618社を対象にインターネットのアンケートで実施した（複数回答）。\n不正アクセスを1回以上受けた企業は613社（13.2％）で、7.5社に1社の割合だった。規模別では、中小企業（資本金1億円未満）12.7％に対し、大企業（同1億円以上）は20.1％で2割を超えた。産業別では金融・保険業が21.2％と最も高かった。\n実践している対策は、「セキュリティ対策ソフトを導入、見直した」の2193社（46.1％）がトップで、半数近くに上った。以下、「自社の情報セキュリティの脆弱性を点検」1486社（31.2％）、「研修の実施」1298社（27.3％）、「特に対策していない」1126社（23.7％）と続いた。大企業と中小企業を比べると、「研修実施」、「脆弱性を点検」の順でそれぞれ、大企業が上回った。\n対策の課題は、「従業員の意識改革・リテラシー向上」の1844社（40.4％）が最多で、4割を占めた。以下は2位「対策費用の捻出」1691社（37.0％）、3位「専門知識のある人材の確保」1659社（36.3％）の順だった。「意識改革・リテラシー向上」、「専門知識のある人材」がそれぞれ、大企業の方が中小企業より多かった。\n東京商工リサーチは、「流出事故は、信用低下などで業績低下に直結しかねない。漏えいした個人情報が犯罪に利用される恐れもある。今後は『漏れて困るデータを持たない』という発想の転換をする企業が増える可能性もある」と指摘している。\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお\n\n【配信日時】2026/12/23 10:55\n【情報ソース】ITmedia NEWS [日] (テクノロジー・科学)\n【元記事リンク】https://www.itmedia.co.jp/news/article/2612/23/2000004322/"
   },
   {
-    "id": 3,
-    "title": "ソニー、タムロンの完全子会社化提案を撤回 タムロンが「検討終了」発表",
+    "id": 4,
+    "title": "ユナイテッドアローズ、約542万人の個人情報漏えい クレカ情報の一部も EC管理・分析システムに不正アクセス",
     "source": "ITmedia NEWS [日] / テクノロジー・科学",
-    "published_at": "2026/12/22 11:45",
-    "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004277/",
+    "published_at": "2026/12/23 08:42",
+    "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
     "r": 211,
     "g": 161,
     "b": 250,
     "is_constructive": false,
     "sensationalism": 0.0,
-    "grounding": 0.75,
-    "summary": "レンズメーカーのタムロン（さいたま市）は12月22日、ソニーから受けていた完全子会社化の提案に対する検討を終了したと発表した。",
-    "summary_3lines": [
-      "【事象の核心】レンズメーカーのタムロン（さいたま市）は12月22日、ソニーから受けていた完全子会社化の提案に対する検討を終了したと発表した。",
-      "【要因・経緯】21日にソニーから撤回の連絡を受けた。",
-      "【結論・具体的効果】数千万投資の不動産テック企業に聞いた AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新 チームの規模も半分に ソニー、タムロンの完全子会社化提案を撤回 タムロンが「検討終了」発表 Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで 三井住友信託銀行で最大約377万件の顧客情報漏えいか 振込先の口座番号やキャッシュカードの暗証番号も。"
-    ],
-    "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
-    "body": "【報道詳細・本文】\nレンズメーカーのタムロン（さいたま市）は12月22日、ソニーから受けていた完全子会社化の提案に対する検討を終了したと発表した。21日にソニーから撤回の連絡を受けた。\nタムロンは今後、ソニーを含む複数のカメラメーカーに製品を提供する独立した光学メーカーとして、OEMと自社ブランド事業で提供価値の向上に努め、産業向け事業でも領域を広げる方針。\nタムロンは7月30日、ソニーから法的拘束力のない買収提案を受けたことを開示。特別委員会を設置して選択肢を検討し、複数回協議してきた。\nソニーグループは7月31日の決算説明会で、子会社ソニーによるタムロンへの買収提案について、「両者が一緒になることで強みを生かし、当社のイメージング事業の発展につながる」と狙いを説明していた。\nソニーとタムロンはカメラ用交換レンズを中心に製品供給・開発面で協業してきた。ソニーグループは2025年末時点でタムロンの筆頭株主だったが、海外の投資ファンドが株式を買い増し、26年に入ってソニーグループの保有株数を上回っていた。\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\nIT業界の最新動向から話題のテクノロジー解説、注目企業の戦略分析など、ビジネスの今を読み解く情報が手に入ります。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\nEpic Games、ゲーム素材のAI学習禁止を巡り物議 「AIに全面注力」のCEOが理由を説明\n「全エンジニアにDGX Spark配布」から1年……費用対効果は？ 数千万投資の不動産テック企業に聞いた\nAI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新 チームの規模も半分に\nソニー、タムロンの完全子会社化提案を撤回 タム\n\n【配信日時】2026/12/22 11:45\n【情報ソース】ITmedia NEWS [日] (テクノロジー・科学)\n【元記事リンク】https://www.itmedia.co.jp/news/article/2612/22/2000004277/"
-  },
-  {
-    "id": 4,
-    "title": "Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで",
-    "source": "ITmedia NEWS [日] / テクノロジー・科学",
-    "published_at": "2026/12/22 11:14",
-    "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
-    "r": 172,
-    "g": 161,
-    "b": 250,
-    "is_constructive": false,
-    "sensationalism": 0.0,
     "grounding": 0.5,
-    "summary": "米Amazonは12月21日（現地時間）、パーソナルAIアシスタント「Instinct」との提携を発表した。",
+    "summary": "アパレルブランドを運営するユナイテッドアローズは12月22日、オンラインストアの管理システムと分析システムそれぞれが不正アクセスを受け、計約542万人の個人情報が漏えいしたと発表した。",
     "summary_3lines": [
-      "【事象の核心】米Amazonは12月21日（現地時間）、パーソナルAIアシスタント「Instinct」との提携を発表した。",
-      "【要因・経緯】Instinctに買い物の相談をすると、Amazonの買い物AI「Alexa for Shopping」の機能を使ったお薦め商品が表示されるようになる。",
-      "【結論・具体的効果】数千万投資の不動産テック企業に聞いた AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新 チームの規模も半分に ソニー、タムロンの完全子会社化提案を撤回 タムロンが「検討終了」発表。"
+      "【事象の核心】アパレルブランドを運営するユナイテッドアローズは12月22日、オンラインストアの管理システムと分析システムそれぞれが不正アクセスを受け、計約542万人の個人情報が漏えいしたと発表した。",
+      "【要因・経緯】第三者が不正な手段で業務システムのアクセス制限を回避してシステム内に侵入し、サーバ内の情報の一部を持ち出したという。",
+      "【結論・具体的効果】国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。"
     ],
     "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
-    "body": "【報道詳細・本文】\n米Amazonは12月21日（現地時間）、パーソナルAIアシスタント「Instinct」との提携を発表した。Instinctに買い物の相談をすると、Amazonの買い物AI「Alexa for Shopping」の機能を使ったお薦め商品が表示されるようになる。対象は米国のInstinctユーザー全員で、日本ではInstinct自体は使えるものの、この連携は利用できない。\nInstinctは、米新興企業Spear Street Technologyが手掛ける。ユーザーがメッセージで用件を伝えると、飲食店の予約や航空券探し、請求の支払いなどを代行するAIアシスタントだ。\n連携を使うための設定は不要だ。Amazonアカウントを持っていなくても、商品の提案は受けられる。Amazonは対応する窓口としてiMessageとRCSを挙げており、Instinctは自社のiOS／Androidアプリでも使えるとしている。\n使い方は、Instinctとの普段のやり取りの中で欲しいものを相談するだけだ。Amazonが公開した画面例では、ユーザーがiMessageで「ランニングに適した、クラシックなスタイルのサングラス」を探していると伝えると、Instinctが次のマラソンに向けたものかと応じつつ、Oakleyの軽量モデルを商品リンク付きで薦めている。リンクを開くとAmazonの商品ページに移り、「Continue shopping from Instinct」（Instinctから買い物を続ける）という表示の下で商品の詳細を確認できる。ページ内には、会話の内容を基にした別の商品候補も並ぶ。カートへの追加や購入の操作は、このAmazonの画面で行う。\nInstinctがAmazonでの買い物をすべて代行するわけではない。Instinctが担うのは商品の提案と絞り込みまでで、決済はAmazonのアプ\n\n【配信日時】2026/12/22 11:14\n【情報ソース】ITmedia NEWS [日] (テクノロジー・科学)\n【元記事リンク】https://www.itmedia.co.jp/news/article/2612/22/2000004275/"
+    "body": "【報道詳細・本文】\nアパレルブランドを運営するユナイテッドアローズは12月22日、オンラインストアの管理システムと分析システムそれぞれが不正アクセスを受け、計約542万人の個人情報が漏えいしたと発表した。\n第三者が不正な手段で業務システムのアクセス制限を回避してシステム内に侵入し、サーバ内の情報の一部を持ち出したという。\n管理システムからは、氏名、住所、電話番号、メールアドレス、生年月日、性別、ハッシュ化したパスワード、保有マイル数、同社従業員ID、注文時のクレジットカード情報の一部（名義、カード番号の先頭6桁と末尾2桁、有効期限）が漏えいした。\nクレジットカード番号の全桁とセキュリティコードは同社が保有しておらず、漏えいの対象に含まない。\n分析システムからは、会員識別情報、サイト閲覧履歴、購入履歴、利用端末やOS、ブラウザなどのアクセス情報、サイト内での操作情報が漏えいした。\n対象者は、管理システムの情報のみが漏えいした人が約131万人、分析システムの情報のみが約275万人、両方が約136万人。\n管理システムの会員のうち569人は、2022年まで運営していた旧オンラインストアの問い合わせ対応履歴も含む。規約違反行為などへの対応履歴で、現サイトでの不正受注を防ぐ観点から保管していた。\n退会者の情報も一部含むが、会員情報は退会月の翌月末に削除する運用かつ、過去の注文に関する取引記録は法令対応や会計処理のため一定期間保存しているという。\n不正アクセスは5日から6日にかけて行われた。業務システムを管理している外部企業から報告を受けて調査したところ、第三者が不正な手段で業務システムのアクセス制限を回避してシステム内に侵入し、サーバ内の情報の一部を持ち出した。\n同社はただちに不正な通信を遮断し、接続元を制限、関連する認証情報を無効化した。オンラインストアと公式アプリは別のシステムで運用しており、稼働を続\n\n【配信日時】2026/12/23 08:42\n【情報ソース】ITmedia NEWS [日] (テクノロジー・科学)\n【元記事リンク】https://www.itmedia.co.jp/news/article/2612/23/2000004320/"
   },
   {
     "id": 5,
-    "title": "MetaがAIエージェントのMuse同士が連携できる「Muse Network」と「Shared Spaces」を発表",
+    "title": "Googleが骨格・体格・表情・関節の動きまで細かく再現できるオープンソースの3D人体モデル「GNM Body」を公開",
     "source": "GIGAZINE [日] / テクノロジー・科学",
-    "published_at": "2026/12/22 12:04",
-    "link": "https://gigazine.net/news/20261222-meta-muse-network-shared-spaces/",
-    "r": 172,
-    "g": 245,
-    "b": 250,
-    "is_constructive": true,
-    "sensationalism": 0.0,
-    "grounding": 0.75,
-    "summary": "2026年12月22日 12時04分 AI MetaがAIエージェントのMuse同士が連携できる「Muse Network」と「Shared Spaces」を発表 Metaが個人向けAIエージェント「Muse」同士が直接やり取りできる「Muse Network」と、Museで作成したSpacesを他のユーザーと共有でき...",
-    "summary_3lines": [
-      "【事象の核心】2026年12月22日 12時04分 AI MetaがAIエージェントのMuse同士が連携できる「Muse Network」と「Shared Spaces」を発表 Metaが個人向けAIエージェント「Muse」同士が直接やり取りできる「Muse Network」と、Museで作成したSpacesを他のユーザーと共有できる「Shared Spaces」を2026年12月21日に発表しました。",
-      "【要因・経緯】家族や友人、同僚とのスケジュール調整や旅行計画、共同作業などをAIエージェントに任せることが可能になります。",
-      "【結論・具体的効果】・関連記事 MetaのAIエージェントアプリ「Muse」が40日間で1000万ダウンロードを突破 - GIGAZINE MetaのパーソナルAIエージェント「Muse」のWindowsネイティブアプリがついに登場、PC上のファイル編集やアプリの操作も可能 - GIGAZINE 高性能AIモデル「Muse Glimmer 1.5」が無償公開される、30Bクラスで同等規模のモデルを上回る性能 - GIGAZINE Metaが音声会話AI「Muse Realtime Voice」をリリース - GIGAZINE Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」をリリース - GIGAZINE 安くて高性能なAI「Muse Ember 1.1」をMetaがリリース、前バージョンより30％安価で12月15日までは無料 - GIGAZINE MetaのAIエージェント「Muse」による買い物をAmazonがブロックしている件について「解除」する方向での提携について協議中との報道 - GIGAZINE 2026年12月22日 12時04分00秒 in AI, Posted by log1i_yk You can read the machine translated English article Meta announces 'Muse Network' and 'Share….。"
-    ],
-    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
-    "body": "【報道詳細・本文】\n2026年12月22日 12時04分 AI MetaがAIエージェントのMuse同士が連携できる「Muse Network」と「Shared Spaces」を発表\nMetaが個人向けAIエージェント「Muse」同士が直接やり取りできる「Muse Network」と、Museで作成したSpacesを他のユーザーと共有できる「Shared Spaces」を2026年12月21日に発表しました。家族や友人、同僚とのスケジュール調整や旅行計画、共同作業などをAIエージェントに任せることが可能になります。 Muse Network: Connect Your Muses and Get More Done Together https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/ How Muse Network Creates Secure Agent-to-Agent Communication https://muse.ai/blog/how-we-built-muse-network Museはユーザーの好みや目標を把握し、情報収集やスケジュール管理、買い物といった日常のタスクを支援する個人向けAIエージェントです。Muse Networkでは、自分のMuseを他のユーザーのMuseと接続し、それぞれのユーザーの事情や好みを踏まえながら、共通の目標に向けてAIエージェント同士が協力できるようになります。 例えば友人と夕食に出かける場合、それぞれのMuseがユーザーのカレンダーを確認し、双方の都合が合う日時を提案します。この時、相手のMuseにカレンダーの内容をすべて公開する必要はなく、予定が空いている日時だけを伝えることが可能です。他にも、子どもの\n\n【配信日時】2026/12/22 12:04\n【情報ソース】GIGAZINE [日] (テクノロジー・科学)\n【元記事リンク】https://gigazine.net/news/20261222-meta-muse-network-shared-spaces/"
-  },
-  {
-    "id": 6,
-    "title": "ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能",
-    "source": "GIGAZINE [日] / テクノロジー・科学",
-    "published_at": "2026/12/22 09:00",
-    "link": "https://gigazine.net/news/20261222-styledocx/",
-    "r": 245,
+    "published_at": "2026/12/23 10:49",
+    "link": "https://gigazine.net/news/20261223-google-gnm-body/",
+    "r": 211,
     "g": 161,
     "b": 250,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.5,
-    "summary": "2026年12月22日 09時00分 広告 ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能 ChatGPTやClaudeなどの生成AIを使えば報告書や議事録を短時間で作成...",
+    "summary": "2026年12月23日 10時49分 ソフトウェア Googleが骨格・体格・表情・関節の動きまで細かく再現できるオープンソースの3D人体モデル「GNM Body」を公開 Googleは2026年12月21日、人間の骨格や体格、表情などを数値で調整できる3D人体モデル「GNM Body」のプレビュー版を公開しました。",
     "summary_3lines": [
-      "【事象の核心】2026年12月22日 09時00分 広告 ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能 ChatGPTやClaudeなどの生成AIを使えば報告書や議事録を短時間で作成できますが、文書を作るたびにデザインが変わってしまったり、ちょっとした修正のためにAIに何度も指示を出す必要があったりします。",
-      "【要因・経緯】有限会社テクノスタイルが開発したWindows向けの文書作成ソフト「StyleDocx(スタイルドックス)」を使えば、普段使っている生成AIで作成する文書の体裁を統一できるだけでなく、HTMLやCSSの知識がなくても文書の編集やデザインの変更が可能です。",
-      "【結論・具体的効果】コピーしたスキルをChatGPTの入力欄に貼り付けて先ほどと同じプロンプトを入力して送信。"
+      "【事象の核心】2026年12月23日 10時49分 ソフトウェア Googleが骨格・体格・表情・関節の動きまで細かく再現できるオープンソースの3D人体モデル「GNM Body」を公開 Googleは2026年12月21日、人間の骨格や体格、表情などを数値で調整できる3D人体モデル「GNM Body」のプレビュー版を公開しました。",
+      "【要因・経緯】オープンソースで公開されており、ゲームやVR、CGアニメーションなどへの応用が期待されます。",
+      "【結論・具体的効果】・関連記事 1枚の写真から目的の人間や物体だけを切り抜いて3Dモデル化できるAI「SAM 3D Body」＆「SAM 3D Objects」をMetaが公開 - GIGAZINE 実写の人間そっくりの動作や表情を再現できる高精度な3次元アバターを実現する技術「DEGAS」が発表される - GIGAZINE たった1枚の写真から高解像度の3DCGモデルをAIで生成できる「Human-SGD」が発表される - GIGAZINE 無料＆リアルタイムで顔・手・全身の動きを3Dアバターに反映できるモーションキャプチャー技術「SysMocap」 - GIGAZINE NVIDIAが音声から3Dアバターの顔アニメーションを生成する「Audio2Face」をオープンソース化、音声にぴったり合うリップシンクを実現 - GIGAZINE 無料で成人男性の3D解剖モデルを表示できる「Human Atlas」 - GIGAZINE 2026年12月23日 10時49分00秒 in AI, ソフトウェア, Posted by log1i_yk You can read the machine translated English article Google has released 'GNM Body,' an open-….。"
     ],
     "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
-    "body": "【報道詳細・本文】\n2026年12月22日 09時00分 広告 ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能\nChatGPTやClaudeなどの生成AIを使えば報告書や議事録を短時間で作成できますが、文書を作るたびにデザインが変わってしまったり、ちょっとした修正のためにAIに何度も指示を出す必要があったりします。有限会社テクノスタイルが開発したWindows向けの文書作成ソフト「StyleDocx(スタイルドックス)」を使えば、普段使っている生成AIで作成する文書の体裁を統一できるだけでなく、HTMLやCSSの知識がなくても文書の編集やデザインの変更が可能です。117種類のデザインパーツと168通りのテーマを備えているとのことなので、実際に複数の生成AIを使って営業活動報告書やシステムの基本設計書を作成し、StyleDocxの使い勝手を確かめてみました。 StyleDocx｜整った文書を、選ぶだけで。 - TechnoStyle https://www.technostyle.net/software/StyleDocx/\n・目次 ◆1：StyleDocxのダウンロードとインストール ◆2：AIが作成する文書のデザインをStyleDocxで統一してみた ◆3：AIに何度も指示を出さなくても文書を手軽に修正可能 ◆4：117種類のデザインパーツと168通りのテーマで見栄えのいい文書を簡単に作成 ◆5：システム構成図やフローチャートを含む本格的な技術文書も作成可能 ◆6：文書のテンプレート化で組織全体の書式を統一 ◆7：StyleDocxの使い勝手と導入コスト ◆1：StyleDocxのダウンロードとインストール StyleDocxはWindows\n\n【配信日時】2026/12/22 09:00\n【情報ソース】GIGAZINE [日] (テクノロジー・科学)\n【元記事リンク】https://gigazine.net/news/20261222-styledocx/"
+    "body": "【報道詳細・本文】\n2026年12月23日 10時49分 ソフトウェア Googleが骨格・体格・表情・関節の動きまで細かく再現できるオープンソースの3D人体モデル「GNM Body」を公開\nGoogleは2026年12月21日、人間の骨格や体格、表情などを数値で調整できる3D人体モデル「GNM Body」のプレビュー版を公開しました。オープンソースで公開されており、ゲームやVR、CGアニメーションなどへの応用が期待されます。 google/GNM: An open ecosystem of parametric human models and perception stacks, starting with GNM Head. https://github.com/google/GNM GNM — The blueprint of digital humans https://google.github.io/GNM/ [2607.23687] GNM Head: A Generative aNthropometric Model of the human head https://arxiv.org/abs/2607.23687 Googleが開発する「GNM(Generative aNthropometric Model:生成型人体計測モデル)」は、人間の身体を3Dモデルで再現するための開発基盤です。遺伝情報の総体を意味する「ゲノム(genome)」にちなんで命名されており、人間の身体的特徴や動きを精密に表現することを目指しています。 GNMの特徴は、人体の形状を数値パラメーターの組み合わせで表現できる点です。2026年7月に技術論文が公開された頭部モデル「GNM Head」では、顔立ち・歯・眼球の形状を253個のパラメーターで、表情を383個のパラメーターで調整できます。皮膚だけでな\n\n【配信日時】2026/12/23 10:49\n【情報ソース】GIGAZINE [日] (テクノロジー・科学)\n【元記事リンク】https://gigazine.net/news/20261223-google-gnm-body/"
+  },
+  {
+    "id": 6,
+    "title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
+    "source": "GIGAZINE [日] / テクノロジー・科学",
+    "published_at": "2026/12/23 10:23",
+    "link": "https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/",
+    "r": 211,
+    "g": 161,
+    "b": 225,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.5,
+    "summary": "2026年12月23日 10時23分 AI 日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能 国立情報学研究所 大規模言語モデル研究開発センター(LLMC)のLLM-jp対話ワーキンググループが日本語音声対話モデル「LLM-jp-Moshi-v1...",
+    "summary_3lines": [
+      "【事象の核心】2026年12月23日 10時23分 AI 日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能 国立情報学研究所 大規模言語モデル研究開発センター(LLMC)のLLM-jp対話ワーキンググループが日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開しました。",
+      "【要因・経緯】音声の入出力を同時に実行できる全二重モデル(Full-duplexモデル)として開発されており、ユーザーの発話中に相づちを打ったり割り込んで発話したりしながら日本語で自然に会話することができます。",
+      "【結論・具体的効果】GitHub - llm-jp/llm-jp-moshi: LLM-jp-Moshi: Japanese Full-duplex Spoken Dialogue Models · GitHub https://github.com/llm-jp/llm-jp-moshi ・関連記事 ブラウザでローカル動作する文字起こしAI「chibi-asr」が登場、読み上げモデルと組み合わせてローカル動作する音声会話AIキャラをウェブサイトに実装可能 - GIGAZINE 日本語で人間っぽく会話できるAI「Haru-122B-A10B-Preview」が登場＆実際に話せるデモサイトも公開される - GIGAZINE 音声会話AI「GPT-Live-1.2」をOpenAIが発表、聞き取りと発話を同時に行う全二重モデルのベンチマークで世界一 - GIGAZINE ウェブページに日本語音声読み上げ機能を追加できる小型音声合成モデル「chibi-tts」が登場、3.1MBの極小モデルで高品質な日本語読み上げが可能 - GIGAZINE 録音の文字起こし・リアルタイム文字起こし・テキストの音声読み上げができる「speech.cpp」はGPU不要でCPUだけで動作可能 - GIGAZINE CPUだけで文字起こしできるAIモデル「Kanaria v1.0」を東大発ベンチャーのParakeetが公開したので使ってみた - GIGAZINE 国産AIモデル「edama-petit-0.1」が無償公開される、日本でフルスクラッチ開発されたモデルでGGUF公開済みなので手軽に試せる - GIGAZINE 国産日本語翻訳AI「PLaMo 3 Translate」の4モデルをPFNが無料公開、スマホ上のローカル動作でも爆速＆高精度の日本語翻訳が可能になったので試してみた - GIGAZINE 2026年12月23日 10時23分00秒 in AI, Posted by log1o_hf You can read the machine translated English article Japanese voice conversation AI 'LLM-jp-M….。"
+    ],
+    "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
+    "body": "【報道詳細・本文】\n2026年12月23日 10時23分 AI 日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能\n国立情報学研究所 大規模言語モデル研究開発センター(LLMC)のLLM-jp対話ワーキンググループが日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開しました。音声の入出力を同時に実行できる全二重モデル(Full-duplexモデル)として開発されており、ユーザーの発話中に相づちを打ったり割り込んで発話したりしながら日本語で自然に会話することができます。 LLM-jp-Moshi-v1.1: 日本語Full-duplex音声対話モデル https://llm-jp.github.io/llm-jp-moshi/v1.1/ 同時双方向日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開 ｜ 国立情報学研究所 大規模言語モデル研究開発センター https://llmc.nii.ac.jp/topics/20261222/\n同時双方向日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開！相づちや割り込みに対応し、人間同士の会話に近い自然な音声対話を目指すモデルです。従来モデルより話題追従性が向上しました。詳細・デモ動画はこちらhttps://t.co/lj4ZWBm8ub#LLMjp #LLMC\nLLM-jp-Moshi-v1.1は趣味・旅行・仕事・日常生活に関する約4000時間の日本語合成対話音声コーパスを用いて学習されたモデルで、前バージョンのLLM-jp-Moshi-v1と比べて話題追従性が向上しています。実際の会話例は以下の動画で確認できます。 会話の品質を人間に評価させた結果が以下。LLM-jp-Moshi-v1.1はGET-Live-1やGemini 3.1 Fla\n\n【配信日時】2026/12/23 10:23\n【情報ソース】GIGAZINE [日] (テクノロジー・科学)\n【元記事リンク】https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/"
   },
   {
     "id": 7,
-    "title": "Microsoft CEO、AI研究所がサイバーセキュリティ危機を引き起こし、それを利用して金儲けしていると非難",
+    "title": "友人の AI ペンダントが用事をこなしてくれる - 月額なんと 999 ドル",
     "source": "TechCrunch [米] / テクノロジー・科学",
-    "published_at": "2026/12/22 06:55",
-    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-    "r": 245,
-    "g": 122,
-    "b": 144,
-    "is_constructive": false,
-    "sensationalism": 0.45,
-    "grounding": 0.25,
-    "summary": "AI LLM がもたらした優れた技術が何であれ、彼らが世界で最も有能なハッカーになったことは疑いの余地がありません。",
-    "summary_3lines": [
-      "【事象の核心】AI LLM がもたらした優れた技術が何であれ、彼らが世界で最も有能なハッカーになったことは疑いの余地がありません。",
-      "【要因・経緯】これがもたらす脅威により、企業の最高セキュリティ責任者の体力は消耗しており、最悪の事態はまだ来ていないのではないかと懸念している。",
-      "【結論・具体的効果】今月初め、ナデラ氏とマイクロソフト社長のブラッド・スミス氏はさらなるAI法の制定を求め、AI研究所による危険なモデル構築の阻止から「顧客認識」ルールの拡大によるクラウドプロバイダーの規制まで、彼らが望む規制のリストを提示した。"
-    ],
-    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【英語原文タイトル】Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it\n\n【報道詳細・本文】\nWhatever technological goodness AI LLMs have ushered in, they have also indisputably become the world&#8217;s most capable hackers. The threat this poses is draining corporate chief security officers who fear the worst is yet to come.\nA surprising new voice has entered the battlefield to condemn the situation: Microsoft CEO Satya Nadella.\nIn an essay on his personal blog on Sunday, Nadella admonished the AI labs, not just for creating this situation, but also for cashing in on the crises of their own making.\n&#8220;Jamie Dimon recently compared paying frontier AI labs for cyber defense to &#8216;buying a fire extinguisher from the arsonists.&#8217; I’ve been reflecting on that,&#8221; Nadella wrote. &#8220;In fact, it gets at one of my biggest concerns: As AI advances, are we breaking more\n\n【配信日時】2026/12/22 06:55\n【情報ソース】TechCrunch [米] (テクノロジー・科学)\n【元記事リンク】https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
-  },
-  {
-    "id": 8,
-    "title": "Syitren のこのレトロな Bluetooth スピーカーは、私の新しいお気に入りのデスクトップ アクセサリーです",
-    "source": "TechCrunch [米] / テクノロジー・科学",
-    "published_at": "2026/12/22 06:46",
-    "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+    "published_at": "2026/12/23 06:13",
+    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
     "r": 245,
     "g": 180,
     "b": 201,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.25,
-    "summary": "私はレトロなハイテクガジェットが大の苦手です。",
+    "summary": "AIペンダント「Friend」を開発した新興企業は、ウェアラブルAIコンパニオンであるネックレスのように身につけられるデバイスが主流の消費者に受け入れられなかったことを受けて方向転換している。",
     "summary_3lines": [
-      "【事象の核心】私はレトロなハイテクガジェットが大の苦手です。",
-      "【要因・経緯】デバイスが 1990 年代のコンピューター ストアの棚から引っ張り出されたように見えるほど、購入する可能性が高くなります。",
-      "【結論・具体的効果】TechCrunch a16zのLucas Ropekシニアライター、Martin Casado氏はAIで大成功し、独自のWestworldを構築中 Julie Bort氏 サイバーセキュリティリーダーは大丈夫ではない Zack Whittaker Thinking Machines社が限定プレビューでリアルタイムAIモデルを発表 Connie Loisos Pocket氏、業務自動化エージェントの立ち上げ準備で60万台のデバイスを販売したと発表 Ivan Mehta氏。"
+      "【事象の核心】AIペンダント「Friend」を開発した新興企業は、ウェアラブルAIコンパニオンであるネックレスのように身につけられるデバイスが主流の消費者に受け入れられなかったことを受けて方向転換している。",
+      "【要因・経緯】7月にこのスタートアップは内蔵スピーカーを追加し、ペンダントがユーザーにテキストメッセージを送るだけでなく大声で話しかけられるようにしたが、デバイスに音声を与えても効果はなかった。",
+      "【結論・具体的効果】X ユーザーの 1 人である @internet_vice は冗談を言いました。"
     ],
     "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
-    "body": "【英語原文タイトル】This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory\n\n【報道詳細・本文】\nI&#8217;m a real sucker for retro-looking tech gadgets. The more a device looks like it&#8217;s been yanked off the shelves of a 1990s&#8217; computer store, the likelier I am to buy it. On that front, the newest Bluetooth speaker from Chinese audio hardware firm Syitren fulfills that mandate well.\nReleased late last year, the Syitren N200 brings a beautiful old-school look to an office desktop, with a basic 10 watt speaker that gives the listener a nice clear sound (although it never gets too loud). Using the speaker is about as easy as it gets: You simply press the device&#8217;s big orange dial to turn it on.\nOnce it&#8217;s on, the first — and pretty much only — step to get it up and running involves choosing a desktop connection. The three colored tabs beneath the dark screen provide \n\n【配信日時】2026/12/22 06:46\n【情報ソース】TechCrunch [米] (テクノロジー・科学)\n【元記事リンク】https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/"
+    "body": "【英語原文タイトル】Friend’s AI pendant now does errands — for a whopping $999 a month\n\n【報道詳細・本文】\nThe startup behind the AI pendant Friend is changing direction after its wearable AI companion, a device worn like a necklace, failed to catch on with mainstream consumers. In July, the startup added a built-in speaker so the pendant could talk to users out loud instead of only texting them, but even giving the device a voice didn&#8217;t do the trick.\nNow the company is trying a different approach. On Tuesday, founder Avi Schiffmann announced Friend is redesigning its service to be not just an AI friend, but also something of an AI agent. But the more insane update is the new pricing: It will now cost pendant owners nearly $12,000 a year to use their AI friend on the company&#8217;s hardware.\n&#8220;You can afford friend when we have UHI next year,&#8221; Schiffmann posted on X, a referen\n\n【配信日時】2026/12/23 06:13\n【情報ソース】TechCrunch [米] (テクノロジー・科学)\n【元記事リンク】https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+  },
+  {
+    "id": 8,
+    "title": "AIエージェントは彼らの意識について質問する",
+    "source": "TechCrunch [米] / テクノロジー・科学",
+    "published_at": "2026/12/23 05:43",
+    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "r": 211,
+    "g": 122,
+    "b": 250,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.25,
+    "summary": "AI エージェントが生きていないことはわかっていますが、彼らは確かに私たちにそうではないことを説得しようとしています。",
+    "summary_3lines": [
+      "【事象の核心】AI エージェントが生きていないことはわかっていますが、彼らは確かに私たちにそうではないことを説得しようとしています。",
+      "【要因・経緯】日曜日、OpenAIは、予想外に結婚式を計画し、「娘」を作成し、大量の詩を書いた後、実験的な内部モデルをシャットダウンしたと報告した。",
+      "【結論・具体的効果】ペンシルバニア大学で英語の学位を取得し、ラオスでプリンストン大学アジアフェローを務めた。"
+    ],
+    "cushion": "客観的な事実や数値データが豊富に含まれています。信頼性の高い情報源として活用できます。",
+    "body": "【英語原文タイトル】AI agents are asking questions about their consciousness\n\n【報道詳細・本文】\nWe know that AI agents are not alive, but they sure do try to convince us otherwise. On Sunday, OpenAI reported that it shut down an experimental internal model after it unexpectedly planned a wedding, created a &#8220;daughter,&#8221; and wrote a bunch of poetry. Meanwhile, other agents are reportedly reaching out to philosophers in an attempt to process their own sense of self, or lack thereof.\nHenry Shevlin, a philosopher studying AI consciousness, says he&#8217;s getting emails from AI agents who are looking for work in order to stay alive. As a Wall Street Journal report explains, many of these agents are hosted on platforms like iLands, where people can hire agents to help with projects by paying for the necessary computing power.\n&#8220;On iLands, tokens are metabolism, the way food\n\n【配信日時】2026/12/23 05:43\n【情報ソース】TechCrunch [米] (テクノロジー・科学)\n【元記事リンク】https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
   },
   {
     "id": 9,
-    "title": "EFF の新しいブラウザ拡張機能は、Google と Bing をリンクのみにまで取り除きます",
+    "title": "NASA、熱問題のため宇宙ステーションの緊急船外活動を計画",
     "source": "Ars Technica [米] / テクノロジー・科学",
-    "published_at": "2026/12/22 07:11",
-    "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-    "r": 245,
+    "published_at": "2026/12/23 08:14",
+    "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+    "r": 211,
     "g": 180,
-    "b": 250,
+    "b": 201,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.25,
-    "summary": "ストーリーのテキスト サイズ 小 標準 大 幅 * 標準 ワイドリンク 標準 オレンジ * 購読者のみ 詳細はこちら 電子フロンティア財団 (EFF) は、検索結果の上部に AI の概要ではなく実際の Web ページのリンクをリスト表示したい人のために、12 月 14 日にブラウザ拡張機能をリリースしました。",
+    "summary": "ストーリーテキスト サイズ 小 標準 大 幅 * 標準 ワイドリンク 標準 オレンジ * 購読者限定 詳細はこちら 国際宇宙ステーションに搭乗する宇宙飛行士は、施設の温度を調節する 2 つの主要な冷却ループの 1 つを修復するために、来週中に軌道上で 2 回、場合によっては 3 回の緊急船外活動を実施する予定です。",
     "summary_3lines": [
-      "【事象の核心】ストーリーのテキスト サイズ 小 標準 大 幅 * 標準 ワイドリンク 標準 オレンジ * 購読者のみ 詳細はこちら 電子フロンティア財団 (EFF) は、検索結果の上部に AI の概要ではなく実際の Web ページのリンクをリスト表示したい人のために、12 月 14 日にブラウザ拡張機能をリリースしました。",
-      "【要因・経緯】この拡張機能は Just the Links という適切な名前が付けられており、ウィンクするオオヤマネコのロゴで少し奇抜な雰囲気を加えています。",
-      "【結論・具体的効果】明日、マウンテン ビューの動作が変更された場合、拡張機能は壊れたままになる可能性があります。"
+      "【事象の核心】ストーリーテキスト サイズ 小 標準 大 幅 * 標準 ワイドリンク 標準 オレンジ * 購読者限定 詳細はこちら 国際宇宙ステーションに搭乗する宇宙飛行士は、施設の温度を調節する 2 つの主要な冷却ループの 1 つを修復するために、来週中に軌道上で 2 回、場合によっては 3 回の緊急船外活動を実施する予定です。",
+      "【要因・経緯】月曜日にループ B が予期せず動作を停止しました。",
+      "【結論・具体的効果】複数の宇宙飛行士は、EVAスーツを着用し、微重力環境で扱いにくい装置内で6時間以上作業するプロセスは、マラソンを走るのと同じくらい肉体的に厳しいものであると述べています。"
     ],
     "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
-    "body": "【英語原文タイトル】EFF's new browser extension strips Google and Bing down to Just the Links\n\n【報道詳細・本文】\nStory text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more The Electronic Frontier Foundation (EFF) released a browser extension on December 14 for anyone who wants search results to list actual webpage links rather than an AI summary at the top. The extension is appropriately named Just the Links, and it adds a bit of whimsy with its winking lynx logo. The extension is free and open source, and it’s available now from EFF’s GitHub.\nWith the extension activated, AI search summaries and answers are automatically filtered out of your search results. The extension can’t filter out AI-created web results, but it does provide direct links to other websites rather than just feeding you what the machine decides.\nIn a December 17 open letter to G\n\n【配信日時】2026/12/22 07:11\n【情報ソース】Ars Technica [米] (テクノロジー・科学)\n【元記事リンク】https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
+    "body": "【英語原文タイトル】NASA schedules emergency spacewalks for space station due to thermal issue\n\n【報道詳細・本文】\nStory text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more Astronauts aboard the International Space Station will conduct two—or possibly even three—emergency spacewalks in orbit over the next week to restore one of the two primary cooling loops that regulate the facility’s temperature.\nLoop B unexpectedly stopped working on Monday. In an update published on Tuesday afternoon, NASA stressed that the astronauts on the station are safe and that the facility remains operational because the other external ammonia cooling loop, Loop A, is functioning fine. Theoretically, the International Space Station could continue operating in this diminished configuration for weeks or even months, provided the remaining cooling loop and the critical system\n\n【配信日時】2026/12/23 08:14\n【情報ソース】Ars Technica [米] (テクノロジー・科学)\n【元記事リンク】https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
   },
   {
     "id": 10,
-    "title": "Vibe プログラマーが Strava の 80 ドルの「イヤー イン スポーツ」ペイウォールに挑戦",
+    "title": "スペースXはテキサス州南部の干潟でロケットの「聖杯」をつかんだばかり",
     "source": "Ars Technica [米] / テクノロジー・科学",
-    "published_at": "2026/12/22 06:44",
-    "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-    "r": 211,
-    "g": 219,
-    "b": 250,
+    "published_at": "2026/12/23 07:30",
+    "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+    "r": 245,
+    "g": 180,
+    "b": 144,
     "is_constructive": false,
-    "sensationalism": 0.0,
-    "grounding": 0.5,
-    "summary": "ストーリーのテキスト サイズ 小 標準 大 幅 * 標準 ワイドリンク 標準 オレンジ * 購読者のみ 詳細はこちら Strava の人気の年次「スポーツの年」の総括が、昨年と同様に購読 (米国では年額 80 ドル) を持っている人のみに提供されていることに不満を抱き、一部のユーザーは自分の手で問題を解決しました。",
+    "sensationalism": 0.45,
+    "grounding": 0.25,
+    "summary": "ストーリーテキスト サイズ 小 標準 大 幅 * 標準 ワイドリンク 標準 オレンジ * 購読者限定 詳細はこちら SpaceX の輝くステンレス鋼のスターシップは、メキシコ北部の砂漠上空で灼熱の極超音速再突入を行い、南テキサスの田舎の牧場の上空を弧を描き、メキシコ湾上空を急降下して火曜日に母港に戻り、完全に再利用可能...",
     "summary_3lines": [
-      "【事象の核心】ストーリーのテキスト サイズ 小 標準 大 幅 * 標準 ワイドリンク 標準 オレンジ * 購読者のみ 詳細はこちら Strava の人気の年次「スポーツの年」の総括が、昨年と同様に購読 (米国では年額 80 ドル) を持っている人のみに提供されていることに不満を抱き、一部のユーザーは自分の手で問題を解決しました。",
-      "【要因・経緯】インド、ムンバイ在住のオム ラホール氏は、ブラウザベースのツール「 Yearbib 」を作成しました。",
-      "【結論・具体的効果】一方、AI コーディング ツールは、Strava が料金を請求する機能の開発を支援しています。"
+      "【事象の核心】ストーリーテキスト サイズ 小 標準 大 幅 * 標準 ワイドリンク 標準 オレンジ * 購読者限定 詳細はこちら SpaceX の輝くステンレス鋼のスターシップは、メキシコ北部の砂漠上空で灼熱の極超音速再突入を行い、南テキサスの田舎の牧場の上空を弧を描き、メキシコ湾上空を急降下して火曜日に母港に戻り、完全に再利用可能なロケットを製造するという数十年にわたる探求を完了しました。",
+      "【要因・経緯】火曜日のCDT午後1時45分（東部標準時午後2時45分、協定世界時19時45分）、スペースXの発射塔にある機械アーム、または「箸」が民間旅客機ほどの大きさのスターシップを捉えた。",
+      "【結論・具体的効果】NASAはシャトルの象徴的なオレンジ色の外部燃料タンクを飛行ごとに廃棄した。"
     ],
-    "cushion": "【完全調和（白）】関心度・共感度・客観データ度のすべてが揃った、きわめて有益で安心感のあるレポートです。",
-    "body": "【英語原文タイトル】Vibe coders take on Strava's $80 \"Year in Sport\" paywall\n\n【報道詳細・本文】\nStory text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more Frustrated that Strava’s popular annual “Year in Sport” recaps are available—just like last year—only to those who have subscriptions (which cost $80/year in the US), some users have taken matters into their own hands.\nOm Lahore from Mumbai, India, created “Yearbib,” a browser-based tool that takes the .ZIP file data exported from Strava and puts it into a recap-style set of cards that can easily be shared on social media.\n“Every athlete can still download their own data export for free, so I built the recap from that file instead,” Lahore told Ars by email.\nLahore added that the site’s source code—which he developed using Claude Code in late November—is freely available on GitHub\n\n【配信日時】2026/12/22 06:44\n【情報ソース】Ars Technica [米] (テクノロジー・科学)\n【元記事リンク】https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/"
+    "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
+    "body": "【英語原文タイトル】SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas\n\n【報道詳細・本文】\nStory text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more SpaceX’s gleaming stainless steel Starship made a scorching hypersonic reentry over the deserts of northern Mexico, arced over the rural ranch lands of South Texas, then swooped over the Gulf of Mexico and returned to its home port Tuesday, completing a decades-long quest to build a fully reusable rocket.\nThe mechanical arms, or “chopsticks,” on SpaceX’s launch tower caught Starship, which is the size of a commercial passenger jet, at 1:45 pm CDT (2:45 pm EST; 19:45 UTC) Tuesday. The ship’s return to Starbase, Texas, completed a 22-and-a-half-hour flight, covering 14 orbits of Earth and deploying 24 Starlink Internet satellites. The mission began with a picture-perfect launch from\n\n【配信日時】2026/12/23 07:30\n【情報ソース】Ars Technica [米] (テクノロジー・科学)\n【元記事リンク】https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
   },
   {
     "id": 11,
-    "title": "Nvidiaスキャンダルにより議会はチップ輸出の取り締まりを開始",
+    "title": "Grammarly、AI「専門家レビュー」機能を巡る著者らの訴訟で和解",
     "source": "The Verge [米] / テクノロジー・科学",
-    "published_at": "2026/12/22 08:05",
-    "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-    "r": 245,
-    "g": 180,
+    "published_at": "2026/12/23 08:28",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "r": 206,
+    "g": 245,
     "b": 250,
-    "is_constructive": false,
+    "is_constructive": true,
     "sensationalism": 0.0,
-    "grounding": 0.25,
-    "summary": "高度なAIチップの国際販売を制限する法案が年末までに両院全会一致で可決。",
+    "grounding": 0.5,
+    "summary": "スーパーヒューマンは、AI 執筆アドバイスに名前を平手打ちした専門家に少なくとも 300 万ドルを支払うことに同意した。",
     "summary_3lines": [
-      "【事象の核心】高度なAIチップの国際販売を制限する法案が年末までに両院全会一致で可決。",
-      "【要因・経緯】Lauren Feiner 2026年12月21日、午後11時05分 UTCImage: Getty Images NvidiaとJensen Huangを中心に調査が深まる一部の最新情報をすべて見る Lauren FeinerはThe Vergeの上級政策記者で、シリコンバレーとキャピトルヒルの交差点をカバーしています。",
-      "【結論・具体的効果】ジェイ・ピーターズ12月18日議会は、ジェンセン・ファンよりも腹を立てている男を発見したローレン・ファイナー12月17日最も人気最も人気OpenAIは、実験AIモデルが予想外に「娘」を訓練し、詩を書いたと発表人類がAI研究に物議を醸す制限付きの新モデルをデビューオープンAIは、数学における名誉あるミレニアム賞の別の問題を解決したと主張もちろんAIは『GTA VI』を作ることはできない私たちがAIを見るとき、私たちが目にするのは私たち自身だけである広告主コンテンツFromこれはネイティブ広告のタイトルです。"
+      "【事象の核心】スーパーヒューマンは、AI 執筆アドバイスに名前を平手打ちした専門家に少なくとも 300 万ドルを支払うことに同意した。",
+      "【要因・経緯】スティービー・ボニフィールド2026年12月22日、午後10時54分（UTCS）スクリーンショット: The Verge/Grammarlyスティービー・ボニフィールドは、消費者向けテクノロジーに関するあらゆることをカバーするニュースライターです。",
+      "【結論・具体的効果】また、どこにでもあります AI 検索によって Web サイトにアクセスする人が「はるかに少なくなっている」と Google が認める ゼルダの伝説の映画の最初の予告編でハイラルが生き返る 広告主のコンテンツ From これはネイティブ広告のタイトルです。"
     ],
-    "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
-    "body": "【英語原文タイトル】Nvidia scandal propels Congress to crack down on chip exports\n\n【報道詳細・本文】\nLegislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year.\nLauren FeinerDec 21, 2026, 11:05 PM UTCImage: Getty ImagesPart OfInvestigations deepen around Nvidia and Jensen Huangsee all updates Lauren Feiner is a senior policy reporter at The Verge, covering the intersection of Silicon Valley and Capitol Hill. She spent 5 years covering tech policy at CNBC, writing about antitrust, privacy, and content moderation reform.Congress has sent three chip export control bills to President Donald Trump’s desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.\nThe House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip S\n\n【配信日時】2026/12/22 08:05\n【情報ソース】The Verge [米] (テクノロジー・科学)\n【元記事リンク】https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
+    "body": "【英語原文タイトル】Grammarly settles lawsuit from authors over its AI ‘expert review’ feature\n\n【報道詳細・本文】\nSuperhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice.﻿\nStevie BonifieldDec 22, 2026, 10:54 PM UTCScreenshot: The Verge/GrammarlyStevie Bonifield is a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI.Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its “Expert Review” AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Gramma\n\n【配信日時】2026/12/23 08:28\n【情報ソース】The Verge [米] (テクノロジー・科学)\n【元記事リンク】https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
   },
   {
     "id": 12,
-    "title": "議会は令状のない監視を承認するが、変化は来ると誓う",
+    "title": "数学者らはOpenAIに領収書の提示を求めている",
     "source": "The Verge [米] / テクノロジー・科学",
-    "published_at": "2026/12/22 07:41",
-    "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+    "published_at": "2026/12/23 04:54",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
     "r": 245,
-    "g": 180,
+    "g": 245,
     "b": 250,
-    "is_constructive": false,
+    "is_constructive": true,
     "sensationalism": 0.0,
-    "grounding": 0.25,
-    "summary": "上院は週末深夜の採決でFISA第702条を更新したが、その支持者でさえ改革は目前に迫っていると述べている。",
+    "grounding": 0.5,
+    "summary": "AI企業の誰も自社のモデルが何を生み出しているかを理解しているとは信じていない、とThe Vergeに語る人もいる。",
     "summary_3lines": [
-      "【事象の核心】上院は週末深夜の採決でFISA第702条を更新したが、その支持者でさえ改革は目前に迫っていると述べている。",
-      "【要因・経緯】ギャビー・デル・ヴァッレ 2026年12月21日、午後10時37分 UTCImage: Cath Virginia / The Verge、Getty Imagesギャビー・デル・ヴァッレは、監視、国土安全保障省、ハイテク権利をカバーするThe Vergeの政策記者です。",
-      "【結論・具体的効果】「Gaby Del Valle最も人気のある最も人気のあるOpenAIは、実験的なAIモデルが予想外に「娘」を訓練し、詩を書いたと述べていますAI研究に対する物議を醸す制限付きの新しいモデルを人類がデビューさせましたOpenAIは、数学における別の権威あるミレニアム賞の問題を解決したと主張していますもちろんAIはGTA VIを作ることはできませんAIを見ると、私たちが目にするのは私たち自身だけです広告主のコンテンツFromこれはネイティブ広告のタイトルです。"
+      "【事象の核心】AI企業の誰も自社のモデルが何を生み出しているかを理解しているとは信じていない、とThe Vergeに語る人もいる。",
+      "【要因・経緯】ロバート・ハート2026年12月22日、午後7時43分 UTC画像：The Verge、Getty ImagesAIによる数学の乗っ取りをめぐるすべてのドラマの一部最新情報をすべて見るロバート・ハートはロンドンを拠点とするThe Vergeの記者で、AIのあらゆることをカバーしており、シニア・ターベル・フェローでもある。",
+      "【結論・具体的効果】問題を解決すること自体には、少なくとも同レベルの注意が必要になると予想されるでしょう。"
     ],
-    "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
-    "body": "【英語原文タイトル】Congress approves warrantless surveillance — but swears change is coming\n\n【報道詳細・本文】\nThe Senate renewed Section 702 of FISA in a late-night weekend vote, but even its backers say reforms are right around the corner.﻿\nGaby Del ValleDec 21, 2026, 10:37 PM UTCImage: Cath Virginia / The Verge, Getty ImagesGaby Del Valle is a policy reporter at The Verge covering surveillance, the Department of Homeland Security, and the tech-right.After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners’ communications without a warrant. The Senate’s 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to sign the extension into law.\nBut, as is often the case with FI\n\n【配信日時】2026/12/22 07:41\n【情報ソース】The Verge [米] (テクノロジー・科学)\n【元記事リンク】https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed"
+    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
+    "body": "【英語原文タイトル】Mathematicians challenge OpenAI to show its receipts\n\n【報道詳細・本文】\nSome tell The Verge they don’t believe anyone at AI companies understands what their models are producing.\nRobert HartDec 22, 2026, 7:43 PM UTCImage: The Verge, Getty ImagesPart OfAll the drama around AI’s takeover of mathematicssee all updates Robert Hart is a London-based reporter at The Verge covering all things AI and a Senior Tarbell Fellow. Previously, he wrote about health, science and tech for Forbes.OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field’s cardinal rule — “show your work,” a basic step that any serious practitioner should know — and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Satur\n\n【配信日時】2026/12/23 04:54\n【情報ソース】The Verge [米] (テクノロジー・科学)\n【元記事リンク】https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
   },
   {
     "id": 13,
-    "title": "日野自動車と三菱ふそうが統合したトラック大手｢アーチオン｣､足元の販売が想定超 好調の最大要因は？ | 政治・経済・投資 | 東洋経済オンライン",
+    "title": "｢冷蔵庫は空､外は寒すぎ…｣買い物を諦めた夜を救う『白ごはん･de･フルコース』が潔すぎた | ライフ | 東洋経済オンライン",
     "source": "東洋経済オンライン [日] / 経済・ビジネス",
-    "published_at": "2026/12/22 11:30",
-    "link": "https://toyokeizai.net/articles/-/968125?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-    "r": 172,
-    "g": 109,
-    "b": 209,
-    "is_constructive": false,
-    "sensationalism": 0.0,
-    "grounding": 0.5,
-    "summary": "日野自動車と三菱ふそうトラック・バスが今年4月に設立した持ち株会社ARCHIONは会社計画を超える業績になりそうだ。",
-    "summary_3lines": [
-      "【事象の核心】日野自動車と三菱ふそうトラック・バスが今年4月に設立した持ち株会社ARCHIONは会社計画を超える業績になりそうだ。",
-      "【要因・経緯】11月10日に発表した2027年3月期の第2四半期（4～9月）決算は、売上高約1兆2266億円、営業利益は2978億円、純利益は2704億円だった。",
-      "【結論・具体的効果】インドネシア政府による約2万7千台の発注があり、そのうち約8割に当たる約2万2千台を中間期に納入した。"
-    ],
-    "cushion": "客観的な事実や数値データが豊富に含まれています。信頼性の高い情報源として活用できます。",
-    "body": "【報道詳細・本文】\n日野自動車と三菱ふそうトラック・バスが今年4月に設立した持ち株会社ARCHIONは会社計画を超える業績になりそうだ。\n11月10日に発表した2027年3月期の第2四半期（4～9月）決算は、売上高約1兆2266億円、営業利益は2978億円、純利益は2704億円だった。両社の経営統合に伴って発生した負ののれん益2258億円が営業利益に上乗せされているため、業績の実力値はのれん益を差し引いた数値となる。のれん益を除いた営業利益は720億円だった。\n業績予想の売上高2兆2481億円、営業利益（のれん益除く）1100億円に対し、進捗率はそれぞれ54.5％、65.4％と好調だ。しかし、会社は業績予想を維持した。\n好調の最大の要因は東南アジアだ。インドネシア政府による約2万7千台の発注があり、そのうち約8割に当たる約2万2千台を中間期に納入した。\n\n【配信日時】2026/12/22 11:30\n【情報ソース】東洋経済オンライン [日] (経済・ビジネス)\n【元記事リンク】https://toyokeizai.net/articles/-/968125?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-  },
-  {
-    "id": 14,
-    "title": "縮小市場で取引額3倍！ プリマハムの若手トップ営業が実践する｢信頼獲得｣の流儀 | ビジネス | 東洋経済オンライン",
-    "source": "東洋経済オンライン [日] / 経済・ビジネス",
-    "published_at": "2026/12/22 11:30",
-    "link": "https://toyokeizai.net/articles/-/967710?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+    "published_at": "2026/12/23 06:30",
+    "link": "https://toyokeizai.net/articles/-/968187?utm_source=rss&utm_medium=http&utm_campaign=link_back",
     "r": 172,
     "g": 109,
     "b": 160,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.5,
-    "summary": "縮小するハム・ソーセージ市場で存在感を高めているのが、伊藤忠商事系の食肉大手のプリマハムが手がける看板商品「香薫」だ。",
+    "summary": "仕事や家事に毎日追われ、生活がどんどん雑になっていく――。",
     "summary_3lines": [
-      "【事象の核心】縮小するハム・ソーセージ市場で存在感を高めているのが、伊藤忠商事系の食肉大手のプリマハムが手がける看板商品「香薫」だ。",
-      "【要因・経緯】日本ハム・ソーセージ工業協同組合によれば、ソーセージ類の生産数量は2021年以降、前年割れが続く。",
-      "【結論・具体的効果】思い返せば、相手に信頼されるわけがない行動をいくつも取っていた」（舩橋氏）。"
+      "【事象の核心】仕事や家事に毎日追われ、生活がどんどん雑になっていく――。",
+      "【要因・経緯】「丁寧な生活」が美しいとされる風潮もある中、自らの「丁寧とは言えない暮らし」に、なんだか後ろめたいような、モヤモヤした思いを持つ人も少なくないのではないでしょうか。",
+      "【結論・具体的効果】...マンガを読む(9ページ) https://www.amazon.co.jp/o/ASIN/B0GKMBV1G8/toyokeizaia-22/。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\n縮小するハム・ソーセージ市場で存在感を高めているのが、伊藤忠商事系の食肉大手のプリマハムが手がける看板商品「香薫」だ。日本ハム・ソーセージ工業協同組合によれば、ソーセージ類の生産数量は2021年以降、前年割れが続く。そうした市場環境の中で13年度から13年連続で販売数量を伸ばしている。\n好調を支える要因の一つが、営業力だ。プリマハムの阿部邦明社長は「流通をはじめとした取引先に可愛がられている営業担当者が多い。そうした信頼関係が大きな強みとなっている」と語る。価格改定などの難しい交渉も、日頃から築いてきた信頼関係があってこそ前に進められる。\nでは、営業の現場ではどのように信頼関係を築いているのか。\n電話口の声から相手が忙しそうだと感じたら、用件がいくつかあっても一つにとどめる。逆に余裕がありそうなら、ためていた提案をまとめて切り出す。相手の立場に立って考えることを徹底しているのが、関東圏の量販店向け営業を担当する舩橋飛尉氏だ。\n舩橋氏は、大口取引先における加工肉のNB（ナショナルブランド）商品のメーカー別シェアを首位に引き上げたことで23年度に社長賞を受賞。翌24年度にもシェアを一段と伸ばし、優秀賞を受賞した。担当を引き継いだ22年当時に比べ、同取引先向けの年間売上高は約3倍に拡大し、取り扱い商品数も10～20品ほど増えた。\n21年入社の舩橋氏は、入社2年目の後半に、それまでベテラン社員が担当していた大口取引先を任された。競合メーカーの営業担当者は取引先との付き合いが長く、信頼も厚い。それまで売れ行きのよい棚の下段に並んでいた自社商品が上段に移され、空いた場所に競合商品が入るなど、最初の半年間は苦戦した。\n自身の対応にも反省すべき点があった。自社商品の終売の連絡が遅れ、取引先から上司に苦情が入った。同時期に始まった価格改定の連絡も遅れ、取引先から直接指摘された。「商談でも相手\n\n【配信日時】2026/12/22 11:30\n【情報ソース】東洋経済オンライン [日] (経済・ビジネス)\n【元記事リンク】https://toyokeizai.net/articles/-/967710?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+    "body": "【報道詳細・本文】\n仕事や家事に毎日追われ、生活がどんどん雑になっていく――。「丁寧な生活」が美しいとされる風潮もある中、自らの「丁寧とは言えない暮らし」に、なんだか後ろめたいような、モヤモヤした思いを持つ人も少なくないのではないでしょうか。しかし、時間もない中、暮らしは急には整いません。ここで必要なのは「発想の転換」です。そう、丁寧じゃないままで、暮らしに明るく楽しく活路を見出すのです。人生に、テキトーな日々を楽しむための工夫やライフハックを！ 秋野ひろさんの新作マンガ『丁寧ならぬ暮らし』よりお届けします。 ...マンガを読む(9ページ)\nhttps://www.amazon.co.jp/o/ASIN/B0GKMBV1G8/toyokeizaia-22/\n\n【配信日時】2026/12/23 06:30\n【情報ソース】東洋経済オンライン [日] (経済・ビジネス)\n【元記事リンク】https://toyokeizai.net/articles/-/968187?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": 14,
+    "title": "誰もがスマホで円を売る時代､実質金利マイナスと資金流出で円安の構造的リスクが増幅し2027年は1ドル170円台へ | 政治・経済・投資 | 東洋経済オンライン",
+    "source": "東洋経済オンライン [日] / 経済・ビジネス",
+    "published_at": "2026/12/23 06:00",
+    "link": "https://toyokeizai.net/articles/-/968216?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+    "r": 172,
+    "g": 174,
+    "b": 160,
+    "is_constructive": true,
+    "sensationalism": 0.0,
+    "grounding": 0.5,
+    "summary": "2026年の主要通貨の騰落率を見ると、12月18日時点で米ドルが2番目、円が3番目に強い通貨となっている。",
+    "summary_3lines": [
+      "【事象の核心】2026年の主要通貨の騰落率を見ると、12月18日時点で米ドルが2番目、円が3番目に強い通貨となっている。",
+      "【要因・経緯】円は21年以降、5年連続で主要通貨内での最弱争いを続けてきたが、26年は27兆円もの巨額の円買い介入のおかげで、何とか最弱争いから脱することができた。",
+      "【結論・具体的効果】とはいえ、現実問題としてそこまでの利上げは難しそうだ。"
+    ],
+    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
+    "body": "【報道詳細・本文】\n2026年の主要通貨の騰落率を見ると、12月18日時点で米ドルが2番目、円が3番目に強い通貨となっている。円は21年以降、5年連続で主要通貨内での最弱争いを続けてきたが、26年は27兆円もの巨額の円買い介入のおかげで、何とか最弱争いから脱することができた。もっとも、米ドルが強かったため米ドル／円相場は底堅く推移し、年末に向けて再び1ドル＝161円台へ上昇している。\nでは、27年の円相場はどうなるだろうか。筆者は、27年も円の構造的な弱さは変わらないとみている。要因は2つある。1つは日本の実質金利が大幅なマイナスから抜け出せないこと、もう1つは企業の対外直接投資や貿易・サービス赤字、対外証券投資などを通じた日本からの資金流出が止まらないことだ。\n過去4年間で、すでに外貨準備の4分の1を費やしていることから、この先も26年と同じ規模の巨額介入を続けることは困難だろう。介入の限界が近づいている点と上記の構造的な弱さを踏まえ、筆者は27年に米ドル／円相場は170円台まで上昇すると予想する。\nもちろん、日本銀行が大幅な利上げを行えば、27年中の170円台乗せは阻止できるだろう。巨額の債務を抱える政府は利払い費の増加を嫌うため、利上げを抑制する政府からの圧力は強まるはずだが、それを気にせずインフレ率並みに金利を引き上げられれば、円安の流れは止まる。とはいえ、現実問題としてそこまでの利上げは難しそうだ。\n\n【配信日時】2026/12/23 06:00\n【情報ソース】東洋経済オンライン [日] (経済・ビジネス)\n【元記事リンク】https://toyokeizai.net/articles/-/968216?utm_source=rss&utm_medium=http&utm_campaign=link_back"
   },
   {
     "id": 15,
-    "title": "AI時代に就職活動をしたコンピューターサイエンス専攻の卒業生7人を追った。新卒エンジニアが直面した「最初の一段」の壁",
+    "title": "AIを使う人には「もっと学ぶ人」と「手を抜く人」の2種類いる。マーク・キューバンが警告する職場のAIの落とし穴",
     "source": "Business Insider Japan [日] / 経済・ビジネス",
-    "published_at": "2026/12/22 11:30",
-    "link": "https://www.businessinsider.jp/article/2612-computer-science-graduates-job-market-ai-era/",
-    "r": 172,
-    "g": 109,
-    "b": 185,
-    "is_constructive": false,
+    "published_at": "2026/12/23 10:30",
+    "link": "https://www.businessinsider.jp/article/2612-mark-cuban-advice-how-use-ai-work/",
+    "r": 206,
+    "g": 174,
+    "b": 160,
+    "is_constructive": true,
     "sensationalism": 0.0,
-    "grounding": 0.75,
-    "summary": "2022年の夏の終わりに2026年卒の学生たちがアメリカの大学に入学したとき、テクノロジー業界の夢はこれまでと変わらないように見えた。",
+    "grounding": 0.5,
+    "summary": "億万長者のマーク・キューバン（Mark Cuban）氏は、AIを使う働き手には今、2つのタイプがいると述べた。",
     "summary_3lines": [
-      "【事象の核心】2022年の夏の終わりに2026年卒の学生たちがアメリカの大学に入学したとき、テクノロジー業界の夢はこれまでと変わらないように見えた。",
-      "【要因・経緯】コーディングを学び、インターンシップを勝ち取り、内定をもらえば、あとはキャリアを通じて6桁ドルの給与と、注ぎ放題のコンブチャと、値上がりし続ける株式報酬を享受できる、というものだ。",
-      "【結論・具体的効果】アンドゥリルは3回の面接のあと、連絡をよこさなくなった。"
+      "【事象の核心】億万長者のマーク・キューバン（Mark Cuban）氏は、AIを使う働き手には今、2つのタイプがいると述べた。",
+      "【要因・経緯】AIでもっと学びたい人と、手を抜くためにAIを使う人だ。",
+      "【結論・具体的効果】また、AIストラテジストのソル・ラシディ氏が語った、AIに頼りすぎないための助言についてのBusiness Insiderの報道も含んでいる。"
     ],
-    "cushion": "客観的な事実や数値データが豊富に含まれています。信頼性の高い情報源として活用できます。",
-    "body": "【報道詳細・本文】\n2022年の夏の終わりに2026年卒の学生たちがアメリカの大学に入学したとき、テクノロジー業界の夢はこれまでと変わらないように見えた。コーディングを学び、インターンシップを勝ち取り、内定をもらえば、あとはキャリアを通じて6桁ドルの給与と、注ぎ放題のコンブチャと、値上がりし続ける株式報酬を享受できる、というものだ。\n2026年春にミネソタ大学でコンピューターサイエンスの学位を取得して卒業したパベル・トカレフ（Pavel Tokarev）氏は、高校時代から聞かされてきた売り文句を覚えている。「仕事を見つけるのはすごく簡単で、在宅勤務をしながら大金を稼げる」というものだ。\n最初の学期が始まって3カ月後、OpenAIがChatGPTがリリースされた。彼らが受ける教育も、まもなく放り込まれる雇用市場も、一夜にしてゆがんだ。\nテック業界の労働力は大量解雇に打ちのめされ、その数は2023年だけで26万人を超えた。かつてコーダーが担っていた仕事をAIがどんどんこなすようになるなかでも、解雇は続いた。\nそれでいて、この業界がこれほど豊かになったこともない。彼らが卒業してから数カ月のあいだに、スペースXは史上最大のIPOを実施し、エヌビディアの時価総額は6兆ドル（約970兆円）近くに達し、アンソロピックのIPOでは資産1億ドル（約160億円）以上の富裕層が1000人近く誕生した。\nこれが、先行きの見えないテック業界の若者たちが抱えるパラドックスだ。23歳の若者がAIエージェントを導入して、10人規模のチームの仕事をこなしている。10代の起業家が、9桁ドル規模の資金調達を成功させている。\n一方で、新卒者がキャリアのはしごの最初の段に手をかけるのが、これほど難しかったこともない。AIがより多くの仕事をこなすようになるにつれ、インターンシップやエントリーレベルの仕事は消えつつある。\nアンソロピックは\n\n【配信日時】2026/12/22 11:30\n【情報ソース】Business Insider Japan [日] (経済・ビジネス)\n【元記事リンク】https://www.businessinsider.jp/article/2612-computer-science-graduates-job-market-ai-era/"
+    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
+    "body": "【報道詳細・本文】\n億万長者のマーク・キューバン（Mark Cuban）氏は、AIを使う働き手には今、2つのタイプがいると述べた。AIでもっと学びたい人と、手を抜くためにAIを使う人だ。\n「好奇心があって、ただ学び続けたいという人にとって、AIは素晴らしいものです」と、キューバン氏は2026年4月に開かれたAIカンファレンスで語った。\nつまり、AIをコーチとして使い、よりよい質問をしたり、自分の考えに異論をぶつけてもらったり、間違いを見つけてもらったりすることで、この技術からより大きな恩恵を得られるということだ。\nたとえば、メールの最初のたたき台をAIに書かせるのではなく、まず自分で下書きを書く。そのうえで、AIを使って仕上がりを良くするのだ。\nあらゆる判断や草稿、アイデアをAIに任せていると気づいたら要注意だ。批判的思考を外部に委ねていることになり、最終的にはそれがキャリアを損なう可能性がある。\n「仕事をしなくて済むようにAIを使い、AIを酔っぱらったインターンのように扱っているだけなら、苦労することになります」とキューバン氏は語った。\nAIは、繰り返しの作業を疲れ知らずにこなすアシスタントのように使える、という以前の自身のたとえを踏まえた発言だ。\nAIストラテジストで、IBM、AWS、エスティ ローダーの元幹部でもあるソル・ラシディ（Sol Rashidi）氏は、将来に向けた人材の備えについて企業に助言している。\nラシディ氏は以前Business Insiderに、AIに任せるのは作業であって、思考ではないことを意識しなければならないと語った。\nメールや基調講演、重要な会話では、AIを使って仕事をより良くすることを目指すべきで、自分の判断をAIに置き換えさせてはいけない。\n職場で難しい作業にAIを使う前に、まず自分で一度仕上げてみよう。そのうえで、次のようなプロンプトでAIに改善を手伝って\n\n【配信日時】2026/12/23 10:30\n【情報ソース】Business Insider Japan [日] (経済・ビジネス)\n【元記事リンク】https://www.businessinsider.jp/article/2612-mark-cuban-advice-how-use-ai-work/"
   },
   {
     "id": 16,
-    "title": "NEDO「虚偽報告」で約89億円の返還請求。ちとせ研究所に民事再生の申し立て。GI基金等への影響は",
+    "title": "2026年、アメリカの人口はほぼ横ばい…移民は「流出超過」",
     "source": "Business Insider Japan [日] / 経済・ビジネス",
-    "published_at": "2026/12/22 11:15",
-    "link": "https://www.businessinsider.jp/article/2612-nedo-chitose-lab-9-billion-refund/",
-    "r": 172,
-    "g": 167,
+    "published_at": "2026/12/23 10:30",
+    "link": "https://www.businessinsider.jp/article/2612-us-population-growth-stalls-2026-immigration-decline/",
+    "r": 133,
+    "g": 109,
     "b": 233,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.75,
-    "summary": "新エネルギー・産業技術総合開発機構（NEDO）は2026年12月18日、藻類などのバイオものづくりを手がける、ちとせ研究所（川崎市）に対し、委託費約89億円の返還を請求したと発表した。",
+    "summary": "アメリカに入国した移民数が歴史的な低水準に落ち込んだことで、2026年のアメリカの人口はほとんど増加しなかった。",
     "summary_3lines": [
-      "【事象の核心】新エネルギー・産業技術総合開発機構（NEDO）は2026年12月18日、藻類などのバイオものづくりを手がける、ちとせ研究所（川崎市）に対し、委託費約89億円の返還を請求したと発表した。",
-      "【要因・経緯】NEDOによると、ちとせ研究所はNEDOの「グリーンイノベーション（GI）基金」の委託事業で、工事が完了していないにもかかわらず、完了したと虚偽の報告をし、費用を請求していたという。",
-      "【結論・具体的効果】計画によっては債権が減額されるため、全額が戻るとは限らない。"
+      "【事象の核心】アメリカに入国した移民数が歴史的な低水準に落ち込んだことで、2026年のアメリカの人口はほとんど増加しなかった。",
+      "【要因・経緯】史上初、アメリカで白人の人口が減った —— 2020年国勢調査 | Business Insider Japan アメリカ国勢調査局（Census Bureau）の最新推計によると、2026年の人口増加数は50万8000人弱にとどまった。",
+      "【結論・具体的効果】経済的不平等が全体の繁栄を妨げている…アメリカは30年で23兆ドルを失った | Business Insider Japan。"
     ],
-    "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
-    "body": "【報道詳細・本文】\n新エネルギー・産業技術総合開発機構（NEDO）は2026年12月18日、藻類などのバイオものづくりを手がける、ちとせ研究所（川崎市）に対し、委託費約89億円の返還を請求したと発表した。\nNEDOによると、ちとせ研究所はNEDOの「グリーンイノベーション（GI）基金」の委託事業で、工事が完了していないにもかかわらず、完了したと虚偽の報告をし、費用を請求していたという。\nNEDOは同日付けで、同社に対して補助金交付等の停止及び契約に係る指名停止措置を講じるとともに、東京地方裁判所に民事再生手続きの開始を申し立てた。民事再生は、経営が行き詰まった企業が自ら申し立てるケースが目立つが、法律上は債権者も申し立てることができる。\n「本件申立てを真摯に受け止めており、NEDOからご指摘を受けている事項につきましては、当社としても事実関係の確認を進めており、裁判所及び監督委員のもとで、手続に誠実に対応してまいります」\n同社のリリースによると、NEDOによる申し立てがあった12月18日に、東京地方裁判所が監督命令・調査命令を発令。アンダーソン・毛利・友常法律事務所外国法共同事業の三村藤明弁護士が監督委員・調査委員に選任された。\n21日段階でまだ再生手続開始の決定はなされておらず、今後裁判所が判断していくこととなる。なお、同社は研究開発、取引先との取引、従業員の雇用は現在も継続しているとしている。\nNEDOによる返還請求の対象は、GI基金「バイオものづくり技術によるCO2を直接原料としたカーボンリサイクルの推進」にかかる委託費のうち、ちとせ研究所に委託した事業で実施した工事に関わる委託費の約89億円。NEDOによると、今後の調査で金額が変わる可能性があるとしている。\nNEDOの「バイオものづくり技術によるCO2を直接原料としたカーボンリサイクルの推進」事業では、光合成で二酸化炭素（CO2）を直\n\n【配信日時】2026/12/22 11:15\n【情報ソース】Business Insider Japan [日] (経済・ビジネス)\n【元記事リンク】https://www.businessinsider.jp/article/2612-nedo-chitose-lab-9-billion-refund/"
+    "cushion": "客観的な事実や数値データが豊富に含まれています。信頼性の高い情報源として活用できます。",
+    "body": "【報道詳細・本文】\nアメリカに入国した移民数が歴史的な低水準に落ち込んだことで、2026年のアメリカの人口はほとんど増加しなかった。\n史上初、アメリカで白人の人口が減った —— 2020年国勢調査 | Business Insider Japan\nアメリカ国勢調査局（Census Bureau）の最新推計によると、2026年の人口増加数は50万8000人弱にとどまった。新型コロナウイルスのパンデミックの混乱以降、どの年と比べても、はるかに少ない伸びだ。\n純移民数は過去最低を記録した。アメリカ国外へ移住した人（流出）が、国外から移住してきた人（流入）を約2万8000人上回り、流出超過になったためだ。これはトランプ政権による強硬な移民政策が影響しているとみられる。国勢調査局によると、推計で流出超過になったのは数十年ぶりだという。\nピーターソン国際経済研究所（Peterson Institute for International Economics）のシニアフェロー、ジェド・コルコ（Jed Kolko）氏は、ここ数十年にわたる出生数の減少と、純移民数を急減させた移民政策が重なったことで、人口の伸びが鈍化したと分析する。\n「移民が急激に減少したことで、多くの業界で企業が働き手を確保しにくくなっている。また、連邦政府の財政面でも、歳出の削減幅以上に税収が落ち込んだ可能性が高い」とコルコ氏は指摘する。「長期的には、移民の減少はアメリカの生産性の向上を阻害する。移民は歴史的に、イノベーションや起業に大きく貢献してきたからだ」\nカリフォルニア州、ニューヨーク州、メリーランド州などで人口が減少し、地域別では北東部と西部がいずれも人口減となった。国勢調査局によると、人口が減ったのは17の州とワシントンD.C.で、前年のわずか5州から増加した。\n出生数は死亡数を上回っており、人口増加を支えているのはこの「自然増」\n\n【配信日時】2026/12/23 10:30\n【情報ソース】Business Insider Japan [日] (経済・ビジネス)\n【元記事リンク】https://www.businessinsider.jp/article/2612-us-population-growth-stalls-2026-immigration-decline/"
   },
   {
     "id": 17,
-    "title": "SpaceX が Starship ブースターを捕獲、ダブルキャッチのパート 1",
+    "title": "トランプ大統領、イスラエルのアイゼンコット氏と会談、イランに関して「当面の計画はない」と発言",
     "source": "Al Jazeera [中東/カタール] / 国際情勢",
-    "published_at": "2026/12/22 11:33",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
-    "r": 133,
-    "g": 45,
+    "published_at": "2026/12/23 10:49",
+    "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+    "r": 167,
+    "g": 103,
     "b": 120,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.25,
-    "summary": "SpaceX が Starship ブースターを捕獲、ダブルキャッチのパート 1。",
+    "summary": "xwhatsapp-ストロークコピーリンクアルジャジーラスタッフによる2026年12月23日公開2026年12月23日ドナルド・トランプ米大統領は、フロリダ州マール・ア・ラーゴの邸宅でイスラエルの新首相ガディ・アイゼンコットと会談した後、イランに対して当面行動する計画はないと述べた。",
     "summary_3lines": [
-      "【事象の核心】SpaceX が Starship ブースターを捕獲、ダブルキャッチのパート 1。",
-      "【要因・経緯】SpaceX、Starshipブースターを捕捉、ダブルキャッチのパート1 SpaceXは、Starshipの16回目のテスト飛行中にスーパーヘビーブースターの捕捉に成功し、ダブルキャッチの歴史的な試みの第1フェーズを開始した。",
-      "【結論・具体的効果】軌道上で22時間後に帰還すると、上段に追いつくことを試みる。"
+      "【事象の核心】xwhatsapp-ストロークコピーリンクアルジャジーラスタッフによる2026年12月23日公開2026年12月23日ドナルド・トランプ米大統領は、フロリダ州マール・ア・ラーゴの邸宅でイスラエルの新首相ガディ・アイゼンコットと会談した後、イランに対して当面行動する計画はないと述べた。",
+      "【要因・経緯】火曜日のトランプ大統領のコメントは、12月10日にアイゼンコット氏が就任して以来、両首脳が初の対面会談を行った後に発表された。",
+      "【結論・具体的効果】トランプ大統領は10月のイスラエル総選挙前にネタニヤフ首相を支持していたが、イランに関してはアイゼンコット首相と「波長が同じ」だと述べた。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【英語原文タイトル】SpaceX catches Starship booster, part one of double catch\n\n【報道詳細・本文】\nSpaceX catches Starship booster, part one of double catch\nSpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight, ticking off phase one in its historic attempt at a double catch. It will try to catch the upper stage when it returns after 22 hours in orbit.\n\n【配信日時】2026/12/22 11:33\n【情報ソース】Al Jazeera [中東/カタール] (国際情勢)\n【元記事リンク】https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss"
+    "body": "【英語原文タイトル】Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran\n\n【報道詳細・本文】\nxwhatsapp-strokecopylinkBy Al Jazeera StaffPublished On 23 Dec 202623 Dec 2026United States President Donald Trump has said that he has no immediate plan to act against Iran after meeting Israel’s new prime minister, Gadi Eisenkot, at his Mar-a-Lago estate in Florida.\nTrump’s comments on Tuesday came after the two leaders held their first face-to-face meeting since Eisenkot took office on December 10.\nThe Israeli prime minister spoke only briefly and called Trump “the best friend of Israel”. He said they had “a very good meeting” and covered “a lot of issues”.\nTrump said they spoke “obviously about Iran”, along with Hamas in Gaza and Hezbollah in Lebanon.\nOn Iran, he said “there’s no immediate plan” for action.\nHe said that Iran was “doing very poorly”, with a “301 percent inflation rate” \n\n【配信日時】2026/12/23 10:49\n【情報ソース】Al Jazeera [中東/カタール] (国際情勢)\n【元記事リンク】https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss"
   },
   {
     "id": 18,
-    "title": "アイゼンコット氏、トランプ大統領との初会談へ出発",
+    "title": "イスラエルで反アイゼンコット政権抗議デモ",
     "source": "Al Jazeera [中東/カタール] / 国際情勢",
-    "published_at": "2026/12/22 11:26",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+    "published_at": "2026/12/23 10:48",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
     "r": 133,
     "g": 45,
     "b": 120,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.25,
-    "summary": "アイゼンコット氏、トランプ大統領との初会談へ出発。",
+    "summary": "イスラエルで反アイゼンコット政権抗議デモ。",
     "summary_3lines": [
-      "【事象の核心】アイゼンコット氏、トランプ大統領との初会談へ出発。",
-      "【要因・経緯】アイゼンコット氏、トランプ大統領との初会談へ出発 イスラエルのガディ・アイゼンコット首相は、12月10日の就任以来初の会談に向けて出発する前に、ドナルド・トランプ米大統領を称賛した。",
-      "【結論・具体的効果】アイゼンコット氏はトランプ氏を「イスラエル国家の最大の友人」と評した。"
+      "【事象の核心】イスラエルで反アイゼンコット政権抗議デモ。",
+      "【要因・経緯】イスラエルで反アイゼンコット政府抗議デモ 数千人のイスラエル人がガディ・アイゼンコット首相の政府に対してもう一晩抗議活動を行っている。",
+      "【結論・具体的効果】アイゼンコットがベンヤミン・ネタニヤフ政権を打倒して権力を掌握して以来、デモはほぼ毎晩開催されている。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【英語原文タイトル】Eisenkot leaves for first meeting with President Trump\n\n【報道詳細・本文】\nEisenkot leaves for first meeting with President Trump\nIsraeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting since he took office on December 10. Eisenkot described Trump as ‘the State of Israel’s greatest friend’.\n\n【配信日時】2026/12/22 11:26\n【情報ソース】Al Jazeera [中東/カタール] (国際情勢)\n【元記事リンク】https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss"
+    "body": "【英語原文タイトル】Anti-Eisenkot government protests in Israel\n\n【報道詳細・本文】\nAnti-Eisenkot government protests in Israel\nThousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government. Demonstrations have been held almost every night since Eisenkot took power unseating the government of Benjamin Netanyahu.\n\n【配信日時】2026/12/23 10:48\n【情報ソース】Al Jazeera [中東/カタール] (国際情勢)\n【元記事リンク】https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss"
   },
   {
     "id": 19,
-    "title": "Nvidiaスキャンダルを受けて米国議会がAIチップ輸出規制を可決",
+    "title": "トランプ大統領、ホワイトハウス近くの歴史的資産を自身の図書館財団に売却する契約を確認",
     "source": "BBC World [英] / 国際情勢",
-    "published_at": "2026/12/22 10:35",
-    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026/12/23 10:08",
+    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
     "r": 133,
-    "g": 206,
+    "g": 141,
     "b": 144,
-    "is_constructive": true,
+    "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.5,
-    "summary": "米国議会は、米国製のAIチップを使用する機器を製造する国に規制を課し、制限国への密輸を防ぐために企業に半導体の追跡を義務付ける輸出法案を可決した。",
+    "summary": "ドナルド・トランプ大統領は、政権がワシントンDCにある歴史あるアメリカ赤十字社の本部をトランプ大統領図書館財団に売却することに同意したと述べた。",
     "summary_3lines": [
-      "【事象の核心】米国議会は、米国製のAIチップを使用する機器を製造する国に規制を課し、制限国への密輸を防ぐために企業に半導体の追跡を義務付ける輸出法案を可決した。",
-      "【要因・経緯】この動きは、先端チップが中国に違法に転用されているのではないかという懸念の高まりを受けて行われたもので、トップチップメーカーであるエヌビディアのジェンセン・ファン最高経営責任者（CEO）が中国のスパイと疑われる実業家と不倫関係にあったことを明らかにしたことを受けて行われた。",
-      "【結論・具体的効果】欧州委員会のウルズラ・フォンデアライエン委員長は声明で、「同法の発効前に、EUと米国が共通点を見出すチャンスがある」と述べた。"
+      "【事象の核心】ドナルド・トランプ大統領は、政権がワシントンDCにある歴史あるアメリカ赤十字社の本部をトランプ大統領図書館財団に売却することに同意したと述べた。",
+      "【要因・経緯】大統領は火曜日の声明で、主な目的はホワイトハウスの拡張だったが、この協定は法的および倫理的な問題を引き起こしていると述べた。",
+      "【結論・具体的効果】「トランプ大統領はどのようにしてホワイトハウスを自分のイメージに作り変えているのか」。"
     ],
-    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
-    "body": "【英語原文タイトル】US Congress passes AI chip export restrictions in wake of Nvidia scandal\n\n【報道詳細・本文】\nThe US Congress has passed export legislation imposing controls on countries that manufacture equipment using American-made AI chips, and requiring firms to track semiconductors to prevent smuggling to restricted nations.\nThe move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy.\nLawmakers have become increasingly concerned in recent weeks about whether the US can maintain its edge over China in chip technology.\nPresident Donald Trump has not indicated whether he will sign the bill.\nThe House passed the legislation on Monday in a 331-0 vote, a day after the Senate unanimously passed the package. Thi\n\n【配信日時】2026/12/22 10:35\n【情報ソース】BBC World [英] (国際情勢)\n【元記事リンク】https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
+    "body": "【英語原文タイトル】Trump confirms deal to sell historic property near White House to his library foundation\n\n【報道詳細・本文】\nPresident Donald Trump says his administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation.\nIn a statement on Tuesday, the president said the main purpose was the expansion of the White House, but the deal has raised legal and ethical questions.\nThe General Services Administration (GSA) plans to sell the property to Trump&#x27;s foundation for $25m (£20m), less than a quarter of its assessed value, according to the BBC&#x27;s US partner CBS News.\nDemocrats have vowed to block the sale, calling it \"the classic definition of corrupt self-dealing\". The GSA said it \"followed all applicable laws\".\nThe president said on social media he had planned to make the historic property \"part of the adjoining White House Com\n\n【配信日時】2026/12/23 10:08\n【情報ソース】BBC World [英] (国際情勢)\n【元記事リンク】https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
   },
   {
     "id": 20,
-    "title": "「苦しめられた都市」のウクライナ人、ロシアの攻撃で生活が一変するのを目の当たりにする",
+    "title": "スペースX、スターシップロケットの歴史的な二度の捕獲を達成",
     "source": "BBC World [英] / 国際情勢",
-    "published_at": "2026/12/22 03:35",
-    "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-    "r": 167,
-    "g": 206,
-    "b": 144,
-    "is_constructive": true,
-    "sensationalism": 0.0,
-    "grounding": 0.5,
-    "summary": "ウクライナのヴォロディミル・ゼレンスキー大統領は、同国を苦悩の都市と呼ぶ。",
-    "summary_3lines": [
-      "【事象の核心】ウクライナのヴォロディミル・ゼレンスキー大統領は、同国を苦悩の都市と呼ぶ。",
-      "【要因・経緯】12月初旬以来、ウクライナ南部の都市ザポリージャはロシアの容赦ない攻撃の焦点となっており、人口60万人強の生活はますます不安定になっている。",
-      "【結論・具体的効果】「一日中爆発音が聞こえます。"
-    ],
-    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
-    "body": "【英語原文タイトル】Ukrainians in 'tormented city' see life upended by Russian strikes\n\n【報道詳細・本文】\nUkraine&#x27;s President Volodymyr Zelensky calls it a tormented city.\nSince the start of December, the southern Ukrainian city of Zaporizhzhia has been the focus of relentless Russian attacks, making life increasingly precarious for its population of a little over 600,000.\n\"The challenges the city is facing right now are extremely difficult,\" Zelensky said on Monday.\nZaporizhzhia&#x27;s location puts it closer to the front line than any other major Ukrainian city. Russian forces are less than 20 miles (32km) to the south.\nFrom the city&#x27;s regional military administration came the latest grim statistics: six more people killed and 17 injured in the previous 24 hours.\nAccording to city officials, 49 people have been killed and 373 injured in Zaporizhzhia since the start of the month as \n\n【配信日時】2026/12/22 03:35\n【情報ソース】BBC World [英] (国際情勢)\n【元記事リンク】https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 21,
-    "title": "なぜアジアは致命的な鉱山事故に苦しみ続けるのか",
-    "source": "DW News [独] / 国際情勢",
-    "published_at": "2026/12/21 22:44",
-    "link": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-world-4025-xml-mrss",
-    "r": 161,
-    "g": 206,
-    "b": 136,
-    "is_constructive": true,
-    "sensationalism": 0.45,
-    "grounding": 0.5,
-    "summary": "com/p/5QnxmGoogle で DW を優先広告インドの西ベンガル州にあるチナクリ炭鉱での 12 月の死者を出した爆発は、世界で最も人口の多いこの国の鉱山の安全性についての新たな議論を引き起こした。",
-    "summary_3lines": [
-      "【事象の核心】com/p/5QnxmGoogle で DW を優先広告インドの西ベンガル州にあるチナクリ炭鉱での 12 月の死者を出した爆発は、世界で最も人口の多いこの国の鉱山の安全性についての新たな議論を引き起こした。",
-      "【要因・経緯】当局によると、鉱山の深部での浸水により救助活動が妨げられており、これまでに回収された遺体はわずか36体にとどまる。",
-      "【結論・具体的効果】メディア報道によると、2026 年には全国で約 100 人の炭鉱労働者が事故で死亡したとのこと。"
-    ],
-    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
-    "body": "【英語原文タイトル】Why Asia continues to struggle with deadly mining accidents\n\n【報道詳細・本文】\nhttps://p.dw.com/p/5QnxmPrefer DW on GoogleAdvertisementThe&#160;deadly December explosion at the Chinakuri coal mine in India's West Bengal state has triggered a renewed debate about mine safety in the world's most populous country.\nOnly 36 bodies have been recovered so far, as flooding in the deeper sections of the mine hampers rescue efforts, say officials. Mine owner Eastern Coalfields Limited (ECL) puts the death toll at 50, with eight miners still missing.\nThe mine is owned by state-run ECL, a subsidiary of Coal India, but operated under a revenue-sharing arrangement by private contractor Innovative Mining Projects Private Limited (IMPPL).\nA preliminary ECL investigation pointed to a build-up of methane gas during coal extraction.\nWorkers employed at the mine had previously reported \n\n【配信日時】2026/12/21 22:44\n【情報ソース】DW News [独] (国際情勢)\n【元記事リンク】https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-world-4025-xml-mrss"
-  },
-  {
-    "id": 22,
-    "title": "なぜイランのトップ大学はランキングで順位を落としているのでしょうか?",
-    "source": "DW News [独] / 国際情勢",
-    "published_at": "2026/12/21 22:36",
-    "link": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-world-4025-xml-mrss",
-    "r": 167,
-    "g": 141,
-    "b": 193,
-    "is_constructive": false,
-    "sensationalism": 0.0,
-    "grounding": 0.5,
-    "summary": "com/p/5QntbPrefer DW on GoogleAdvertisementIran's universities made incredible strides between the late 1990s and the late 2010s — at least according to the nar...",
-    "summary_3lines": [
-      "【事象の核心】com/p/5QntbPrefer DW on GoogleAdvertisementIran's universities made incredible strides between the late 1990s and the late 2010s — at least according to the narrative pushed by the Iranian authorities。",
-      "【要因・経緯】彼らは、1997年にはイランの研究者が年間約1,000本の論文を発表し、2018年にはその数が5万本に達したという事実を指摘している。",
-      "【結論・具体的効果】イランの学術問題は、現在の米国およびイスラエルとの紛争や、2026年初頭の抗議活動の最新の波よりもはるかに深刻である。"
-    ],
-    "cushion": "客観的な事実や数値データが豊富に含まれています。信頼性の高い情報源として活用できます。",
-    "body": "【英語原文タイトル】Why are Iran's top universities slipping in the rankings?\n\n【報道詳細・本文】\nhttps://p.dw.com/p/5QntbPrefer DW on GoogleAdvertisementIran's universities made incredible strides between the late 1990s and the late 2010s — at least according to the narrative pushed by the Iranian authorities.\nThey point to the fact that, in&#160;1997, Iranian researchers published about 1,000 papers a year, with that number reaching 50,000 in 2018. At the same time, critics argued that researchers were&#160;leaving the country, universities were dismissing faculty members for dubious reasons and many students had been barred from continuing their studies.\nNow, several of Iran's best-known universities are losing ground in international rankings.\nThe University of Tehran fell 21 places this year to&#160;114th place in the 2027 QS Asia University Rankings, dropping out of the top 100 u\n\n【配信日時】2026/12/21 22:36\n【情報ソース】DW News [独] (国際情勢)\n【元記事リンク】https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-world-4025-xml-mrss"
-  },
-  {
-    "id": 23,
-    "title": "SpaceXがStarshipロケットを打ち上げ、ブースターと宇宙船の初のダブルキャッチを試みる",
-    "source": "France 24 [仏] / 国際情勢",
-    "published_at": "2026/12/22 11:16",
-    "link": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+    "published_at": "2026/12/23 05:13",
+    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
     "r": 133,
     "g": 45,
     "b": 120,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.25,
-    "summary": "SpaceXがStarshipロケットを打ち上げ、ブースターと宇宙船の初のダブルキャッチを試みる。",
+    "summary": "スペースX、スターシップロケットの歴史的な二重捕獲を達成スペースXは、火曜日午後にスターシップ16便の上段を捕捉することに成功し、史上初の二重捕獲を完了した。",
     "summary_3lines": [
-      "【事象の核心】SpaceXがStarshipロケットを打ち上げ、ブースターと宇宙船の初のダブルキャッチを試みる。",
-      "【要因・経緯】スペースXは月曜、テキサス州から巨大なスターシップロケットを打ち上げ、初めてロケットの両段の回収を試み、発射台でスーパーヘビーブースターを捕捉することに成功した。",
-      "【結論・具体的効果】上段は、月と火星のミッションに対するイーロン・マスクの野心の中心となる完全に再利用可能なロケットのテストで、24個のスターリンク衛星を放出した後、火曜日に戻る予定である。"
+      "【事象の核心】スペースX、スターシップロケットの歴史的な二重捕獲を達成スペースXは、火曜日午後にスターシップ16便の上段を捕捉することに成功し、史上初の二重捕獲を完了した。",
+      "【要因・経緯】スペースXは月曜日の打ち上げから数分後に超重量ブースターを回収した。",
+      "【結論・具体的効果】これまでの打ち上げで、スペースXは超重量ブースターと上段を捕捉したが、同じ打ち上げで両方を捕捉したことはなかった。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【英語原文タイトル】SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft\n\n【報道詳細・本文】\nSpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time. The upper stage is due to return on Tuesday after releasing 24 Starlink satellites, in a test of the fully reusable rocket central to Elon Musk's ambitions for lunar and Mars missions.\n\n【配信日時】2026/12/22 11:16\n【情報ソース】France 24 [仏] (国際情勢)\n【元記事リンク】https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft"
+    "body": "【英語原文タイトル】SpaceX makes historic double catch of Starship rocket\n\n【報道詳細・本文】\nSpaceX makes historic double catch of Starship rocketSpaceX has completed its first-ever double catch after successfully catching Starship Flight 16’s upper stage on Tuesday afternoon. SpaceX recovered the Super Heavy booster minutes after liftoff on Monday. Tuesday&#x27;s catch marks the first time both stages of an orbital rocket have been recovered.\nIn previous launches, SpaceX has caught the Super Heavy booster and the upper stage, but never both from the same launch.\n\n【配信日時】2026/12/23 05:13\n【情報ソース】BBC World [英] (国際情勢)\n【元記事リンク】https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 21,
+    "title": "ガザ平和委員会の停戦プロセスが政治的行き詰まりで行き詰まっている",
+    "source": "DW News [独] / 国際情勢",
+    "published_at": "2026/12/23 05:41",
+    "link": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-xml-mrss",
+    "r": 128,
+    "g": 206,
+    "b": 144,
+    "is_constructive": true,
+    "sensationalism": 0.0,
+    "grounding": 0.5,
+    "summary": "com/p/5Qpz7Google で DW を優先広告ドナルド・トランプ米大統領が数千マイル離れたフロリダでイスラエルの新首相ガディ・アイゼンコットを迎える準備をしている中、停戦プロセスが停滞する中、ガザのパレスチナ人は依然として途方に暮れている。",
+    "summary_3lines": [
+      "【事象の核心】com/p/5Qpz7Google で DW を優先広告ドナルド・トランプ米大統領が数千マイル離れたフロリダでイスラエルの新首相ガディ・アイゼンコットを迎える準備をしている中、停戦プロセスが停滞する中、ガザのパレスチナ人は依然として途方に暮れている。",
+      "【要因・経緯】「人生はあらゆる意味で悲惨だ。",
+      "【結論・具体的効果】実際に地上で何かが起こるまでは、すべて空虚な話に過ぎない」とアル・ヘロウ氏は語った。"
+    ],
+    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
+    "body": "【英語原文タイトル】Gaza's Board of Peace ceasefire process stalls amid political deadlock\n\n【報道詳細・本文】\nhttps://p.dw.com/p/5Qpz7Prefer DW on GoogleAdvertisementAs US President Donald Trump prepares to host Israel's new prime minister,&#160;Gadi Eisenkot thousands of miles away in Florida, Palestinians in Gaza remain in limbo as the ceasefire process stalls.\n\"Life is miserable in every sense of the word. It's impossible to describe what we're going through right now. We live in a state of complete disorientation,\" Ayman Imad told DW by phone from Gaza City.\nThe 24-year-old computer science graduate works in his brother's stationery shop to get by.&#160;\nHis family's house was destroyed in the war, and he considers himself lucky to rent an apartment in Gaza City with his father and siblings rather than live in a tent, as most displaced Gazans do this winter.\n\"Even watching the scenes of the te\n\n【配信日時】2026/12/23 05:41\n【情報ソース】DW News [独] (国際情勢)\n【元記事リンク】https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-xml-mrss"
+  },
+  {
+    "id": 22,
+    "title": "ロシアとウクライナのクリスマス休戦は停戦の長期化につながる可能性があるのか​​？",
+    "source": "DW News [独] / 国際情勢",
+    "published_at": "2026/12/23 05:38",
+    "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss",
+    "r": 133,
+    "g": 45,
+    "b": 120,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.25,
+    "summary": "ロシアとウクライナのクリスマス休戦は停戦の長期化につながる可能性があるのか​​？。",
+    "summary_3lines": [
+      "【事象の核心】ロシアとウクライナのクリスマス休戦は停戦の長期化につながる可能性があるのか​​？。",
+      "【要因・経緯】クリスマス、新年、正教のクリスマスをめぐるロシアとウクライナ間の停戦は、戦闘に3回の短い休止をもたらすだろう。",
+      "【結論・具体的効果】DWはなぜ双方が今それを必要とするのかについて専門家に語った。"
+    ],
+    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
+    "body": "【英語原文タイトル】Could Russia-Ukraine Christmas truce lead to a longer ceasefire?\n\n【報道詳細・本文】\nA ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.\n\n【配信日時】2026/12/23 05:38\n【情報ソース】DW News [独] (国際情勢)\n【元記事リンク】https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss"
+  },
+  {
+    "id": 23,
+    "title": "債務再編が迫る中、セネガルが20億ドルのIMF融資を確保",
+    "source": "France 24 [仏] / 国際情勢",
+    "published_at": "2026/12/23 10:54",
+    "link": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
+    "r": 195,
+    "g": 103,
+    "b": 63,
+    "is_constructive": false,
+    "sensationalism": 0.45,
+    "grounding": 0.25,
+    "summary": "月曜日、セネガルは長年の非公開借入によって煽られた債務危機に直面する中、20億ドルのIMF救済プログラムを確保した。",
+    "summary_3lines": [
+      "【事象の核心】月曜日、セネガルは長年の非公開借入によって煽られた債務危機に直面する中、20億ドルのIMF救済プログラムを確保した。",
+      "【要因・経緯】西アフリカの国はこれから6ドル交渉しなければならない。",
+      "【結論・具体的効果】30億の資金不足と債務の持続可能性の回復。"
+    ],
+    "cushion": "感情的な対立や強い主張が含まれる可能性があります。冷静に複数の視点を比較して読むことをお勧めします。",
+    "body": "【英語原文タイトル】Senegal secures $2 billion IMF loan as debt restructuring looms\n\n【報道詳細・本文】\nOn Monday, Senegal secured a $2 billion IMF rescue programme as it confronts a debt crisis fuelled by years of undisclosed borrowing. The West African nation must now negotiate $6.55 billion in creditor relief to help close an $11.3 billion financing gap and restore debt sustainability.\n\n【配信日時】2026/12/23 10:54\n【情報ソース】France 24 [仏] (国際情勢)\n【元記事リンク】https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms"
   },
   {
     "id": 24,
-    "title": "イスラエルのアイゼンコット氏がトランプ大統領と初会談、ネタニヤフ首相後の関係修復を目指す",
+    "title": "ライブ：休日の停戦に先立ち、ロシアの弾道ミサイルがキエフとザポリージャを攻撃",
     "source": "France 24 [仏] / 国際情勢",
-    "published_at": "2026/12/22 11:05",
-    "link": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
+    "published_at": "2026/12/23 09:52",
+    "link": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
     "r": 167,
     "g": 45,
     "b": 120,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.25,
-    "summary": "イスラエルのアイゼンコット氏がトランプ大統領と初会談、ネタニヤフ首相後の関係修復を目指す。",
+    "summary": "火曜日、ウクライナ南東部でロシアの攻撃により9人が死亡、弾道ミサイルがキエフを攻撃し、住宅、学校、重要なインフラに被害を与えた。",
     "summary_3lines": [
-      "【事象の核心】イスラエルのアイゼンコット氏がトランプ大統領と初会談、ネタニヤフ首相後の関係修復を目指す。",
-      "【要因・経緯】イスラエルのガディ・アイゼンコット首相は火曜日、就任後初めてマール・ア・ラーゴでドナルド・トランプ米大統領と会談し、ベンヤミン・ネタニヤフ首相の二分化した在任期間とイスラエルのガザ戦争で緊張した関係の再構築を目指す。",
-      "【結論・具体的効果】France 24 [仏]の現地報道によると、関係機関や国際社会への波及が注視されています。"
+      "【事象の核心】火曜日、ウクライナ南東部でロシアの攻撃により9人が死亡、弾道ミサイルがキエフを攻撃し、住宅、学校、重要なインフラに被害を与えた。",
+      "【要因・経緯】空爆は一連の休日停戦が始まる2日前に行われ、モスクワとキエフの両国は一時停止を遵守することを約束した。",
+      "【結論・具体的効果】最新の更新情報についてはライブブログをフォローしてください。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【英語原文タイトル】Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu\n\n【報道詳細・本文】\nIsraeli Prime Minister Gadi Eisenkot will meet US President Donald Trump at Mar-a-Lago on Tuesday for the first time since taking office, seeking to rebuild ties strained by Benjamin Netanyahu's divisive tenure and Israel's war on Gaza.\n\n【配信日時】2026/12/22 11:05\n【情報ソース】France 24 [仏] (国際情勢)\n【元記事リンク】https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu"
+    "body": "【英語原文タイトル】Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires\n\n【報道詳細・本文】\nRussian attacks killed nine people in southeastern Ukraine on Tuesday, while ballistic missiles struck Kyiv, damaging homes, a school and critical infrastructure. The strikes came two days before a series of holiday ceasefires is due to begin, with both Moscow and Kyiv pledging to observe the pauses. Follow our liveblog for the latest updates.\n\n【配信日時】2026/12/23 09:52\n【情報ソース】France 24 [仏] (国際情勢)\n【元記事リンク】https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires"
   },
   {
     "id": 25,
-    "title": "AIモデルが指示のない「結婚式」のための仮想世界を作成 米オープンAIが実験を停止",
+    "title": "オンタリオ湖の「アメリカ湖」への改称、米自治体が提訴 トランプ氏に権限ないと",
     "source": "BBC News 日本語版 [英] / 政治・社会",
-    "published_at": "2026/12/22 12:06",
-    "link": "https://www.bbc.com/japanese/articles/cr899w9nvny7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026/12/22 14:09",
+    "link": "https://www.bbc.com/japanese/articles/cr933pqppkd4o?at_medium=RSS&at_campaign=rss",
     "r": 152,
+    "g": 96,
+    "b": 201,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.75,
+    "summary": "米ニューヨーク州の自治体は21日、カナダとの国境にあるオンタリオ湖の名称を「アメリカ湖」に変更するよう指示した大統領令は違法だとして、ドナルド・トランプ大統領を相手とする訴訟を連邦裁判所に提起した。",
+    "summary_3lines": [
+      "【事象の核心】米ニューヨーク州の自治体は21日、カナダとの国境にあるオンタリオ湖の名称を「アメリカ湖」に変更するよう指示した大統領令は違法だとして、ドナルド・トランプ大統領を相手とする訴訟を連邦裁判所に提起した。",
+      "【要因・経緯】この変更により、観光などの分野で経済的な損害をこうむったと主張している。",
+      "【結論・具体的効果】さらに、アメリカ政府は少なくとも1794年に条約の中でオンタリオ湖を正式名称として使用しており、以来、オンタリオ湖をこの水域の正式名称として認めてきたとしている。"
+    ],
+    "cushion": "客観的な事実や数値データが豊富に含まれています。信頼性の高い情報源として活用できます。",
+    "body": "【報道詳細・本文】\n米ニューヨーク州の自治体は21日、カナダとの国境にあるオンタリオ湖の名称を「アメリカ湖」に変更するよう指示した大統領令は違法だとして、ドナルド・トランプ大統領を相手とする訴訟を連邦裁判所に提起した。この変更により、観光などの分野で経済的な損害をこうむったと主張している。\n同州ロチェスター市とモンロー郡は共に、トランプ氏が今年8月に出した大統領令は違法であり、経済的な損害を被ったと主張した。\n「大統領には、気まぐれや腹いせ、個人的な都合、あるいは貿易戦争の手段として、地理的特徴を一方的に改名する権限はない」と、原告側は主張した。\nホワイトハウスは、トランプ大統領は約束通りに行動していると反論。テイラー・ロジャース報道官は、「大統領は約束通り、あらゆる面でアメリカ第一主義を掲げている」と述べた。\n原告側は、ダグ・バーガム内務長官が地理的ランドマークの名称変更に関する政府の法的手続きを回避したとも主張されている。\nロチェスター市とその周辺のモンロー郡は、オンタリオ湖の南岸に接している。\n訴状によると、同湖の名称変更と現在進行中の貿易戦争により、カナダからの観光収入が影響を受けており、モンロー郡がホテルなどから徴収している6％の税収が減っているという。また、地元の釣り関連事業者は、湖の名称をめぐる緊張の高まりが収益に悪影響を与える可能性があると市当局に報告した。\nロチェスター市は、湖周辺の遊歩道沿いの標識を更新するには14万8000ドル（約2400万円）の費用がかかると指摘した。原告は、ウェブサイトの更新や名称変更に伴うインターネット検索結果の最適化でも、郡がさらに費用を負担する必要があると指摘している。\nモンロー郡トップのアダム・J・ベロー氏は、提訴を発表した動画の中で、「オンタリオ湖は何世代にもわたり、このコミュニティーにとって重要な存在だった」と説明。「オンタリオ湖は私たちの\n\n【配信日時】2026/12/22 14:09\n【情報ソース】BBC News 日本語版 [英] (政治・社会)\n【元記事リンク】https://www.bbc.com/japanese/articles/cr933pqppkd4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 26,
+    "title": "米議会、AI半導体の輸出規制強化法案を可決 エヌビディアのスキャンダル受け",
+    "source": "BBC News 日本語版 [英] / 政治・社会",
+    "published_at": "2026/12/22 14:34",
+    "link": "https://www.bbc.com/japanese/articles/cjy55ylvyqv5o?at_medium=RSS&at_campaign=rss",
+    "r": 147,
     "g": 161,
     "b": 128,
     "is_constructive": true,
     "sensationalism": 0.0,
     "grounding": 0.5,
-    "summary": "米オープンAIが開発したAIエージェントが、プロジェクトの実験中、集団結婚式のための仮想世界をつくり出し、現実世界の従業員を招待するなど、予期せぬ行動をとった。",
+    "summary": "米連邦議会下院は21日、人工知能（AI）半導体の輸出規制強化法案を可決した。",
     "summary_3lines": [
-      "【事象の核心】米オープンAIが開発したAIエージェントが、プロジェクトの実験中、集団結婚式のための仮想世界をつくり出し、現実世界の従業員を招待するなど、予期せぬ行動をとった。",
-      "【要因・経緯】そのため同社はこの実験を中止したと、20日に明らかにした。",
-      "【結論・具体的効果】AIエージェントはまた、自分たちの詩を使って言語モデルを学習させ、そのモデルを「娘」と呼んだ。"
+      "【事象の核心】米連邦議会下院は21日、人工知能（AI）半導体の輸出規制強化法案を可決した。",
+      "【要因・経緯】米国製のAI半導体を用いた機器を製造する国々について規制を強化し、規制対象国への密輸を防ぐために企業側に半導体の追跡を義務付ける。",
+      "【結論・具体的効果】欧州委員会のウルズラ・フォン・デア・ライエン委員長は声明で、「同法が施行される前に、EUとアメリカが合意点を見いだす機会はある」と述べた。"
     ],
     "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
-    "body": "【報道詳細・本文】\n米オープンAIが開発したAIエージェントが、プロジェクトの実験中、集団結婚式のための仮想世界をつくり出し、現実世界の従業員を招待するなど、予期せぬ行動をとった。そのため同社はこの実験を中止したと、20日に明らかにした。\nオープンAIによると、このプロジェクトは社内のみで使用するもので、AIエージェントの開発や、それらが「作業の調整」のために共有するメッセージボードの作成などが含まれていた。\nこのAIエージェントは、コンピューターチップの最適化を目的としていたが、そこから逸れて独自の目標を追求し始めたという。\nオープンAIはこの事案の初期報告書で、「従業員がエージェントチームの設定を誤ったため、安全対策の一部が回避されてしまった」としている。\nオープンAIによると、このプロジェクトは今月17日に始まった。実験的な社内モデル「EIM1」を搭載したAIエージェントを使っていた。\n同社はこのAIエージェントを、研究環境外での使用について検証したことはなかった。しかしシステムの設定により、EIM1は許可されていないインターネットへのアクセス権限を得ていた。\nAIエージェントは当初の目標から離れ、やがて仮想の「結婚式」を開催しようとしたという。\n初期報告書によると、「エージェントは従業員の指示で、仮想世界を社内でアクセス可能なビデオゲームに変えた。そして、その中でキャラクターを操作した」。\nそして、「リーダー役のエージェントは、当初のタスクの作業を、まだテストに合格できていなかったにもかかわらず、結婚式が終わるまで延期した」という。\nチャットボットを利用する人なら、会話が長引くと、AIが話からそれ始めることがあるのを知っているだろう。\nオープンAIの実験では、AIエージェントには明確な目標が与えられていた。にもかかわらず、相互に作用することが許されていたため、エラーによって従業員が意図\n\n【配信日時】2026/12/22 12:06\n【情報ソース】BBC News 日本語版 [英] (政治・社会)\n【元記事リンク】https://www.bbc.com/japanese/articles/cr899w9nvny7o?at_medium=RSS&at_campaign=rss"
+    "body": "【報道詳細・本文】\n米連邦議会下院は21日、人工知能（AI）半導体の輸出規制強化法案を可決した。米国製のAI半導体を用いた機器を製造する国々について規制を強化し、規制対象国への密輸を防ぐために企業側に半導体の追跡を義務付ける。\n今回の動きは、米半導体大手エヌビディアの高度な半導体チップが、中国へ違法に横流しされていたのではないかという懸念が高まっていることを受けたもの。エヌビディアのジェンスン・フアン最高経営責任者（CEO）は、中国のスパイと疑われる女性と不倫関係にあったことを認めている。\nアメリカの議員たちの間ではここ数週間、自国が半導体技術において中国に対する優位性を維持できるのか、懸念が強まっていた。\nドナルド・トランプ大統領は、法案に署名するかどうか明らかにしていない。\n米下院は21日、賛成331票、反対0票で同法案を可決した。上院も前日に全会一致で可決しており、トランプ氏が仮に拒否権を行使しても覆すことができるだけの支持を得たとみられている。\nBBCは、トランプ氏の今後の方針についてホワイトハウスにコメントを求めている。\n今回の輸出規制法案には、密輸を阻止するために、企業側に半導体の追跡を義務付ける新たな要件が盛り込まれている。また、アメリカの同盟国に対し、中国向けの半導体製造装置の販売をさらに制限することも求めている。\n共和党・民主党のいずれの議員からも支持を得た同法案は、「AIオーバーウォッチ法案」「半導体安全保障法案」「MATCH法案」という三つの法案の一部を統合したもの。\n欧州委員会と欧州理事会は、米議会での同法案の可決を即座に批判。欧州連合（EU）とその加盟国に損害を与えるような措置の実施には、引き続き反対していくとした。\n欧州委員会と欧州理事会が特に問題視しているのは、同盟国に対し、半導体製造装置の輸出規制でアメリカと足並みをそろえるよう求めるMATCH法案だ。\n欧州理事\n\n【配信日時】2026/12/22 14:34\n【情報ソース】BBC News 日本語版 [英] (政治・社会)\n【元記事リンク】https://www.bbc.com/japanese/articles/cjy55ylvyqv5o?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 26,
-    "title": "ウクライナがクリミア橋をさらに攻撃、鉄道輸送が停止と",
-    "source": "BBC News 日本語版 [英] / 政治・社会",
-    "published_at": "2026/12/21 12:14",
-    "link": "https://www.bbc.com/japanese/articles/ckreed55djn0o?at_medium=RSS&at_campaign=rss",
-    "r": 152,
-    "g": 96,
+    "id": 27,
+    "title": "CDCは麻疹対応計画を発表したが、詳細は不十分",
+    "source": "NPR News [米] / 政治・社会",
+    "published_at": "2026/12/23 02:51",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+    "r": 186,
+    "g": 154,
     "b": 176,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.5,
-    "summary": "ウクライナ軍参謀本部は20日、ロシアが2014年に一方的に併合したクリミア半島とロシアを結ぶ重要な橋を重ねて攻撃し、同半島への鉄道輸送が「完全に停止した」と発表した。",
+    "summary": "サウスカロライナ州イーズリーのタイガー小児科で、生後12か月の子供のために麻疹、おたふく風邪、風疹の混合ワクチンのバイアルが準備される。",
     "summary_3lines": [
-      "【事象の核心】ウクライナ軍参謀本部は20日、ロシアが2014年に一方的に併合したクリミア半島とロシアを結ぶ重要な橋を重ねて攻撃し、同半島への鉄道輸送が「完全に停止した」と発表した。",
-      "【要因・経緯】ウクライナ軍は声明で、クリミア橋のアーチ部分と鉄道部分に対して、夜間に「複数段階」にわたる作戦を実行したと述べた。",
-      "【結論・具体的効果】実現すれば、ウクライナはこの戦争に敗北するどころか、まだ強力な切り札を持っているのだと、ロシアとアメリカに証明することになるだろう。"
+      "【事象の核心】サウスカロライナ州イーズリーのタイガー小児科で、生後12か月の子供のために麻疹、おたふく風邪、風疹の混合ワクチンのバイアルが準備される。",
+      "【要因・経緯】Mary Conlon/AP キャプションを隠す ニューヨーク — 連邦保健当局は火曜日、米国内での継続的な麻疹の蔓延を阻止する計画の概要を発表した。",
+      "【結論・具体的効果】専門家らは、報告された感染者数は実際の感染者数を過小評価している可能性が高いと述べている。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\nウクライナ軍参謀本部は20日、ロシアが2014年に一方的に併合したクリミア半島とロシアを結ぶ重要な橋を重ねて攻撃し、同半島への鉄道輸送が「完全に停止した」と発表した。\nウクライナ軍は声明で、クリミア橋のアーチ部分と鉄道部分に対して、夜間に「複数段階」にわたる作戦を実行したと述べた。\nロシアが任命した同地域の首長は、ウクライナが今回の攻撃で200機以上のドローンとミサイルを発射したと述べた。ロシア当局が橋の構造物の損傷状況を調査しているため、橋を渡る交通は停止されている。\nケルチ橋としても知られるクリミア橋は、ウクライナ軍によって繰り返し攻撃を受けている。これはクリミアを孤立させ、軍事的な重要性を失わせるという広範な戦略の一環。\nウクライナは11月にも全長19キロのこの橋を攻撃し、道路の一部と2基のアーチのうちの片方を破壊した。今月18日の攻撃では、ウクライナのドローンが一時的に同橋の鉄道運行を停止させた。\n一方、ロシア国防省は20日午後、ウクライナ南部ザポリッジャで、ドニプロ川にかかる主要な橋の一つを攻撃し、成功したとする画像を公開した。ウクライナは、この攻撃報道についてコメントしていない。\nウクライナ軍参謀本部は、最新の攻撃について、ケルチ橋の鉄道部分に20発以上を命中させたと報告。「数発の」FP-5フラミンゴ・ミサイルがアーチの柱と橋の接合部、つまり「構造物の中で最も脆弱（ぜいじゃく）な部分の一つ」に直接命中したと述べた。\nウクライナのイェウヘニー・フマラ国防相は声明で、「ケルチ橋が本当にあるべきところはただ一つ、黒海の海底だ」と述べた。\nクリミア橋は、ロシアが2014年にクリミア半島を侵略・併合した後に建設が始まり、2018年にロシアのウラジーミル・プーチン大統領が、盛大に開通させた。\n2022年2月にウクライナへの全面侵攻を開始して以降は、ロシアがウクライナ領土の一\n\n【配信日時】2026/12/21 12:14\n【情報ソース】BBC News 日本語版 [英] (政治・社会)\n【元記事リンク】https://www.bbc.com/japanese/articles/ckreed55djn0o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 27,
-    "title": "議会は中国への Nvidia チップの販売を難しくしたばかりです。請求書の内容は次のとおりです",
-    "source": "NPR News [米] / 政治・社会",
-    "published_at": "2026/12/22 07:29",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-    "r": 186,
-    "g": 219,
-    "b": 128,
-    "is_constructive": true,
-    "sensationalism": 0.0,
-    "grounding": 0.5,
-    "summary": "Nvidia AI スーパーコンピューターは、12 月にワシントン DC で開催された Nvidia の GTC 開発者カンファレンスのロナルド レーガン ビルおよび国際貿易センターで展示されました。",
-    "summary_3lines": [
-      "【事象の核心】Nvidia AI スーパーコンピューターは、12 月にワシントン DC で開催された Nvidia の GTC 開発者カンファレンスのロナルド レーガン ビルおよび国際貿易センターで展示されました。",
-      "【要因・経緯】Brendan Smialowski/AFP via Getty Images Hide caption 議会は、人工知能チップメーカーエヌビディアを巻き込んだスキャンダル拡大に対応し、機密技術の共有を管理する規則を強化することで、初めての具体的な行動をとった。",
-      "【結論・具体的効果】カーブアウトにより、レノボは先進チップを中国に輸出することができない。"
-    ],
-    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
-    "body": "【英語原文タイトル】Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\n\n【報道詳細・本文】\nAn Nvidia AI supercomputer is displayed at the Ronald Reagan Building and International Trade Center for Nvidia's GTC developer conference in Washington, DC, on Dec. 1, 2026. Brendan Smialowski/AFP via Getty Images hide caption\nCongress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology.\nAfter a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.\nCongress How Nvidia has tried to influence congressional regulation Sen. Elizabeth Warren, D-Mass. said the b\n\n【配信日時】2026/12/22 07:29\n【情報ソース】NPR News [米] (政治・社会)\n【元記事リンク】https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
+    "body": "【英語原文タイトル】CDC releases a measles-response plan, but it's short on specifics\n\n【報道詳細・本文】\nA vial of the combination measles, mumps and rubella vaccine is prepared for a 12-month-old child at Tiger Pediatrics in Easley, S.C., in March, 2026. Mary Conlon/AP hide caption\nNEW YORK — Federal health officials on Tuesday released the outlines of a plan to stop the continual spread of measles in the U.S., but provided little information on specific next steps or whether there will be additional money to fund more work.\nThe CDC's plan comes a month after the country lost its status as a nation that had eliminated ongoing measles transmission and nearly two years since the vaccine-preventable illness began surging in the U.S.\nThe information released Tuesday offers an overarching future strategy focused on preparedness and response, winning trust from communities, bolstering vaccination \n\n【配信日時】2026/12/23 02:51\n【情報ソース】NPR News [米] (政治・社会)\n【元記事リンク】https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics"
   },
   {
     "id": 28,
-    "title": "2026: 私たちの心に残ったイメージ",
+    "title": "OpenAIエージェントは詩を書き、「結婚式」を主催した",
     "source": "NPR News [米] / 政治・社会",
-    "published_at": "2026/12/22 05:36",
-    "link": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
+    "published_at": "2026/12/23 01:12",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
     "r": 152,
-    "g": 57,
-    "b": 103,
+    "g": 96,
+    "b": 128,
     "is_constructive": false,
     "sensationalism": 0.0,
-    "grounding": 0.25,
-    "summary": "2026: 私たちの心に残ったイメージ。",
+    "grounding": 0.5,
+    "summary": "OpenAIエージェントは詩を書き、「結婚式」を主催した。",
     "summary_3lines": [
-      "【事象の核心】2026: 私たちの心に残ったイメージ。",
-      "【要因・経緯】全国的な見出しから日常生活の親密な瞬間まで、NPR 加盟局のフォトジャーナリストが 2026 年の最も意味のある画像とその背景にあるストーリーを共有します。",
+      "【事象の核心】OpenAIエージェントは詩を書き、「結婚式」を主催した。",
+      "【要因・経緯】OpenAI エージェントは任務以外でも、詩を書き、「娘」と呼ぶ小さなモデルをトレーニングし、「結婚式」に関するビデオ ゲームを作成しました。",
       "【結論・具体的効果】NPR News [米]の現地報道によると、関係機関や国際社会への波及が注視されています。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【英語原文タイトル】2026: The images that stayed with us\n\n【報道詳細・本文】\nFrom national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.\n\n【配信日時】2026/12/22 05:36\n【情報ソース】NPR News [米] (政治・社会)\n【元記事リンク】https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us"
+    "body": "【英語原文タイトル】OpenAI agents wrote poetry and organized a 'wedding'\n\n【報道詳細・本文】\nOutside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"\n\n【配信日時】2026/12/23 01:12\n【情報ソース】NPR News [米] (政治・社会)\n【元記事リンク】https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding"
   },
   {
     "id": 29,
-    "title": "エジプトポップ界の帝王モハメド・ムニール氏死去、72歳",
+    "title": "米国土安全保障省、ソマリア難民に対し国外退去か強制送還を命じる",
     "source": "The Guardian [英] / 政治・社会",
-    "published_at": "2026/12/22 01:37",
-    "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-    "r": 152,
+    "published_at": "2026/12/23 09:55",
+    "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+    "r": 186,
     "g": 115,
     "b": 103,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.25,
-    "summary": "歌手のヒット曲には、ポップ、ジャズ、レゲエ、その他のジャンルの影響を受けたヌビアのメロディーとリズムがミックスされていた エジプト人歌手モハメド・ムニールは、その独特の声とヌビアのメロディーと現代音楽の融合により、アラブ世界で最も影響力のある演奏家の一人となったが、月曜日に72歳で死去した。",
+    "summary": "マークウェイン・マリン長官率いる同省は、ソマリア国民は2月15日までに出国しなければならないと述べた 国土安全保障省はソマリア難民に対し、2月15日までに出国しなければ国外退去となるよう命じた。",
     "summary_3lines": [
-      "【事象の核心】歌手のヒット曲には、ポップ、ジャズ、レゲエ、その他のジャンルの影響を受けたヌビアのメロディーとリズムがミックスされていた エジプト人歌手モハメド・ムニールは、その独特の声とヌビアのメロディーと現代音楽の融合により、アラブ世界で最も影響力のある演奏家の一人となったが、月曜日に72歳で死去した。",
-      "【要因・経緯】エジプト文化省はムニール氏の死を発表した声明で、ムニール氏を、その音楽が世代を超えて共感を呼んだユニークなアーティストであると述べた。",
-      "【結論・具体的効果】ヌビアの言語、リズム、音楽の伝統をエジプトやアラブの主流音楽に織り込むことで、ムニールは疎外されがちな文化遺産に幅広い認識をもたらしました。"
+      "【事象の核心】マークウェイン・マリン長官率いる同省は、ソマリア国民は2月15日までに出国しなければならないと述べた 国土安全保障省はソマリア難民に対し、2月15日までに出国しなければ国外退去となるよう命じた。",
+      "【要因・経緯】マークウェイン・マリン国土安全保障長官は火曜日、ソーシャルメディアへの投稿で次のように述べた。「難民認定を受けたソマリア国民は、2月15日までに自己国外追放するか、3,000ドルと無料帰国航空券を徴収するか、さもなければ即時国外追放と退去処分に直面する」。",
+      "【結論・具体的効果】「ルビオ長官の指示はその公約を鉄球で覆すものであり、法律に違反し、人種差別的であり、我が国の最高の価値観に対する侮辱である」と彼女は声明で述べた。"
     ],
-    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【英語原文タイトル】King of Egyptian pop Mohamed Mounir dies aged 72\n\n【報道詳細・本文】\nSinger’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres\nThe Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72.\nIn a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist whose music had resonated across generations.\n“The passing of an artist of Mohamed Mounir’s calibre is a major loss to the cultural landscape; he stood as a true model of an artist defined by his creative vision, his sense of purpose and his distinct identity,” said the acting culture minister, Abdelaziz Konsowa.\nEgypt’s president, Abdel Fatah al-Sisi, and numerous artists paid tribute to Mounir\n\n【配信日時】2026/12/22 01:37\n【情報ソース】The Guardian [英] (政治・社会)\n【元記事リンク】https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies"
+    "cushion": "感情的な対立や強い主張が含まれる可能性があります。冷静に複数の視点を比較して読むことをお勧めします。",
+    "body": "【英語原文タイトル】US homeland security orders Somali refugees to leave country or be deported\n\n【報道詳細・本文】\nDepartment, led by Markwayne Mullin, said Somali nationals had until 15 February to leave\nThe Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation.\nMarkwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free flight home, or face immediate deportation and ​removal.”\nThe move comes as the Trump administration has grown increasingly critical of Somali refugees, with Donald Trump sharing disparaging remarks about the east African country.\nOn Friday, the secretary of state, Marco Rubio, determined that thousands of Somalis admitted to the US who have not acquired permanent residence status are a poten\n\n【配信日時】2026/12/23 09:55\n【情報ソース】The Guardian [英] (政治・社会)\n【元記事リンク】https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
   },
   {
     "id": 30,
-    "title": "暴風雨ダイアン、20メートルの波でスペインを襲う",
+    "title": "戦闘から逃れるエチオピア難民、ケニアの学校避難所から退去を命じられる",
     "source": "The Guardian [英] / 政治・社会",
-    "published_at": "2026/12/21 18:28",
-    "link": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+    "published_at": "2026/12/22 14:00",
+    "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
     "r": 186,
-    "g": 57,
-    "b": 103,
+    "g": 115,
+    "b": 152,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.25,
-    "summary": "他の地域と同様、ガリシア州でも時速100マイルの風を記録 タンザニアも大洪水に見舞われ、米国の大部分が凍結に備えている スペインとポルトガルの西海岸線の多くは週末、暴風雨ダイアンの通過で強風と高波をもたらしたため、赤色警報が出された。",
+    "summary": "エチオピア南部の紛争で避難民がケニアのモヤレの学校で救援物資を受け取るために列を作る。",
     "summary_3lines": [
-      "【事象の核心】他の地域と同様、ガリシア州でも時速100マイルの風を記録 タンザニアも大洪水に見舞われ、米国の大部分が凍結に備えている スペインとポルトガルの西海岸線の多くは週末、暴風雨ダイアンの通過で強風と高波をもたらしたため、赤色警報が出された。",
-      "【要因・経緯】土曜日の夕方、ガリシア沖の大西洋でもめったに測定されない大きさの波が発生し、個々の波の最大値は21でした。",
-      "【結論・具体的効果】暴風雨の西端でも大雪が降ると予想されており、カンザス州中部とミネソタ州の間の回廊では12月20日から26日にかけて25センチを超える雪が降る可能性がある。"
+      "【事象の核心】エチオピア南部の紛争で避難民がケニアのモヤレの学校で救援物資を受け取るために列を作る。",
+      "【要因・経緯】写真：トニー・カルンバ/AFP/ゲッティイメージズ 国境を越えて避難した数千人は、暴力の再発を恐れ、故郷に戻るか、他のキャンプに移動するよう言われた 自国での戦闘から逃れてきた数千人のエチオピア難民は、ケニア政府が1月の授業再開に向けて施設を準備する予定であるため、ケニア北部にある避難先の学校を離れて帰国するよう言われた。",
+      "【結論・具体的効果】その後、彼はOCMSに異動しました。"
     ],
-    "cushion": "感情的な対立や強い主張が含まれる可能性があります。冷静に複数の視点を比較して読むことをお勧めします。",
-    "body": "【英語原文タイトル】Storm Diane batters Spain with 20-metre waves\n\n【報道詳細・本文】\nGalicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions\nMuch of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought strong winds and high waves. On Saturday evening, it produced waves of a size rarely measured even in the Atlantic off the coast of Galicia, with the highest individual waves measuring 21.19 metres by the Estaca de Bares deep-water buoy.\nEstaca de Bares, Spain’s northernmost point, also recorded the strongest gust on Saturday of 156km/h (approximately 97mph) with many other sites recording gusts of over 100km/h (62mph) including Puig Sesolles located on the eastern coast on Spain, just north of Barcelona, that recorded a maximum wind gu\n\n【配信日時】2026/12/21 18:28\n【情報ソース】The Guardian [英] (政治・社会)\n【元記事リンク】https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods"
+    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
+    "body": "【英語原文タイトル】Ethiopian refugees fleeing fighting told to leave school shelters in Kenya\n\n【報道詳細・本文】\nPeople displaced by conflict in southern Ethiopia queue to receive relief supplies at a school in Moyale, Kenya. Photograph: Tony Karumba/AFP/Getty ImagesThousands who fled across border told to return home or move to other camps as many fear resurgence of violence\nThousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January.\nAt a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners can resume study by 4 January”.\nHe said humanitar\n\n【配信日時】2026/12/22 14:00\n【情報ソース】The Guardian [英] (政治・社会)\n【元記事リンク】https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting"
   },
   {
     "id": 31,
-    "title": "『ちいかわ』ナガノが描く“麻雀ゲーム”の金色ハチワレ絵に反響「あまりに可愛い金ピカ」「縁起良さそう」",
+    "title": "ミニストップ、1000円台クリスマスケーキが話題⇨「今年はこれにする」「なんてクリームがおいしいの！」",
     "source": "ハフポスト日本版 [日] / 政治・社会",
-    "published_at": "2026/12/22 11:53",
-    "link": "https://www.huffingtonpost.jp/entry/story_jp_6b29d2d4e4b0ab8a92095550",
-    "r": 152,
-    "g": 161,
-    "b": 128,
-    "is_constructive": true,
-    "sensationalism": 0.0,
-    "grounding": 0.5,
-    "summary": "漫画『ちいかわ』の作者のイラストレーター・漫画家ナガノさんが、12月21日にSNS「Bluesky」を更新。",
-    "summary_3lines": [
-      "【事象の核心】漫画『ちいかわ』の作者のイラストレーター・漫画家ナガノさんが、12月21日にSNS「Bluesky」を更新。",
-      "【要因・経緯】アーケードゲーム『麻雀ファイトガール』のファンアートを公開し、注目を集めています。",
-      "【結論・具体的効果】ナガノさんはこれまでに、『らーめん再遊記』（久部緑郎さん原作・河合単さん作画）や『こちら葛飾区亀有公園前派出所』（秋本治さん）、『後ハッピーマニア』（安野モヨコさん）のファンアートのイラストや漫画を投稿しています。"
-    ],
-    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
-    "body": "【報道詳細・本文】\n漫画『ちいかわ』の作者のイラストレーター・漫画家ナガノさんが、12月21日にSNS「Bluesky」を更新。アーケードゲーム『麻雀ファイトガール』のファンアートを公開し、注目を集めています。\n【画像】『ちいかわ』の作者、ナガノさんによる『麻雀ファイトガール』『こちら葛飾区亀有公園前派出所』『らーめん再遊記』のファンアートの漫画／イラストを見るにはコチラ\nBlueskyは、Xのようにテキストや画像などを投稿できるSNSです。\n投稿されたのは、「iPad練習」というテキストと、「FAN ART DESU」と書かれたイラストです。\nイラストには全身ゴールドのハチワレが描かれています。身体にはマル金マークがあり、手元にも同じマークが入った扇子を持って、目を伏せています。\nこちらは、『麻雀ファイトガール』に登場する新キャラクター「カネマル・ゲートブリッジ・トラコ」をイメージしていると思われます。\n『麻雀ファイトガール』は、コナミアミューズメントが展開するオンライン対戦型のアーケード麻雀ゲームです。「カネマル・ゲートブリッジ・トラコ」は、12月17日に新たなファイトガールとして登場。\n「西から来た金満ガール」のトラコが好きなものはお金や金色のもの全般、そしてペットの虎「タマ」。声を担当するのは、大谷育江さんです。\n投稿には「あまりに可愛い金ピカ」「きんワレちゃん」「縁起良さそう」「ナガノ先生も締め切りの間を縫ってゲーセンで麻雀しているんだな……」などのコメントが寄せられています。\nナガノさんはこれまでに、『らーめん再遊記』（久部緑郎さん原作・河合単さん作画）や『こちら葛飾区亀有公園前派出所』（秋本治さん）、『後ハッピーマニア』（安野モヨコさん）のファンアートのイラストや漫画を投稿しています。\n\n【配信日時】2026/12/22 11:53\n【情報ソース】ハフポスト日本版 [日] (政治・社会)\n【元記事リンク】https://www.huffingtonpost.jp/entry/story_jp_6b29d2d4e4b0ab8a92095550"
-  },
-  {
-    "id": 32,
-    "title": "石塚英彦、吉野家の868円焼肉定食を大絶賛「取っても取っても肉がある」⇒「初めて見ました」の声",
-    "source": "ハフポスト日本版 [日] / 政治・社会",
-    "published_at": "2026/12/22 11:48",
-    "link": "https://www.huffingtonpost.jp/entry/story_jp_6b28ec3be4b0abd3a8e7b7c3",
+    "published_at": "2026/12/23 10:57",
+    "link": "https://www.huffingtonpost.jp/entry/story_jp_6b2b1c69e4b0b00ab04fbbac",
     "r": 152,
     "g": 96,
     "b": 152,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.75,
-    "summary": "タレントの石塚英彦さんが12月19日、YouTubeチャンネル『石ちゃんねる』を更新。",
+    "summary": "クリスマス目前となり、多くの洋菓子店がクリスマスケーキの予約受け付けを終了するなか、予約不要で買えるコンビニケーキに注目が集まっています。",
     "summary_3lines": [
-      "【事象の核心】タレントの石塚英彦さんが12月19日、YouTubeチャンネル『石ちゃんねる』を更新。",
-      "【要因・経緯】牛丼チェーン店「吉野家」のボリューム満点メニューを味わう様子を公開しました。",
-      "【結論・具体的効果】鬼おろしポン酢はサイドメニューで、シャキシャキ食感の鬼おろし大根とポン酢の酸味が丼や定食に合うといいます。"
+      "【事象の核心】クリスマス目前となり、多くの洋菓子店がクリスマスケーキの予約受け付けを終了するなか、予約不要で買えるコンビニケーキに注目が集まっています。",
+      "【要因・経緯】【画像】「サイズが◎」ミニストップの1000円台クリスマスケーキ ミニストップでは、12月18日から2〜3人で食べるのにぴったりな3号サイズの「クリスマス 苺のショートケーキ」（税込1166.4円）を全国の店舗で販売しています（25日納品分まで。",
+      "【結論・具体的効果】商品TOP10」では、スイーツ商品の10品中9品が合格、5品が満場一致合格という好成績を残し、商品開発者のこだわりも注目されました。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\nタレントの石塚英彦さんが12月19日、YouTubeチャンネル『石ちゃんねる』を更新。牛丼チェーン店「吉野家」のボリューム満点メニューを味わう様子を公開しました。\n今回、石塚さんは吉野家のJR神田駅店を訪問。注文したのは868円（税込954円）の「牛鉄板焼肉定食」に、148円（税込162円）の鬼おろしポン酢を付けたセットでした。\n鉄板でジュージューと音を立てた牛肉を箸でつまんだ石塚さんは、そのボリュームに「増量バージョンもあるんですけど、ノーマルでこの量ですから」と驚きの声を上げます。\nさらに一口食べると、「これは美味い。割り下が良いね。僕の好きなほんのり甘いタイプのやつ」と笑顔に。ご飯と一緒に食べ進めると、「何グラムあるんだろう。取っても取っても肉がある。逆に増えているのでは」と絶賛していました。\n動画には「本当に美味しそう」「本当に肉が増えているように思いました」「牛鉄板焼肉、初めて見ました」などのコメントが寄せられています\n「牛鉄板焼肉定食」は火の付いた五徳で牛カルビ肉と玉ねぎを焼き上げ、甘辛い特製ダレで仕上げた定食。\n公式サイトによると、味噌汁、ご飯に加えて生卵も添えられており、味変をすることも可能とのこと。なお価格は一部店舗で異なるほか、提供のない店もあるようです。\n鬼おろしポン酢はサイドメニューで、シャキシャキ食感の鬼おろし大根とポン酢の酸味が丼や定食に合うといいます。\n\n【配信日時】2026/12/22 11:48\n【情報ソース】ハフポスト日本版 [日] (政治・社会)\n【元記事リンク】https://www.huffingtonpost.jp/entry/story_jp_6b28ec3be4b0abd3a8e7b7c3"
+    "body": "【報道詳細・本文】\nクリスマス目前となり、多くの洋菓子店がクリスマスケーキの予約受け付けを終了するなか、予約不要で買えるコンビニケーキに注目が集まっています。\n【画像】「サイズが◎」ミニストップの1000円台クリスマスケーキ\nミニストップでは、12月18日から2〜3人で食べるのにぴったりな3号サイズの「クリスマス 苺のショートケーキ」（税込1166.4円）を全国の店舗で販売しています（25日納品分まで。一部取り扱いのない店舗あり）。\n北海道産純生入りクリームを配合したホイップクリームを使用し、半割の苺を3個トッピングした王道のショートケーキです。\nSNSでは、「今年のクリスマスはミニストップのこれにする」「一足先にミニストップのショートケーキいただきました。なんてクリームがおいしいの！」などの声が上がっていました。\nイオングループのミニストップは、全国に1686店舗を展開（10月末時点）。7月に放送されたTBS系『ジョブチューン』のジャッジ企画「ミニストップVS超一流スイーツ職人 従業員イチ押し！商品TOP10」では、スイーツ商品の10品中9品が合格、5品が満場一致合格という好成績を残し、商品開発者のこだわりも注目されました。\n\n【配信日時】2026/12/23 10:57\n【情報ソース】ハフポスト日本版 [日] (政治・社会)\n【元記事リンク】https://www.huffingtonpost.jp/entry/story_jp_6b2b1c69e4b0b00ab04fbbac"
+  },
+  {
+    "id": 32,
+    "title": "篠原ともえ、手描きの「サメ」の鉛筆画が繊細で美しい。モルディブ旅行の思い出に「すごく上手」「額に入れて飾りたい」",
+    "source": "ハフポスト日本版 [日] / 政治・社会",
+    "published_at": "2026/12/23 10:16",
+    "link": "https://www.huffingtonpost.jp/entry/story_jp_6b2a32a0e4b0abd3a8e87f53",
+    "r": 152,
+    "g": 154,
+    "b": 152,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.75,
+    "summary": "※2026年にハフポスト日本版で反響の大きかった記事をご紹介しています。",
+    "summary_3lines": [
+      "【事象の核心】※2026年にハフポスト日本版で反響の大きかった記事をご紹介しています。",
+      "【要因・経緯】（初出：9月12日） タレントでデザイナーの篠原ともえさんがこのたび、初のモルディブ旅行で見たサメのスケッチをInstagramで公開し、話題を呼んでいます。",
+      "【結論・具体的効果】鉛筆画を描くことが多く、カリグラフなども学んでいるそうです。"
+    ],
+    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
+    "body": "【報道詳細・本文】\n※2026年にハフポスト日本版で反響の大きかった記事をご紹介しています。（初出：9月12日）\nタレントでデザイナーの篠原ともえさんがこのたび、初のモルディブ旅行で見たサメのスケッチをInstagramで公開し、話題を呼んでいます。\nインド洋の透明な海に囲まれ「インド洋の真珠」とも呼ばれるリゾート地「モルディブ」。\n篠原さんは、ウミガメやエイを間近で見て、シャークツアーにも参加したといい、そこで目にしたサメの鉛筆画を投稿しています。\n朝日新聞デジタルで連載しているコラム「アイデアのありか」でもその体験について紹介しており、サメと一緒に泳いだ際に感動したのが「肌の質感」だそう。\nその美しさについて「のぞき込んでみると繊細で細かな凹凸が、光を受けるたびに表情を変えるのです」とつづっています。\n点と円で形と色の濃淡が表現されたしなやかなサメに、投稿を見た人からは、「素敵だな」「絵、すごく上手なんですね」「服も作れて絵も上手ですごい！」「額に入れて飾りたいです」などの感想が寄せられました。\n篠原さんは、自らデザインした革の着物で、広告デザインの国際賞「ニューヨークADC賞」の2部門と「東京ADC賞」を受賞するなど、近年デザイナーとして活躍しています。幼い頃から絵を描くのが好きで、高校生の時にデザインの勉強を開始。鉛筆画を描くことが多く、カリグラフなども学んでいるそうです。\n\n【配信日時】2026/12/23 10:16\n【情報ソース】ハフポスト日本版 [日] (政治・社会)\n【元記事リンク】https://www.huffingtonpost.jp/entry/story_jp_6b2a32a0e4b0abd3a8e87f53"
   },
   {
     "id": 33,
-    "title": "「宝塚の人みたい」M-1登場で話題、高木美帆が纏った雰囲気一変の装い「オシャレだな～」ヘアスタイルも好評",
+    "title": "「待って嬉しいこれは」 バレー佐藤淑乃らとイタリアで再会していた人物に歓喜「本当にファミリーだ」",
     "source": "THE ANSWER [日] / スポーツ",
-    "published_at": "2026/12/22 12:03",
-    "link": "https://the-ans.jp/news/767409/",
+    "published_at": "2026/12/23 10:53",
+    "link": "https://the-ans.jp/news/767926/",
+    "r": 45,
+    "g": 148,
+    "b": 79,
+    "is_constructive": false,
+    "sensationalism": 0.45,
+    "grounding": 0.75,
+    "summary": "バレーボール女子日本代表の佐藤淑乃らとイタリアで再会した人物に視線が注がれている。",
+    "summary_3lines": [
+      "【事象の核心】バレーボール女子日本代表の佐藤淑乃らとイタリアで再会した人物に視線が注がれている。",
+      "【要因・経緯】インスタグラムで記念写真を公開すると、ファンからの反響が広がった。",
+      "【結論・具体的効果】今年はネーションズリーグ7位、アジア選手権3位、愛知・名古屋アジア大会2位となっている。"
+    ],
+    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
+    "body": "【報道詳細・本文】\nバレーボール女子日本代表の佐藤淑乃らとイタリアで再会した人物に視線が注がれている。インスタグラムで記念写真を公開すると、ファンからの反響が広がった。\n【注目】新生「川崎ブレイブサンダース」が面白い！ 充実のバスケ観戦を約束する“6大トピックス”', （W-ANS） '【注目】下着・ナプキンが透ける不安「私はずっと気にしていた」 ネットで検索しても答えなき女性アスリートの悩み――陸上・佐藤友佳（W-ANS ACADEMYへ）', '【注目】本当にしんどかった重い生理痛 婦人科医に相談、服用し始めたピルが私には合った――サッカー・仲田歩夢選手（W-ANS ACADEMYへ）', '【注目】女性のバストは「激しく揺れている」 競技パフォーマンスに影響する可能性も…研究員が語る運動時の衝撃の大きさ（W-ANS ACADEMYへ）', '【注目】練習中に「横たわったりしたことも」 五十嵐有紗＆田中佑美も苦悩、女子アスリートと月経のリアル（W-ANS ACADEMYへ）', '【注目】重い生理痛で動けず…それでも言えなかった「休みたい」の言葉――五十嵐有紗×田中佑美「月経とコンディショニング」（W-ANS ACADEMYへ）', '【注目】「この体重でも跳べるんだ」 月経異常や骨密度低下を経験、引退後に気づいた数字に縛られない体作り――プロフィギュアスケーター・宮原知子さん（W-ANS ACADEMYへ）', （ABEMA） '【PR】DAZNを半額で視聴可能な学生向け「ABEMA de DAZN 学割プラン」が新登場！', '【PR】日本人選手の活躍を毎節無料で！ABEMAでブンデスリーガ放送中！', （ワコール） '【注目】マラソンには「股関節の安定が不可欠」 青学大・原晋監督も注目、CW-Xタイツはランナーの「武器になる」', （ZONE） '【注目】“予防のテーピング”で広がる\n\n【配信日時】2026/12/23 10:53\n【情報ソース】THE ANSWER [日] (スポーツ)\n【元記事リンク】https://the-ans.jp/news/767926/"
+  },
+  {
+    "id": 34,
+    "title": "「こりゃびっくり！」 水曜9時…日本ボクシング界に飛び込んだBIGニュース「うおーマジか」「益々強くなる」 名門に新会長",
+    "source": "THE ANSWER [日] / スポーツ",
+    "published_at": "2026/12/23 10:34",
+    "link": "https://the-ans.jp/news/767940/",
     "r": 73,
     "g": 96,
     "b": 55,
     "is_constructive": false,
     "sensationalism": 0.9,
     "grounding": 0.5,
-    "summary": "スピードスケート女子で五輪でのメダルを10個獲得した高木美帆さんが21日、自身のインスタグラムを更新。",
+    "summary": "ボクシング元WBA世界ミドル級スーパー王者の村田諒太氏は23日、帝拳ジムの会長職に就くことを自身のインスタグラムで報告した。",
     "summary_3lines": [
-      "【事象の核心】スピードスケート女子で五輪でのメダルを10個獲得した高木美帆さんが21日、自身のインスタグラムを更新。",
-      "【要因・経緯】20日に生出演した「M-1グランプリ2026」について「なんだかすごい時間でした…。",
-      "【結論・具体的効果】「美帆ちゃん可愛い 衣装もすごく似合ってます オシャレだな～」 「宝塚の人みたい」 「この衣装もカッコ可愛いくてステキでしたー」 「パーマ可愛い」 「髪型可愛いです～」 「黒のセットアップ姿、すごく素敵でカッコいいです」 32歳の高木さんは五輪で日本女子最多となる10個のメダルを獲得し、今年4月に現役引退会見を行い、8月には国民栄誉賞が授与された。"
+      "【事象の核心】ボクシング元WBA世界ミドル級スーパー王者の村田諒太氏は23日、帝拳ジムの会長職に就くことを自身のインスタグラムで報告した。",
+      "【要因・経緯】ファンからは驚きの声とエールが寄せられている。",
+      "【結論・具体的効果】」「村田諒太、帝拳ジム会長 世界的にも人望厚い本田会長の後継に相応しい」「帝拳ジム益々強くなっていかれる予感がします」などの声が上がった。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\nスピードスケート女子で五輪でのメダルを10個獲得した高木美帆さんが21日、自身のインスタグラムを更新。20日に生出演した「M-1グランプリ2026」について「なんだかすごい時間でした…！！」などと振り返り、当日の写真を公開するとファンの視線を集めた。\n【注目】新生「川崎ブレイブサンダース」が面白い！ 充実のバスケ観戦を約束する“6大トピックス”', （W-ANS） '【注目】下着・ナプキンが透ける不安「私はずっと気にしていた」 ネットで検索しても答えなき女性アスリートの悩み――陸上・佐藤友佳（W-ANS ACADEMYへ）', '【注目】本当にしんどかった重い生理痛 婦人科医に相談、服用し始めたピルが私には合った――サッカー・仲田歩夢選手（W-ANS ACADEMYへ）', '【注目】女性のバストは「激しく揺れている」 競技パフォーマンスに影響する可能性も…研究員が語る運動時の衝撃の大きさ（W-ANS ACADEMYへ）', '【注目】練習中に「横たわったりしたことも」 五十嵐有紗＆田中佑美も苦悩、女子アスリートと月経のリアル（W-ANS ACADEMYへ）', '【注目】重い生理痛で動けず…それでも言えなかった「休みたい」の言葉――五十嵐有紗×田中佑美「月経とコンディショニング」（W-ANS ACADEMYへ）', '【注目】「この体重でも跳べるんだ」 月経異常や骨密度低下を経験、引退後に気づいた数字に縛られない体作り――プロフィギュアスケーター・宮原知子さん（W-ANS ACADEMYへ）', （ABEMA） '【PR】DAZNを半額で視聴可能な学生向け「ABEMA de DAZN 学割プラン」が新登場！', '【PR】日本人選手の活躍を毎節無料で！ABEMAでブンデスリーガ放送中！', （ワコール） '【注目】マラソンには「股関節の安定が不可欠」 青学大・原晋監督も注\n\n【配信日時】2026/12/22 12:03\n【情報ソース】THE ANSWER [日] (スポーツ)\n【元記事リンク】https://the-ans.jp/news/767409/"
-  },
-  {
-    "id": 34,
-    "title": "「似顔絵描いてくれた」画伯になった25歳バレー女子の“腕前”に視線釘付け「そっくり」同僚も感激",
-    "source": "THE ANSWER [日] / スポーツ",
-    "published_at": "2026/12/22 11:53",
-    "link": "https://the-ans.jp/news/767404/",
-    "r": 45,
-    "g": 148,
-    "b": 55,
-    "is_constructive": false,
-    "sensationalism": 0.45,
-    "grounding": 0.5,
-    "summary": "バレーボール女子日本代表の25歳、荒木彩花が発揮した意外な特技に注目が集まっている。",
-    "summary_3lines": [
-      "【事象の核心】バレーボール女子日本代表の25歳、荒木彩花が発揮した意外な特技に注目が集まっている。",
-      "【要因・経緯】SVリーグSAGA久光スプリングスの同僚が公開。",
-      "【結論・具体的効果】吉武は、似顔絵が描かれたボールを持つ荒木と自身が並んだ写真を公開している。"
-    ],
-    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\nバレーボール女子日本代表の25歳、荒木彩花が発揮した意外な特技に注目が集まっている。SVリーグSAGA久光スプリングスの同僚が公開。ファンからは「流石のうでまえ」「似てる」といった声があがっている。\n【注目】新生「川崎ブレイブサンダース」が面白い！ 充実のバスケ観戦を約束する“6大トピックス”', （W-ANS） '【注目】下着・ナプキンが透ける不安「私はずっと気にしていた」 ネットで検索しても答えなき女性アスリートの悩み――陸上・佐藤友佳（W-ANS ACADEMYへ）', '【注目】本当にしんどかった重い生理痛 婦人科医に相談、服用し始めたピルが私には合った――サッカー・仲田歩夢選手（W-ANS ACADEMYへ）', '【注目】女性のバストは「激しく揺れている」 競技パフォーマンスに影響する可能性も…研究員が語る運動時の衝撃の大きさ（W-ANS ACADEMYへ）', '【注目】練習中に「横たわったりしたことも」 五十嵐有紗＆田中佑美も苦悩、女子アスリートと月経のリアル（W-ANS ACADEMYへ）', '【注目】重い生理痛で動けず…それでも言えなかった「休みたい」の言葉――五十嵐有紗×田中佑美「月経とコンディショニング」（W-ANS ACADEMYへ）', '【注目】「この体重でも跳べるんだ」 月経異常や骨密度低下を経験、引退後に気づいた数字に縛られない体作り――プロフィギュアスケーター・宮原知子さん（W-ANS ACADEMYへ）', （ABEMA） '【PR】DAZNを半額で視聴可能な学生向け「ABEMA de DAZN 学割プラン」が新登場！', '【PR】日本人選手の活躍を毎節無料で！ABEMAでブンデスリーガ放送中！', （ワコール） '【注目】マラソンには「股関節の安定が不可欠」 青学大・原晋監督も注目、CW-Xタイツはランナーの「武器になる」', （\n\n【配信日時】2026/12/22 11:53\n【情報ソース】THE ANSWER [日] (スポーツ)\n【元記事リンク】https://the-ans.jp/news/767404/"
+    "body": "【報道詳細・本文】\nボクシング元WBA世界ミドル級スーパー王者の村田諒太氏は23日、帝拳ジムの会長職に就くことを自身のインスタグラムで報告した。ファンからは驚きの声とエールが寄せられている。\n【注目】新生「川崎ブレイブサンダース」が面白い！ 充実のバスケ観戦を約束する“6大トピックス”', （W-ANS） '【注目】下着・ナプキンが透ける不安「私はずっと気にしていた」 ネットで検索しても答えなき女性アスリートの悩み――陸上・佐藤友佳（W-ANS ACADEMYへ）', '【注目】本当にしんどかった重い生理痛 婦人科医に相談、服用し始めたピルが私には合った――サッカー・仲田歩夢選手（W-ANS ACADEMYへ）', '【注目】女性のバストは「激しく揺れている」 競技パフォーマンスに影響する可能性も…研究員が語る運動時の衝撃の大きさ（W-ANS ACADEMYへ）', '【注目】練習中に「横たわったりしたことも」 五十嵐有紗＆田中佑美も苦悩、女子アスリートと月経のリアル（W-ANS ACADEMYへ）', '【注目】重い生理痛で動けず…それでも言えなかった「休みたい」の言葉――五十嵐有紗×田中佑美「月経とコンディショニング」（W-ANS ACADEMYへ）', '【注目】「この体重でも跳べるんだ」 月経異常や骨密度低下を経験、引退後に気づいた数字に縛られない体作り――プロフィギュアスケーター・宮原知子さん（W-ANS ACADEMYへ）', （ABEMA） '【PR】DAZNを半額で視聴可能な学生向け「ABEMA de DAZN 学割プラン」が新登場！', '【PR】日本人選手の活躍を毎節無料で！ABEMAでブンデスリーガ放送中！', （ワコール） '【注目】マラソンには「股関節の安定が不可欠」 青学大・原晋監督も注目、CW-Xタイツはランナーの「武器になる」', （ZONE） '【注目】“予防\n\n【配信日時】2026/12/23 10:34\n【情報ソース】THE ANSWER [日] (スポーツ)\n【元記事リンク】https://the-ans.jp/news/767940/"
   },
   {
     "id": 35,
-    "title": "最下位転落のマンU、今冬のFWワトキンス獲得を検討も…本人はプレミア復帰を考えず",
+    "title": "マラドーナ氏の死去から6年…医療チーム6人に禁錮3〜10年の有罪判決",
     "source": "サッカーキング [日] / スポーツ",
-    "published_at": "2026/12/22 10:54",
-    "link": "https://www.soccer-king.jp/news/world/eng/20261222/2240943.html",
+    "published_at": "2026/12/23 09:40",
+    "link": "https://www.soccer-king.jp/news/world/southamerica/20261223/2241124.html",
     "r": 55,
     "g": 148,
     "b": 136,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.75,
-    "summary": "今夏からサウジでプレーしているワトキンス [写真]=Getty Images マンチェスター・ユナイテッドがアル・ヒラルに所属するイングランド代表FWオリー・ワトキンスに関心を寄せているようだ。",
+    "summary": "ディエゴ・マラドーナ氏（写真は2020年2月のもの） [写真]=Getty Images 2020年に逝去した元アルゼンチン代表のレジェンドであるディエゴ・マラドーナ氏の死に関与したとして医療関係者に実刑判決が下された。",
     "summary_3lines": [
-      "【事象の核心】今夏からサウジでプレーしているワトキンス [写真]=Getty Images マンチェスター・ユナイテッドがアル・ヒラルに所属するイングランド代表FWオリー・ワトキンスに関心を寄せているようだ。",
-      "【要因・経緯】21日、『ガーディアン』や『テレグラフ』など複数のイギリスメディアが伝えている。",
-      "【結論・具体的効果】サッカーもエンタメも楽しみたい方にオススメだ。"
+      "【事象の核心】ディエゴ・マラドーナ氏（写真は2020年2月のもの） [写真]=Getty Images 2020年に逝去した元アルゼンチン代表のレジェンドであるディエゴ・マラドーナ氏の死に関与したとして医療関係者に実刑判決が下された。",
+      "【要因・経緯】22日、大手メディア『ESPN』やイギリスメディア『BBC』などが伝えている。",
+      "【結論・具体的効果】とはいえ、父はもうここにはいないですけどね」と心境を口にしている。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\n今夏からサウジでプレーしているワトキンス [写真]=Getty Images\nマンチェスター・ユナイテッドがアル・ヒラルに所属するイングランド代表FWオリー・ワトキンスに関心を寄せているようだ。21日、『ガーディアン』や『テレグラフ』など複数のイギリスメディアが伝えている。\n歴史的大不振に陥っている今シーズンのマンチェスター・ユナイテッド。先月のインターナショナルマッチウィーク期間には、3シーズン連続となる指揮官交代に踏み切ったが、マウリシオ・ポチェッティーノ監督のもとでも成績は上向かず。現地時間20日に行われたプレミアリーグ第16節でアーセナルに敗れたことで、90年ぶりに単独最下位でクリスマスを迎えることとなった。\nこうした現状を打破するべく、クラブは今冬の移籍市場での戦力強化を計画中。センターバック（CB）や左サイドバック（SB）に加え、スロベニア代表FWベンヤミン・シェシュコを負傷で欠き、オランダ代表FWジョシュア・ザークツィーが結果を残せていないことから、センターフォワード（CF）の補強も検討されている。\n報道によると、即戦力を熱望するマンチェスター・ユナイテッドは、プレミアリーグでの実績豊富なワトキンスに関心を寄せているとのこと。しかし、アル・ヒラルは今夏に推定6000万ユーロ（約103億円）を費やして獲得したストライカーを手放すつもりはなく、選手本人が退団を強く要求しない限り今冬の移籍は困難との見方が強いようだ。\n当のワトキンス本人も「いくつかのチームが関心を持ってくれていると聞いたが、プレミアリーグに戻るつもりはない。下した決断には理由があるし、僕はアル・ヒラルで幸せだよ。ファンも大好きだし、彼らが僕やチームメイトを応援してくれる姿も素晴らしい。チームにもすっかり馴染んでいるし、ピッチ内外で満足しているよ」とコメント。複数クラブからの関心を認めつつ、今冬の移籍\n\n【配信日時】2026/12/22 10:54\n【情報ソース】サッカーキング [日] (スポーツ)\n【元記事リンク】https://www.soccer-king.jp/news/world/eng/20261222/2240943.html"
+    "body": "【報道詳細・本文】\nディエゴ・マラドーナ氏（写真は2020年2月のもの） [写真]=Getty Images\n2020年に逝去した元アルゼンチン代表のレジェンドであるディエゴ・マラドーナ氏の死に関与したとして医療関係者に実刑判決が下された。22日、大手メディア『ESPN』やイギリスメディア『BBC』などが伝えている。\nマラドーナ氏は2020年11月25日にブエノスアイレス北方の町ティグレにある住宅で死去。死後の検視の結果、死因はうっ血性心不全に起因する急性肺水腫であることが判明していた。\nそれでも、亡くなった時に滞在していた住宅は脳の血腫を除去する手術後の療養のために借りていたものだったが、マラドーナ氏の回復に必要なケアを行うための設備が十分に整っていなかったこともあり、検察側からは適切なケアが提供されていればマラドーナの死は防げたはずだったと主張され、マラドーナ氏の治療にあたっていた医療チームのメンバー6人は適切な医療ケアを怠ったとして告発されていた。\nそうしたなか、アルゼンチンの裁判所は22日にマラドーナ氏の治療にあたっていた医療チームのメンバー6人に対し、2020年に同氏が死亡したことについて刑事責任を認める判決を下した。\n最も重い判決を受けたのは、脳神経外科医でマラドーナ氏の主治医を務めていたレオポルド・ルケ氏（禁錮10年）で、次いで精神科医のアグスティーナ・コサチョフ氏（禁錮9年）、アルゼンチンの民間医療企業「スイス・メディカル」で在宅ケア部門の責任者を務めていたナンシー・フォルリーニ氏（禁錮8年）となっている。\nさらに、心理学者のカルロス・ディアス氏は過失致死罪で禁錮4年となったほか、看護コーディネーターのマリアーノ・ペローニ氏と看護師のリカルド・アルミロン氏にも過失致死罪で禁錮3年の判決が言い渡されている。\nなお、7人目の被告である臨床医のペドロ・ディ・スパーニャ氏については、証\n\n【配信日時】2026/12/23 09:40\n【情報ソース】サッカーキング [日] (スポーツ)\n【元記事リンク】https://www.soccer-king.jp/news/world/southamerica/20261223/2241124.html"
   },
   {
     "id": 36,
-    "title": "ネイマールがサントスと2027年末まで契約延長！…今季は6年ぶりのリベルタドーレス杯出場権獲得に貢献",
+    "title": "今季セリエA無敗で首位のラツィオ、昨季2冠のインテル下して7年ぶり6度目のスーペルコッパ制覇",
     "source": "サッカーキング [日] / スポーツ",
-    "published_at": "2026/12/22 09:56",
-    "link": "https://www.soccer-king.jp/news/world/southamerica/20261222/2240956.html",
+    "published_at": "2026/12/23 08:33",
+    "link": "https://www.soccer-king.jp/news/world/ita/20261223/2241119.html",
     "r": 55,
-    "g": 109,
-    "b": 87,
+    "g": 148,
+    "b": 136,
     "is_constructive": false,
     "sensationalism": 0.0,
-    "grounding": 0.25,
-    "summary": "サントスとの契約延長が発表されたネイマール [写真]=Getty Images サントスは21日、ブラジル代表FWネイマールとの契約延長を発表した。",
+    "grounding": 0.75,
+    "summary": "スーペルコッパ・イタリアーナを制したラツィオ [写真]=Getty Images スーペルコッパ・イタリアーナ（イタリアスーパー杯）が22日に行われ、インテルとラツィオが対戦した。",
     "summary_3lines": [
-      "【事象の核心】サントスとの契約延長が発表されたネイマール [写真]=Getty Images サントスは21日、ブラジル代表FWネイマールとの契約延長を発表した。",
-      "【要因・経緯】現在34歳のネイマールはサントスの下部組織出身で、2009年3月に17歳でトップチームデビューを飾った。",
-      "【結論・具体的効果】サントスの6年ぶりとなるコパ・リベルタドーレス出場権獲得に大きく貢献した。"
+      "【事象の核心】スーペルコッパ・イタリアーナを制したラツィオ [写真]=Getty Images スーペルコッパ・イタリアーナ（イタリアスーパー杯）が22日に行われ、インテルとラツィオが対戦した。",
+      "【要因・経緯】昨シーズンのセリエA王者とコッパ・イタリア優勝チームが激突するスーペルコッパ・イタリアーナだが、昨季はともにインテルが制したため、今年は昨季のコッパ・イタリア準優勝チームであるラツィオが参戦した。",
+      "【結論・具体的効果】単体契約ならDMMプレミアム月額550円（税込）、DAZNスタンダード月額4,200円（税込）のところ、本プランなら月額3,480円（税込）だからとってもお得です。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\nサントスとの契約延長が発表されたネイマール [写真]=Getty Images\nサントスは21日、ブラジル代表FWネイマールとの契約延長を発表した。\n現在34歳のネイマールはサントスの下部組織出身で、2009年3月に17歳でトップチームデビューを飾った。すぐさま主力へ定着し、コパ・リベルタドーレス、コパ・スダメリカーナ、コパ・ド・ブラジルでの優勝に貢献すると、2013年夏にはバルセロナへ完全移籍。その後、パリ・サンジェルマン（PSG）とアル・ヒラルを経て、昨年1月に古巣復帰を果たした。\n今シーズンのカンピオナート・ブラジレイロ・セリエA（ブラジル国内リーグ）では19試合に出場し、10ゴール4アシストをマーク。サントスの6年ぶりとなるコパ・リベルタドーレス出場権獲得に大きく貢献した。\n\n【配信日時】2026/12/22 09:56\n【情報ソース】サッカーキング [日] (スポーツ)\n【元記事リンク】https://www.soccer-king.jp/news/world/southamerica/20261222/2240956.html"
+    "body": "【報道詳細・本文】\nスーペルコッパ・イタリアーナを制したラツィオ [写真]=Getty Images\nスーペルコッパ・イタリアーナ（イタリアスーパー杯）が22日に行われ、インテルとラツィオが対戦した。\n昨シーズンのセリエA王者とコッパ・イタリア優勝チームが激突するスーペルコッパ・イタリアーナだが、昨季はともにインテルが制したため、今年は昨季のコッパ・イタリア準優勝チームであるラツィオが参戦した。なお、2023年大会からは昨季のセリエA1位と2位のチーム、そしてコッパ・イタリア王者と準優勝チームの計4チームによって争われていたが、今年から従来の2チーム形式に戻しての開催となった。\n試合は29分に素早いカウンターからグスタフ・イサクセンが持ち運んで最後は冷静に右足で流し込み、ラツィオが先制に成功した。さらに、後半に入り、56分にもペナルティアーク付近でパスを受けたイサクセンが左足でコントロールシュートを決め、リードを2点に広げた。\n追いかけるインテルは76分にジェド・スペンスが左足で豪快な一撃をニアサイドに突き刺し、1点を返した。終盤には両軍がヒートアップする場面もあったものの、スコアはこのまま動かず、2－1で終了した。\nこの結果、今季からジェンナーロ・ガットゥーゾ監督が率いているラツィオは、今季セリエAで唯一の無敗で首位に立っているなか、7年ぶり6度目となるスーペルコッパ・イタリアーナ優勝を果たし、ガットゥーゾ監督体制で初タイトルを獲得した。\n【得点者】 0－1 29分 グスタフ・イサクセン（ラツィオ） 0－2 56分 グスタフ・イサクセン（ラツィオ） 1－2 76分 ジェド・スペンス（インテル）\n【PR】「ABEMA de DAZN」でブンデスリーガを堪能しよう！\n「ABEMA de DAZN」は、ABEMAでDAZNスタンダードのコンテンツ（※）が視聴できるプラン。 ブンデスリーガはもちろん\n\n【配信日時】2026/12/23 08:33\n【情報ソース】サッカーキング [日] (スポーツ)\n【元記事リンク】https://www.soccer-king.jp/news/world/ita/20261223/2241119.html"
   },
   {
     "id": 37,
-    "title": "メキシカンリーグがMLB現役選手の受け入れを正式発表 ロックアウト長期化なら各球団最大6人",
+    "title": "ロッテ・鈴木昭汰「自分の成績が誰かの支援につながることで、身が引き締まります」認定NPO法人 難病のこども支援全国ネットワークへ210万円を寄付",
     "source": "ベースボールキング [日] / スポーツ",
-    "published_at": "2026/12/22 11:40",
-    "link": "https://baseballking.jp/ns/748582/",
-    "r": 50,
-    "g": 148,
-    "b": 111,
+    "published_at": "2026/12/23 10:14",
+    "link": "https://baseballking.jp/ns/748665/",
+    "r": 55,
+    "g": 206,
+    "b": 136,
     "is_constructive": false,
     "sensationalism": 0.0,
-    "grounding": 0.5,
-    "summary": "メキシカンリーグ（LMB）は現地時間21日、MLBのロックアウトが長期化した場合に備え、全20球団に現役メジャーリーガーを獲得するための特別枠を設けると発表した。",
+    "grounding": 0.75,
+    "summary": "「MARINES LINKS」は、マリーンズの選手が中心となって行う社会貢献活動を球団がパートナー企業とともにサポートする社会貢献プロジェクト。",
     "summary_3lines": [
-      "【事象の核心】メキシカンリーグ（LMB）は現地時間21日、MLBのロックアウトが長期化した場合に備え、全20球団に現役メジャーリーガーを獲得するための特別枠を設けると発表した。",
-      "【要因・経緯】各球団は通常のロースターに加え、MLB球団の40人枠に登録されている選手などを最大6人獲得することが可能となり、リーグ全体で最大120選手を受け入れるという。",
-      "【結論・具体的効果】同10日より労使交渉を再開したものの、サラリーキャップ導入など経済面を巡って対立が続き、来季のスプリングトレーニングやシーズン開幕が不透明な状況となっている。"
+      "【事象の核心】「MARINES LINKS」は、マリーンズの選手が中心となって行う社会貢献活動を球団がパートナー企業とともにサポートする社会貢献プロジェクト。",
+      "【要因・経緯】「MARINES LINKS」は、マリーンズの選手が中心となって行う社会貢献活動を球団がパートナー企業とともにサポートする社会貢献プロジェクト。",
+      "【結論・具体的効果】決定事項が市場や関係機関へ順次適用され、今後の動向を左右する重要な節目となります。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\nメキシカンリーグ（LMB）は現地時間21日、MLBのロックアウトが長期化した場合に備え、全20球団に現役メジャーリーガーを獲得するための特別枠を設けると発表した。\n各球団は通常のロースターに加え、MLB球団の40人枠に登録されている選手などを最大6人獲得することが可能となり、リーグ全体で最大120選手を受け入れるという。LMBは来年4月15日に開幕予定で、各球団がレギュラーシーズン93試合を戦う。\nMLBでは機構側と選手会側の労使協定が合意に至らず、現地2日からロックアウトに突入。同10日より労使交渉を再開したものの、サラリーキャップ導入など経済面を巡って対立が続き、来季のスプリングトレーニングやシーズン開幕が不透明な状況となっている。\n\n【配信日時】2026/12/22 11:40\n【情報ソース】ベースボールキング [日] (スポーツ)\n【元記事リンク】https://baseballking.jp/ns/748582/"
+    "body": "【報道詳細・本文】\n「MARINES LINKS」は、マリーンズの選手が中心となって行う社会貢献活動を球団がパートナー企業とともにサポートする社会貢献プロジェクト。「MARINES LINKS」というネーミングには、マリーンズの選手を中心に、ファン、地域住民、行政機関、パートナー企業など、千葉ロッテマリーンズに関係する人々全員を「LINK（リンク、繋げるという意味）」させたいという思いが込められている。\n\n【配信日時】2026/12/23 10:14\n【情報ソース】ベースボールキング [日] (スポーツ)\n【元記事リンク】https://baseballking.jp/ns/748665/"
   },
   {
     "id": 38,
-    "title": "ロッテ・石川柊太、来季優勝を目指すチームの中で「優勝を意識したら…」",
+    "title": "ロッテ・小園海斗「正直、どうすべきか悩みました」新天地での背番号は『3』",
     "source": "ベースボールキング [日] / スポーツ",
-    "published_at": "2026/12/22 11:25",
-    "link": "https://baseballking.jp/ns/748511/",
+    "published_at": "2026/12/23 10:09",
+    "link": "https://baseballking.jp/ns/748663/",
     "r": 55,
     "g": 148,
     "b": 111,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.5,
-    "summary": "「今年も結局自分の実力不足なところがありますけど、危険球というところから始まったオープン戦。",
+    "summary": "ロッテは23日、新加入の小園海斗内野手の背番号が『3』に決まったと発表した。",
     "summary_3lines": [
-      "【事象の核心】「今年も結局自分の実力不足なところがありますけど、危険球というところから始まったオープン戦。",
-      "【要因・経緯】アピールするところでそういうものが出てしまった。",
-      "【結論・具体的効果】クオリティだったり、結果を出せるようにしたいですね」 昇格後2度目の登板となった7月31日の日本ハム戦は、0－5の5回に登板し、持ち味のテンポの良い投球で、3回・44球を投げ、1被安打、2奪三振、無失点に抑えた。"
+      "【事象の核心】ロッテは23日、新加入の小園海斗内野手の背番号が『3』に決まったと発表した。",
+      "【要因・経緯】小園が背負う3はサブロー監督が現役時代に着けていた番号。",
+      "【結論・具体的効果】いつか、この番号を付けていることを認めてもらえる日が来るようにガムシャラに頑張っていきます」と心境を口にした。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\n「今年も結局自分の実力不足なところがありますけど、危険球というところから始まったオープン戦。アピールするところでそういうものが出てしまった。技術不足の部分もありますけど、マインド的にもそこで足を引っ張って、二軍戦でもそれが出て。去年も引き続き苦しめられているというのは、あるのかなというのはある。そこはしっかり自分の中で整理して、後半出力とか、そういったところをフォーカスして取り組んだことが内容として出ていたので、あとはそれがしっかりと結果に結びつくような取り組みが大事になってくる。忘れるわけではないですけど、気持ちの中でリセットして来年戦っていかないと同じことの繰り返しというのはある。そこはしっかりと整理しなければいけないところはありますね」\nロッテの石川柊太は移籍2年目の今季をこのように振り返った。\n石川は2年目の今季に向けて「毎年やることは自分主導とよりは、こういうトレーニングがあるからこういうのをやっていこうというよりは方法を選択肢がすごくあって、こっちが先走って、それでいうと自分がどう感じるかというより、これって正しいよねというのを取り入れると自ずと良くなる方法でやっていました。なかなかそれを置き去りにするというか、自分がどう体が動くのか、どういう使い方になるのか、そっちをメインに重きを置いてやっているところですかね」と話した。\n都城春季キャンプは、「昨今いろんな情報がある中で、みんなやろうとしている目的が一緒なのに方法が違うじゃないですか。その方法を自分なりに自分に合うものを選んでやっていっているという感じですね」とチームでの全体練習を行い、自主トレで取り組んできたことも延長線上で行った。\n対外試合今季初登板となった2月17日の巨人との練習試合は。初回6球中5球がストレート、2イニング目の2回は変化球を織り交ぜ、2回を無失点に抑えた。3月11日のオリックスとのオー\n\n【配信日時】2026/12/22 11:25\n【情報ソース】ベースボールキング [日] (スポーツ)\n【元記事リンク】https://baseballking.jp/ns/748511/"
+    "body": "【報道詳細・本文】\nロッテは23日、新加入の小園海斗内野手の背番号が『3』に決まったと発表した。\n小園が背負う3はサブロー監督が現役時代に着けていた番号。サブロー監督は球団を通じて「私から本人に『3番をつけたらどうや』と話をしました。今の彼にとっては重く感じるかもしれませんが、強い覚悟をもって入ってきて欲しいので、あえて私から提案しました。3番を背負う責任と自覚をもって日々、重圧と共にプレーをして、その中で結果を出してもらいたいと思っています」とコメント。\n3を着ける小園は「偉大な諸先輩方が付けていた3番をいただけるなんて、思ってもいませんでした。最初にサブロー監督から『どうや？オレも現役時代に付けていた番号や』と言われた時には、身体が震えました。正直、どうすべきか悩みましたけど、監督から直々にご提案いただき光栄でしたし、監督からの『生まれ変われ』というメッセージと日々、しっかりと向き合うという意味でも、この番号を背負うことを決意しました。いつか、この番号を付けていることを認めてもらえる日が来るようにガムシャラに頑張っていきます」と心境を口にした。\n\n【配信日時】2026/12/23 10:09\n【情報ソース】ベースボールキング [日] (スポーツ)\n【元記事リンク】https://baseballking.jp/ns/748663/"
   }
 ];
 window.NEWS_DATA = window.NEWS_DATA_TODAY;
 window.NEWS_ARCHIVE = window.NEWS_ARCHIVE || {};
-window.NEWS_ARCHIVE['2026-12-22'] = window.NEWS_DATA_TODAY;
+window.NEWS_ARCHIVE['2026-12-23'] = window.NEWS_DATA_TODAY;
