@@ -379,9 +379,10 @@ def generate_3line_summary(title, body, desc, source, category, is_en=False):
 【結論・具体的効果】実際に何が実現し、どのような数値・成果・結末となったのか（今後の波及）"""
 
     data = {
-        "model": "qwen2.5:14b",
+        "model": "qwen3:14b",
         "prompt": prompt,
         "stream": False,
+        "think": False,
         "options": {"temperature": 0.1, "num_predict": 350},
         "keep_alive": "10m"
     }
