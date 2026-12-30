@@ -612,6 +612,11 @@
     }
   </style>
 
+  <!-- Firebase SDK (Googleログイン・Firestore同期用) -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+
   <!-- 自動生成された最新ニュースデータの読み込み -->
   <script src="news_data.js?v=20261231050451"></script>
 </head>
@@ -643,6 +648,14 @@
       <div class="balance-orb" id="userBalanceOrb"></div>
       <span id="balanceText" style="color:#fcd34d;">計算中...</span>
       <button class="share-btn" onclick="openSurveyModal()" title="趣味趣向・価値観アンケートを回答して視野拡張を最適化">📝 趣向診断</button>
+      <div id="authArea" style="display:inline-flex; align-items:center; gap:6px;">
+        <button class="share-btn" id="googleLoginBtn" onclick="signInWithGoogle()" title="Googleアカウントでログインして読了履歴・趣向を同期">🔑 ログイン</button>
+        <div id="userBadge" style="display:none; align-items:center; gap:6px; background:rgba(99,102,241,0.15); border:1px solid rgba(99,102,241,0.4); padding:3px 8px; border-radius:14px; font-size:0.75rem;">
+          <img id="userAvatar" src="" alt="" style="width:20px; height:20px; border-radius:50%; object-fit:cover;">
+          <span id="userName" style="color:#e2e8f0; max-width:90px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;"></span>
+          <button onclick="signOutGoogle()" title="ログアウト" style="background:none; border:none; color:#94a3b8; cursor:pointer; font-size:0.75rem; padding:0 2px;">✕</button>
+        </div>
+      </div>
       <button class="share-btn" onclick="generateShareCard()" title="本日の摂取バランス画像を生成して共有">📤 シェア</button>
     </div>
   </header>
@@ -900,6 +913,7 @@
       try {
         localStorage.setItem('newsprism_user_survey', JSON.stringify(userSurvey));
       } catch (e) {}
+      syncToCloud();
 
       closeSurveyModal();
       computeExpansionRecommendations(currentNewsData);
@@ -916,6 +930,7 @@
       try {
         localStorage.removeItem('newsprism_user_survey');
       } catch (e) {}
+      syncToCloud();
       closeSurveyModal();
       computeExpansionRecommendations(currentNewsData);
       renderCards();
@@ -975,6 +990,7 @@
       try {
         localStorage.setItem('newsprism_reactions', JSON.stringify(userReactions));
       } catch (e) {}
+      syncToCloud();
 
       // フィードバック表示
       const btnMap = {
@@ -1018,6 +1034,7 @@
       try {
         localStorage.setItem('newsprism_reading_log', JSON.stringify(readingHistory));
       } catch (e) {}
+      syncToCloud();
       updateUserBalance();
     }
 
@@ -1758,7 +1775,157 @@
       });
     }
 
-    window.onload = init;
+    // =========================================================================
+    // Firebase Authentication (Googleログイン) & Firestore リアルタイム同期
+    // =========================================================================
+    let fbAuth = null;
+    let fbDb = null;
+    let currentUser = null;
+    let unsubscribeNewsSync = null;
+    let isApplyingCloudState = false;
+
+    function initFirebase() {
+      if (typeof firebase === 'undefined' || !location.protocol.startsWith('http')) {
+        return;
+      }
+      try {
+        const firebaseConfig = {
+          apiKey: "AIzaSyAUKXt-MNGha8eRQUN71TVJjzoiY2rE6SM",
+          authDomain: "my-kindle-bookshelf.firebaseapp.com",
+          projectId: "my-kindle-bookshelf",
+          storageBucket: "my-kindle-bookshelf.firebasestorage.app",
+          messagingSenderId: "1026744549858",
+          appId: "1:1026744549858:web:776ee010f01956ae2d79bb"
+        };
+        if (!firebase.apps.length) {
+          firebase.initializeApp(firebaseConfig);
+        }
+        fbAuth = firebase.auth();
+        fbDb = firebase.firestore();
+
+        fbAuth.onAuthStateChanged((user) => {
+          currentUser = user;
+          const loginBtn = document.getElementById('googleLoginBtn');
+          const userBadge = document.getElementById('userBadge');
+          const userAvatar = document.getElementById('userAvatar');
+          const userName = document.getElementById('userName');
+
+          if (user) {
+            if (loginBtn) loginBtn.style.display = 'none';
+            if (userBadge) userBadge.style.display = 'inline-flex';
+            if (userAvatar) {
+              userAvatar.src = user.photoURL || 'icon.png';
+              userAvatar.style.display = user.photoURL ? 'block' : 'none';
+            }
+            if (userName) userName.textContent = user.displayName || user.email || 'ログイン中';
+
+            if (unsubscribeNewsSync) unsubscribeNewsSync();
+            const docRef = fbDb.collection('users').doc(user.uid).collection('state').doc('news_prism');
+            unsubscribeNewsSync = docRef.onSnapshot((doc) => {
+              if (doc.exists) {
+                const cloud = doc.data() || {};
+                isApplyingCloudState = true;
+                try {
+                  if (Array.isArray(cloud.readingHistory)) {
+                    readingHistory = cloud.readingHistory;
+                    localStorage.setItem('newsprism_reading_log', JSON.stringify(readingHistory));
+                  }
+                  if (cloud.userReactions && typeof cloud.userReactions === 'object') {
+                    userReactions = cloud.userReactions;
+                    localStorage.setItem('newsprism_reactions', JSON.stringify(userReactions));
+                  }
+                  if (cloud.categoryCounts && typeof cloud.categoryCounts === 'object') {
+                    categoryCounts = cloud.categoryCounts;
+                    localStorage.setItem('newsprism_category_counts', JSON.stringify(categoryCounts));
+                  }
+                  if (cloud.userSurvey !== undefined) {
+                    userSurvey = cloud.userSurvey;
+                    if (userSurvey) {
+                      localStorage.setItem('newsprism_user_survey', JSON.stringify(userSurvey));
+                    } else {
+                      localStorage.removeItem('newsprism_user_survey');
+                    }
+                  }
+                  computeExpansionRecommendations(currentNewsData);
+                  renderCards();
+                  drawScatter();
+                  updateUserBalance();
+                } catch (e) {
+                  console.warn('Cloud state apply error:', e);
+                } finally {
+                  isApplyingCloudState = false;
+                }
+              } else {
+                // 初回ログイン時：ローカルデータをクラウドへ移行
+                syncToCloud();
+              }
+            }, (err) => {
+              console.warn('Firestore snapshot error:', err);
+            });
+          } else {
+            if (loginBtn) loginBtn.style.display = 'inline-flex';
+            if (userBadge) userBadge.style.display = 'none';
+            if (unsubscribeNewsSync) {
+              unsubscribeNewsSync();
+              unsubscribeNewsSync = null;
+            }
+          }
+        });
+      } catch (e) {
+        console.warn('Firebase init skipped:', e);
+      }
+    }
+
+    function syncToCloud() {
+      if (!fbDb || !currentUser || isApplyingCloudState) return;
+      try {
+        fbDb.collection('users').doc(currentUser.uid).collection('state').doc('news_prism').set({
+          readingHistory,
+          userReactions,
+          categoryCounts,
+          userSurvey,
+          updatedAt: Date.now()
+        }, { merge: true }).catch((err) => {
+          console.warn('Firestore sync error:', err);
+        });
+      } catch (e) {
+        console.warn('Firestore sync failed:', e);
+      }
+    }
+
+    function signInWithGoogle() {
+      if (!fbAuth) {
+        alert('ログイン機能は http(s) 環境（本番サイト等）でのみ利用できます。');
+        return;
+      }
+      const provider = new firebase.auth.GoogleAuthProvider();
+      fbAuth.signInWithPopup(provider).catch((err) => {
+        if (err && err.code === 'auth/popup-blocked') {
+          fbAuth.signInWithRedirect(provider).catch((redErr) => {
+            alert('ログインエラー: ' + redErr.message);
+          });
+          return;
+        }
+        if (err && err.code === 'auth/unauthorized-domain') {
+          alert('このドメイン (' + location.hostname + ') はFirebaseの承認済みドメインに未登録です。\nFirebase Console > Authentication > Settings > 承認済みドメイン に「' + location.hostname + '」を追加してください。');
+          return;
+        }
+        console.error(err);
+        alert('ログインエラー: ' + (err.message || err));
+      });
+    }
+
+    function signOutGoogle() {
+      if (!fbAuth) return;
+      fbAuth.signOut().catch((err) => {
+        console.error(err);
+      });
+    }
+
+    window.onload = () => {
+      init();
+      initFirebase();
+    };
   </script>
 </body>
 </html>
