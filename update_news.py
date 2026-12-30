@@ -5,7 +5,7 @@ NewsPrism - Automatic Global News Aggregator & 3D Prism Vector Space Analyzer
 =============================================================================
 1. 国内外（日本、欧州、米国、中東）の一次メディア直結RSSから最新記事を取得
 2. 記事URLから本文実体（フルテキスト）を直接スクレイピング・抽出
-3. ローカルLLM（Ollama qwen2.5:14b）により、英語記事は自然な日本語タイトルへ翻訳＋結論踏み込み型3行要約を生成
+3. ローカルLLM（Ollama qwen3:14b）により、英語記事は自然な日本語タイトルへ翻訳＋結論踏み込み型3行要約を生成
 4. 4象限（ホワイト、温和、激論、問題提起）への均等配分およびデータ保存
 5. データ契約保護（AVAILABLE_DATES, CURRENT_DATE, NEWS_DATA_TODAY）を完全保証
 """
@@ -66,6 +66,12 @@ RSS_SOURCES = [
     ("スポーツ", "https://the-ans.jp/feed/", "THE ANSWER [日]", "ja"),
     ("スポーツ", "https://www.soccer-king.jp/feed", "サッカーキング [日]", "ja"),
     ("スポーツ", "https://baseballking.jp/feed", "ベースボールキング [日]", "ja"),
+
+    # --- 建築・都市 ---
+    ("建築・都市", "https://architecturephoto.net/feed/", "architecturephoto.net [日]", "ja"),
+    ("建築・都市", "https://www.axismag.jp/feed", "AXIS Web [日]", "ja"),
+    ("建築・都市", "https://suumo.jp/journal/feed/", "SUUMOジャーナル [日]", "ja"),
+    ("建築・都市", "https://www.archdaily.com/feed", "ArchDaily [世界]", "en"),
 ]
 
 # メディア特有の定型文（寄付・支援・会員登録・フォロー案内・広告等）の完全除外パターン
@@ -334,7 +340,7 @@ def generate_3line_summary_fallback(title, body, desc, source, category, is_en=F
 
 def generate_3line_summary(title, body, desc, source, category, is_en=False):
     """
-    ローカルLLM (Ollama qwen2.5:14b) による結論踏み込み型3行要約生成（英語記事は日本語タイトル翻訳も実施）
+    ローカルLLM (Ollama qwen3:14b) による結論踏み込み型3行要約生成（英語記事は日本語タイトル翻訳も実施）
     """
     if body and len(body) >= 200:
         if len(body) > 1600:
@@ -452,7 +458,8 @@ def analyze_article_raw(title, body, summary, source, category):
         "政治・社会": {"r": 160, "g": 110, "b": 150},
         "国際情勢": {"r": 140, "g": 100, "b": 160},
         "文化・エンタメ": {"r": 70, "g": 140, "b": 90},
-        "スポーツ": {"r": 60, "g": 150, "b": 140}
+        "スポーツ": {"r": 60, "g": 150, "b": 140},
+        "建築・都市": {"r": 140, "g": 155, "b": 190}
     }
     base = cat_defaults.get(category, {"r": 128, "g": 128, "b": 128})
 
@@ -573,7 +580,7 @@ def fetch_latest_news():
                 title = clean_html(parts[0].strip())
                 source = src_label
 
-                if title in seen_titles or len(title) < 6:
+                if title in seen_titles or len(title) < 6 or "ap job" in title.lower():
                     continue
 
                 published_at, is_fresh = parse_and_check_freshness(item, max_age_hours=48)

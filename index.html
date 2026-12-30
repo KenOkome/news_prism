@@ -613,7 +613,7 @@
   </style>
 
   <!-- 自動生成された最新ニュースデータの読み込み -->
-  <script src="news_data.js?v=20261230113256"></script>
+  <script src="news_data.js?v=20261231050451"></script>
 </head>
 <body>
 
@@ -770,6 +770,7 @@
           <button type="button" class="survey-chip" data-genre="subculture" onclick="this.classList.toggle('active')">📚 マンガ・アニメ・ゲーム</button>
           <button type="button" class="survey-chip" data-genre="sports" onclick="this.classList.toggle('active')">⚾ 野球・サッカー・スポーツ</button>
           <button type="button" class="survey-chip" data-genre="lifestyle" onclick="this.classList.toggle('active')">🏠 暮らし・教育</button>
+          <button type="button" class="survey-chip" data-genre="architecture" onclick="this.classList.toggle('active')">🏗️ 建築・都市・デザイン</button>
         </div>
       </div>
 
@@ -939,7 +940,8 @@
       { id: 'subculture', re: /(?:マンガ|漫画|アニメ|ゲーム|コミックナタリー|声優|ラノベ|nintendo|playstation|switch|vtuber)/i },
       { id: 'entertainment', re: /(?:映画|音楽|ドラマ|俳優|女優|ライブ|コンサート|映画ナタリー|音楽ナタリー|紅白|アカデミー|文化・エンタメ)/i },
       { id: 'sports', re: /(?:野球|プロ野球|mlb|大谷|サッカー|jリーグ|w杯|ワールドカップ|五輪|オリンピック|フィギュア|ゴルフ|テニス|the answer|サッカーキング|ベースボールキング|スポーツ)/i },
-      { id: 'lifestyle', re: /(?:暮らし|生活|教育|子育て|学校|受験|健康|グルメ|旅行|観光|家計|住宅|ハフポスト)/i }
+      { id: 'lifestyle', re: /(?:暮らし|生活|教育|子育て|学校|受験|健康|グルメ|旅行|観光|家計|ハフポスト)/i },
+      { id: 'architecture', re: /(?:建築|都市計画|再開発|設計|木造|耐震|マンション|住宅|リノベーション|施工|ゼネコン|空間デザイン|パビリオン|万博|architecturephoto|axis|suumo|archdaily|建築・都市)/i }
     ];
 
     // 旧6カテゴリとの後方互換マップ
@@ -949,7 +951,8 @@
       '政治・社会': ['politics', 'lifestyle'],
       '国際情勢': ['world', 'middle_east'],
       '文化・エンタメ': ['entertainment', 'subculture'],
-      'スポーツ': ['sports']
+      'スポーツ': ['sports'],
+      '建築・都市': ['architecture']
     };
 
     function extractTopics(item) {
