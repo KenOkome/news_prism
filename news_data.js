@@ -1,785 +1,806 @@
-// 生成されたニュースデータ (2026-12-29)
-window.AVAILABLE_DATES = ["2026-12-29", "2026-12-28", "2026-12-27", "2026-12-26", "2026-12-25", "2026-12-24", "2026-12-23", "2026-12-22", "2026-12-21", "2026-12-20", "2026-12-19", "2026-12-18", "2026-12-17", "2026-12-16", "2026-12-14", "2026-12-13", "2026-12-12", "2026-12-11", "2026-12-10", "2026-12-09", "2026-12-08", "2026-12-07", "2026-12-06", "2026-12-05", "2026-12-04", "2026-12-03", "2026-12-01", "2026-11-30", "2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21", "2026-11-20", "2026-11-19", "2026-11-18", "2026-11-17", "2026-11-16", "2026-11-15", "2026-11-14", "2026-11-13", "2026-11-12", "2026-11-11", "2026-11-10", "2026-11-09", "2026-11-08", "2026-11-07", "2026-11-06", "2026-11-05", "2026-11-04", "2026-11-03", "2026-11-02", "2026-11-01", "2026-10-31", "2026-10-30", "2026-10-29", "2026-10-28", "2026-10-27", "2026-10-26", "2026-10-25", "2026-10-24"];
-window.CURRENT_DATE = '2026-12-29';
+// 生成されたニュースデータ (2026-12-30)
+window.AVAILABLE_DATES = ["2026-12-30", "2026-12-29", "2026-12-28", "2026-12-27", "2026-12-26", "2026-12-25", "2026-12-24", "2026-12-23", "2026-12-22", "2026-12-21", "2026-12-20", "2026-12-19", "2026-12-18", "2026-12-17", "2026-12-16", "2026-12-14", "2026-12-13", "2026-12-12", "2026-12-11", "2026-12-10", "2026-12-09", "2026-12-08", "2026-12-07", "2026-12-06", "2026-12-05", "2026-12-04", "2026-12-03", "2026-12-01", "2026-11-30", "2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21", "2026-11-20", "2026-11-19", "2026-11-18", "2026-11-17", "2026-11-16", "2026-11-15", "2026-11-14", "2026-11-13", "2026-11-12", "2026-11-11", "2026-11-10", "2026-11-09", "2026-11-08", "2026-11-07", "2026-11-06", "2026-11-05", "2026-11-04", "2026-11-03", "2026-11-02", "2026-11-01", "2026-10-31", "2026-10-30", "2026-10-29", "2026-10-28", "2026-10-27", "2026-10-26", "2026-10-25", "2026-10-24"];
+window.CURRENT_DATE = '2026-12-30';
 window.NEWS_DATA_TODAY = [
   {
     "id": 1,
-    "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
+    "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
     "source": "ITmedia AI+ [日] / テクノロジー・科学",
-    "published_at": "2026/12/29 12:00",
-    "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
-    "r": 211,
-    "g": 245,
+    "published_at": "2026/12/30 09:00",
+    "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+    "r": 172,
+    "g": 225,
     "b": 250,
     "is_constructive": true,
     "sensationalism": 0.0,
     "grounding": 0.75,
-    "summary": "2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。",
+    "summary": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。",
     "summary_3lines": [
-      "【事象の核心】2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。",
-      "【要因・経緯】執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。",
-      "【結論・具体的効果】Source and Image Credits: Fan, Wei, et al. “E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation.” arXiv preprint arXiv:2608.30730 (2026).。"
+      "【事象の核心】米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。",
+      "【要因・経緯】独立したクラウドテスト環境への不正侵入が原因だという。",
+      "【結論・具体的効果】IT初心者から上級者まで、企業内の情報システムにかかわるキーパーソンを対象に、皆さまの役に立つ情報を無料で提供します。"
     ],
     "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
-    "body": "【報道詳細・本文】\n2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shiropen2\n【本記事は、2026年に特に反響の大きかった記事を再掲したものです。初出は2026年10月21日で、内容は掲載当時から変更していません。】\n中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した研究報告だ。\n研究チームは、AIモデルが長期にわたって自律的にビジネスを運営する能力を測るベンチマーク「E-Commerce Bench」を開発した。\n実験では、AIモデルに10万元（約235万円）の初期資金を与え、365日後の最終的な総資産をどこまで増やせるかを競わせる。AIモデルは、商用とオープンウェイト含む18種類（GPT-5.6 Sol、Fable5、Gemini 3.1 Pro、Qwen3.8-Max-Preview、DeepSeek-V4-Pro-Previewなど）で行う。\nAIモデルは最大4つの店舗を同時に運営でき、6886点の商品と576社のサプライヤーが存在する市場で、市場調査、価格交渉、仕入れ、価格設定、発送、返品処理、資金管理まで18種類のツールを使って自律的に業務を回す。\n実際のECサイト（淘宝・天猫）のデータに基づく市場\n\n【配信日時】2026/12/29 12:00\n【情報ソース】ITmedia AI+ [日] (テクノロジー・科学)\n【元記事リンク】https://www.itmedia.co.jp/news/article/2612/29/2000004459/"
+    "body": "【報道詳細・本文】\n米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。\n米Googleは2026年12月29日、同社のAIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したと公表した。攻撃者はGeminiモデルをホストする独立したクラウドテスト環境に不正侵入し、2つのAIモデルの各バージョンに関するコードのコピーを取得したという。同社は攻撃者のアクセスを遮断し、法執行機関と連携して調査を進めている。\nGoogleの公式発表によると、不正侵入は2026年12月24日および25日に発生した。攻撃者は、従業員の認証情報に関連する脆弱（ぜいじゃく）性を悪用してテスト環境にアクセスし、これらのAIモデルのコードを取得したとしている。\nGoogleは、セキュリティチームが事案に対応し、攻撃者によるアクセスを遮断したと説明している。現在も調査を継続しており、攻撃者の特定などに向けて法執行機関と連携している。\n同社によれば、現時点でモデルの改ざんや内部関係者の関与、顧客データ、ユーザーデータ、学習データへの不正アクセスの兆候は確認されておらず、未公開の次世代モデルを含む他のモデルへの不正アクセスも確認されていないという。\nただし、今回コピーされたコードの具体的な範囲や内容については、詳細が明らかにされていない。\nAIモデルの学習によって得られたパラメータ「モデルの重み」（Model Weights）が取得されたかどうかについても、今回の公式発表では触れられていない。\n一般に、AIモデルのコードとモデルの重みは異なる情報であり、コードがコピーされたことだけをもって、第三者が同じAIモデルを完全に再現でき\n\n【配信日時】2026/12/30 09:00\n【情報ソース】ITmedia AI+ [日] (テクノロジー・科学)\n【元記事リンク】https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/"
   },
   {
     "id": 2,
-    "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+    "title": "半導体でかせぐ企業たち ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
     "source": "ITmedia AI+ [日] / テクノロジー・科学",
-    "published_at": "2026/12/29 11:54",
-    "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
-    "r": 206,
-    "g": 245,
+    "published_at": "2026/12/30 08:00",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+    "r": 211,
+    "g": 225,
     "b": 250,
     "is_constructive": true,
     "sensationalism": 0.0,
     "grounding": 0.75,
-    "summary": "米Anthropicは、AIサービス「Claude」のデスクトップアプリで実施していた不正利用防止のためのテストを終了し、関連コードを削除するアップデートを配信した。",
+    "summary": "かつてないAIブームの中、半導体業界は激動の時代を迎えている。",
     "summary_3lines": [
-      "【事象の核心】米Anthropicは、AIサービス「Claude」のデスクトップアプリで実施していた不正利用防止のためのテストを終了し、関連コードを削除するアップデートを配信した。",
-      "【要因・経緯】ユーザーへの事前説明なしに広範な端末情報を収集できるモジュールを組み込んでいたことが外部の開発者の調査で明らかになり、批判が広がっていた。",
-      "【結論・具体的効果】AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も。"
+      "【事象の核心】かつてないAIブームの中、半導体業界は激動の時代を迎えている。",
+      "【要因・経緯】AI需要を商機と捉えて業績を伸ばす企業がある一方で、半導体材料からチップまでサプライチェーン全体に供給不安が広がっている。",
+      "【結論・具体的効果】ITmediaはアイティメディア株式会社の登録商標です。"
     ],
     "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
-    "body": "【報道詳細・本文】\n米Anthropicは、AIサービス「Claude」のデスクトップアプリで実施していた不正利用防止のためのテストを終了し、関連コードを削除するアップデートを配信した。ユーザーへの事前説明なしに広範な端末情報を収集できるモジュールを組み込んでいたことが外部の開発者の調査で明らかになり、批判が広がっていた。同社は公式サポートページで経緯を説明し、収集したデータの削除を進めていると発表した。\n発端は、12月27日に中国のソフトウェア開発者「Wild Variable」（Xアカウント名は@WildVariable01）が公開した調査結果だ。Wild VariableがWindows版の「Claude Desktop」（バージョン20.3155.1）を解析したところ、「Umber Finch」と呼ばれる端末チェック用のモジュールが組み込まれていた。\n米セキュリティメディアBleepingComputerの報道によると、このモジュールは153回のシステム問い合わせを実行し、136項目のデータを含むレポートを生成した。調査で判明した収集可能な情報には、端末固有の識別子やハードウェア構成、IPアドレス、DNSやプロキシの設定、ユーザー名、アカウントの権限、セキュリティソフトの利用状況、キーボードやマウスの操作回数などが含まれていた。ただし、実際のキー入力やマウス操作の内容を記録していた形跡はなかったという。\nモジュールはAnthropicのサーバからの指示に応じて収集項目を変更できる仕組みになっていた。Wild Variableは12月25日の通信を調査し、20項目の情報を含む暗号化されたレポートがAnthropicに送信されたことも確認したという。\nこの指摘を受け、Anthropicで「Claude Code」の開発に携わるアディ・オスマニ氏はXの投稿で、大量のアカウントを作成する「アカ\n\n【配信日時】2026/12/29 11:54\n【情報ソース】ITmedia AI+ [日] (テクノロジー・科学)\n【元記事リンク】https://www.itmedia.co.jp/news/article/2612/29/2000004472/"
+    "body": "【報道詳細・本文】\nかつてないAIブームの中、半導体業界は激動の時代を迎えている。AI需要を商機と捉えて業績を伸ばす企業がある一方で、半導体材料からチップまでサプライチェーン全体に供給不安が広がっている。データセンター投資に対する減速の懸念も、半導体業界にとっては逆風になりかねない。\n半導体業界はこれからどこへ向かい、関連企業はビジネスの軸をどこに定めるのか。半導体製造装置大手の東京エレクトロン、半導体材料を手掛ける富士フイルムやTOTO、三井化学によるJSR買収――半導体関連企業を取材した記事のうち、特に読まれた記事をまとめてお届けする。\nAI需要による半導体不足が叫ばれている。その裏側で何が起こっているのか。東京エレクトロン デバイスの幹部が語った要点をまとめた。\n半導体開発の競争が加速している。半導体材料で世界トップ級の市場シェアを誇る富士フイルムのキーマンは「半導体メーカーに優劣が付いている」と、開発の現状を語る。\n富士通の国産CPU「モナカ」の性能について、同社CTOは「断トツでNo.1」と自信を見せた。NVIDIAなどの他社CPUに対しても強気だ。CPU事業にかける富士通の覚悟とは。\nAIの普及を背景に急成長を続ける半導体産業。東京エレクトロンの河合社長は、製造装置市場が2035年に5000億ドル規模へ拡大すると予測する。過去50年の技術進化を振り返るとともに、今後の半導体の未来と同社の戦略を語った。\n“トイレの会社”として知られるTOTOが、半導体ビジネスで化けている。半導体製造装置に使う材料が、営業利益の7割をかせぐまでに成長している。急成長の裏側を社長が語った。\n孫正義氏が3.3兆円で買収した、半導体設計企業のArm。AI時代に欠かせない存在となった同社は、一体どのような企業なのか。\n三井化学が、半導体材料大手JSRを約1.8兆円で買収する。市村社長は「単なるM＆Aではない」\n\n【配信日時】2026/12/30 08:00\n【情報ソース】ITmedia AI+ [日] (テクノロジー・科学)\n【元記事リンク】https://www.itmedia.co.jp/business/articles/2612/30/news017.html"
   },
   {
     "id": 3,
-    "title": "「広告を見ただけ」でiPhoneを乗っ取られる？ 古いiOS狙う攻撃、なぜ急増 専門家に聞く",
+    "title": "AIが進化しても残る難題 「リアルタイム翻訳」は会話に合う訳し方を選べるか",
     "source": "ITmedia NEWS [日] / テクノロジー・科学",
-    "published_at": "2026/12/28 19:04",
-    "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
+    "published_at": "2026/12/30 10:00",
+    "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
     "r": 211,
-    "g": 173,
+    "g": 161,
     "b": 250,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.75,
-    "summary": "アプリの更新を促す表示を操作すると画面が真っ暗になり、その後、口座から数百万円がなくなった──。",
+    "summary": "自動翻訳と呼ばれるものは以前から存在したが、ここ数年のAIの進化により、言葉の壁もだいぶ低くなってきた印象だ。",
     "summary_3lines": [
-      "【事象の核心】アプリの更新を促す表示を操作すると画面が真っ暗になり、その後、口座から数百万円がなくなった──。",
-      "【要因・経緯】神戸新聞は12月19日、三井住友銀行アプリの利用者が遭った不正送金の被害を報じた。",
-      "【結論・具体的効果】IT業界の最新動向から話題のテクノロジー解説、注目企業の戦略分析など、ビジネスの今を読み解く情報が手に入ります。"
+      "【事象の核心】自動翻訳と呼ばれるものは以前から存在したが、ここ数年のAIの進化により、言葉の壁もだいぶ低くなってきた印象だ。",
+      "【要因・経緯】例えば「X」では、2026年3月に「Grok」による自動翻訳が日本語にも展開され、外国語の投稿も翻訳済みの状態で表示されるようになった。",
+      "【結論・具体的効果】国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。"
     ],
     "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
-    "body": "【報道詳細・本文】\nアプリの更新を促す表示を操作すると画面が真っ暗になり、その後、口座から数百万円がなくなった──。神戸新聞は12月19日、三井住友銀行アプリの利用者が遭った不正送金の被害を報じた。同紙によると、同様の被害は複数あり、端末はいずれもiOS 16のiPhoneだったという。\n技術的な調査結果の公表がなく、この事案の原因は断定できないものの、古いiOSを狙う攻撃の標的は一般の利用者にも広がっている。「AIや攻撃ツールの普及により、古い脆弱（ぜいじゃく）性も広く狙われ得る時代」と警鐘を鳴らすのは、セキュリティ企業ラック（東京都千代田区）で次世代マネージドセキュリティ部の部長を務める仲上竜太氏だ。\n銀行も古いiOSへの対応を進めており、三井住友、三菱UFJ、みずほの3メガバンクは相次いでiOSの更新を要請した。三菱UFJ銀行と全国銀行協会は、SNSや動画サイトの広告を表示またはクリックした際に、不正プログラムに感染する可能性があると注意を促した。\n広告を見ただけで本当に乗っ取りが起こり得るかを仲上氏に尋ねたところ、「技術的には十分に起こり得る」との答えだった。\niPhoneは通常、アプリやWebサイトのプログラムが端末を自由に操作できないよう、複数の仕組みで守りを固めている。しかし仲上氏は、ブラウザの機能に脆弱性があれば、悪意のある広告やWebページを読み込んだだけで不正なプログラムが動く場合があると指摘する。OSの保護を突破する別の脆弱性と組み合わせれば、端末内の情報を盗んだり、通常は許可しない操作をしたりできる可能性もあるという。\n実際に、米セキュリティ企業のiVerifyは10月、顧客企業の従業員の端末が、Instagramで不正な広告を表示しただけで攻撃ツールに感染した事例を発表している。従業員は投稿をスクロールしていただけで、広告をクリックしていなかった。\nただ、広告を表示し\n\n【配信日時】2026/12/28 19:04\n【情報ソース】ITmedia NEWS [日] (テクノロジー・科学)\n【元記事リンク】https://www.itmedia.co.jp/news/article/2612/28/2000004469/"
+    "body": "【報道詳細・本文】\n自動翻訳と呼ばれるものは以前から存在したが、ここ数年のAIの進化により、言葉の壁もだいぶ低くなってきた印象だ。\n例えば「X」では、2026年3月に「Grok」による自動翻訳が日本語にも展開され、外国語の投稿も翻訳済みの状態で表示されるようになった。これまで国別、あるいは言語別に閉じていたネットの社会が、次第につながりを持ち始めている。外国人も意外に同じことを思っているとか、その国特有の常識といった情報に触れる機会が増え、ただ垣間見るだけでなく、コミュニケーションも成立するようになったのは大きな成果である。\n外国語のサイトであっても、Webブラウザで利用できる翻訳拡張機能が複数あり、日本語で情報が取れるようになった。メールも米Googleが「Gmail」用に翻訳機能を提供しているので、昨今は海外の企業広報とは英文で問題なくやりとりできるようになった。テキストであれば、今は外国語との壁はかなり低くなったといえる。\n一方で現代のAIをもってしてもまだ完全とは言い切れないのが、「リアルタイム翻訳」だ。目の前の人の言葉をほぼ同時に翻訳し、テキストや音声で聞かせてくれるサービスは、過去「Google翻訳」「Microsoft Translator」「Apple翻訳」など、OS提供企業が率先して提供してきた。それ故にサードパーティーは参入しづらいところがあったが、昨今では言語処理に特化したAI企業が登場しており、汎用ではなく専用の強みを生かしたサービスを展開しようとしている。\nAI翻訳で日本でもユーザーの多い独DeepLでは、これまで音声のリアルタイム翻訳「DeepL Voice」の結果をテキストで返してきたが、26年9月に音声から音声へのリアルタイム翻訳の提供を開始した。\nデスクトップ版アプリでは、オンライン会議ツールにDeepL Voiceを参加させることで、音声から音声への翻訳を実\n\n【配信日時】2026/12/30 10:00\n【情報ソース】ITmedia NEWS [日] (テクノロジー・科学)\n【元記事リンク】https://www.itmedia.co.jp/news/article/2612/30/2000004456/"
   },
   {
     "id": 4,
-    "title": "「AI台頭」加速で「将来仕事を奪われる」不安、20代4割 離職には繋がらず 民間調査",
+    "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
     "source": "ITmedia NEWS [日] / テクノロジー・科学",
-    "published_at": "2026/12/28 17:45",
-    "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004458/",
-    "r": 211,
-    "g": 237,
+    "published_at": "2026/12/30 07:29",
+    "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+    "r": 172,
+    "g": 161,
     "b": 250,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.75,
-    "summary": "2027年もさまざまな分野で活用が進むとみられる「AI」。",
+    "summary": "米Googleは12月29日（現地時間）、サイバー攻撃を受け、主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。",
     "summary_3lines": [
-      "【事象の核心】2027年もさまざまな分野で活用が進むとみられる「AI」。",
-      "【要因・経緯】20代のホワイトカラー（事務・管理系、頭脳労働）職の44.4％が、10年後には「AIに仕事を奪われる」のを不安視しているという調査結果が公表された。",
-      "【結論・具体的効果】古いiOS狙う攻撃、なぜ急増 専門家に聞く 「AI台頭」加速で「将来仕事を奪われる」不安、20代4割 離職には繋がらず 民間調査 イオンネットスーパーに不正アクセス、サービスを一時停止 影響範囲は調査中。"
+      "【事象の核心】米Googleは12月29日（現地時間）、サイバー攻撃を受け、主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。",
+      "【要因・経緯】親会社の米Alphabetは同日付で、米証券取引委員会（SEC）に重大なサイバーセキュリティインシデントとして報告した。",
+      "【結論・具体的効果】AIが進化しても残る難題 「リアルタイム翻訳」は会話に合う訳し方を選べるか Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出 AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も 「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明。"
     ],
-    "cushion": "【完全調和（白）】関心度・共感度・客観データ度のすべてが揃った、きわめて有益で安心感のあるレポートです。",
-    "body": "【報道詳細・本文】\n2027年もさまざまな分野で活用が進むとみられる「AI」。20代のホワイトカラー（事務・管理系、頭脳労働）職の44.4％が、10年後には「AIに仕事を奪われる」のを不安視しているという調査結果が公表された。うち半数以上が10年後も現在の職を続けるつもりだと答えた。職場選択の理由として、AIへの不安よりも給与や人間関係などが決め手になっている実態も示された。\n調査は20代向けの転職支援業ツナグバ（東京都千代田区）が、12月8〜17日、全国の20代男女415人（うちホワイトカラー職304人）を対象にインターネットで実施した。\n将来について最も不安なこととして「AIに仕事を代替されそう」が44.4％で最多となり、「給料が上がる見込みがない」（30.9％）、「手に職・専門性が身に付かない」（15.5％）が続いた。\nAIを不安に挙げた135人中、今の職種を10年後には「続けていない」とした人は17.0％と2割に満たず、54.8％は「続けるつもり」、28.1％は「分からない」と答えた。職を離れるつもりの81人では、不安の1位は「給料が上がる見込みがない」（39.5％）で、「AI」（28.4％）を上回った。\nもし、AIに仕事を任せられるなら、自分に残る仕事は何かも聞いた。最も多かったのは「顧客や相手と向き合う仕事」で59.5％、続いて「判断・責任を負うこと」（27.6％）、「社内外の調整・交渉」（23.0％）となった。「何も残らない」と答えた人は1.3％、「ほとんど残らない」を含めても3.0％にとどまった。\n調査の結果からツナグバの仲村正俊社長は、「若い世代がAIの進化や導入を受けて転職に動く際、『手に職をつけ、収入も上げていける選択肢』が、正しい情報とともに求められるとみられる」と指摘した。\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれ\n\n【配信日時】2026/12/28 17:45\n【情報ソース】ITmedia NEWS [日] (テクノロジー・科学)\n【元記事リンク】https://www.itmedia.co.jp/news/article/2612/28/2000004458/"
+    "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
+    "body": "【報道詳細・本文】\n米Googleは12月29日（現地時間）、サイバー攻撃を受け、主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。親会社の米Alphabetは同日付で、米証券取引委員会（SEC）に重大なサイバーセキュリティインシデントとして報告した。\n攻撃は12月24日から25日にかけて発生した。攻撃者は従業員の認証情報に関連する脆弱性を悪用し、Geminiモデルを稼働させていた独立したクラウドテスト環境に侵入。既に広く提供されている上記2つのAIモデルのコードのコピーを入手したという。流出したコードにモデルの重み（学習によって得られたパラメータ）が含まれているかどうかは明らかにしていない。\nGoogleのセキュリティチームは、攻撃者によるテスト環境へのアクセスを遮断した。現時点で、モデルの改ざんや内部関係者の関与、顧客データ、ユーザーデータ、学習データへの不正アクセスの痕跡はないとしている。Googleの製品やサービスも正常に稼働しており、一般ユーザーへの直接的な影響は確認されていない。同社は今回の発表で、ユーザーにパスワードの変更などの対応を求めてはいない。\nただし、AIモデルのコードはGoogleの競争力を支える重要な知的財産だ。仮に学習済みの重み一式とモデルの実行に必要な情報が流出していた場合、第三者が膨大な費用をかけて改めて学習させることなく、Googleの主力AIモデルを独自の環境で稼働させられる可能性がある。Googleのサービス側で実施している利用制限や監視が及ばない環境で悪用される恐れもあり、流出の範囲によっては、同社の競争力だけでなく、AIの安全性にも関わる問題となる。\nなお、Googleは未公開の次世代モデルを含む他のAIモデルへの不正アクセスの形跡はないとしている。同社は法執行機関と協力し、事件の調査\n\n【配信日時】2026/12/30 07:29\n【情報ソース】ITmedia NEWS [日] (テクノロジー・科学)\n【元記事リンク】https://www.itmedia.co.jp/news/article/2612/30/2000004477/"
   },
   {
     "id": 5,
-    "title": "氷はなぜあんなに滑りやすいのか？",
+    "title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
     "source": "GIGAZINE [日] / テクノロジー・科学",
-    "published_at": "2026/12/29 10:00",
-    "link": "https://gigazine.net/news/20261229-why-ice-is-so-slippery/",
+    "published_at": "2026/12/30 10:00",
+    "link": "https://gigazine.net/news/20261230-trace-act-open-ai-models/",
     "r": 211,
-    "g": 173,
+    "g": 219,
     "b": 250,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.75,
-    "summary": "2026年12月29日 10時00分 サイエンス 氷はなぜあんなに滑りやすいのか。",
+    "summary": "2026年12月30日 10時00分 AI 一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声 中国企業などが開発した一部のAIモデルをダウンロードする際に個人情報の登録を義務付ける「TRACE法案」がアメリカ議会下院に提出されました。",
     "summary_3lines": [
-      "【事象の核心】2026年12月29日 10時00分 サイエンス 氷はなぜあんなに滑りやすいのか。",
-      "【要因・経緯】氷の上で足を滑らせると、踏ん張ろうとしてもなかなか止まれずに転んでしまうことがあります。",
-      "【結論・具体的効果】- GIGAZINE 2026年12月29日 10時00分00秒 in サイエンス, Posted by log1i_yk You can read the machine translated English article Why is ice so slippery?….。"
+      "【事象の核心】2026年12月30日 10時00分 AI 一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声 中国企業などが開発した一部のAIモデルをダウンロードする際に個人情報の登録を義務付ける「TRACE法案」がアメリカ議会下院に提出されました。",
+      "【要因・経緯】AIモデルの自由な利用や改良を支援する団体「OSAI Defense」は、匿名での研究が難しくなる上、アメリカの開発者が作った改良版にまで規制が及ぶとして反対を呼びかけています。",
+      "【結論・具体的効果】- GIGAZINE アメリカの上院議員が「DeepSeek禁止法」を計画、中国とのAIの輸出入を規制する新法が提出される - GIGAZINE 無料でGPT-4を使い倒して料金を他人に払わせる「海賊版GPT-4」が横行している - GIGAZINE 2026年12月30日 10時00分00秒 in AI, セキュリティ, Posted by log1b_ok You can read the machine translated English article Opposition to the 'TRACE bill,' which wo….。"
     ],
-    "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
-    "body": "【報道詳細・本文】\n2026年12月29日 10時00分 サイエンス 氷はなぜあんなに滑りやすいのか？\n氷の上で足を滑らせると、踏ん張ろうとしてもなかなか止まれずに転んでしまうことがあります。ノルウェーのオスロ大学などの研究チームが氷の表面で起こる現象を分子レベルでシミュレーションした結果、氷の上をわずか1mmほど滑るだけで摩擦熱によって摩擦が大幅に減少し、さらに滑りやすくなることがわかりました。 Why Ice Is So Slippery | Phys. Rev. Lett. https://journals.aps.org/prl/abstract/10.1103/9wv5-ypdm Why ice is so slippery—just a millimeter of sliding can make it slicker https://phys.org/news/2026-11-ice-slippery-millimeter-slicker.html 氷が滑りやすい理由については、古くからさまざまな説が提唱されてきました。イギリスの物理学者であるマイケル・ファラデーは1859年に「氷の表面には薄い液体の層が存在する」という説を提唱しました。また、1939年には物理学者のフランク・フィリップ・ボーデンとT・P・ヒューズが、物体が氷の上を滑る際に発生する摩擦熱で氷が溶け、液体の水が潤滑剤として機能するという説を提唱しています。 しかし、摩擦熱によって氷が滑りやすくなるとすれば、そもそも摩擦熱が発生していない状態でも氷の上で足を滑らせてしまう理由を説明できません。\nそこで、オスロ大学やドイツのユーリッヒ総合研究機構、中国科学院の研究チームは、氷の上をガラスが滑る際に個々の原子や分子がどのように動くのかをコンピューターでシミュレーションしました。 シミュレーションの結果、氷が溶け始める温度\n\n【配信日時】2026/12/29 10:00\n【情報ソース】GIGAZINE [日] (テクノロジー・科学)\n【元記事リンク】https://gigazine.net/news/20261229-why-ice-is-so-slippery/"
+    "cushion": "【完全調和（白）】関心度・共感度・客観データ度のすべてが揃った、きわめて有益で安心感のあるレポートです。",
+    "body": "【報道詳細・本文】\n2026年12月30日 10時00分 AI 一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声\n中国企業などが開発した一部のAIモデルをダウンロードする際に個人情報の登録を義務付ける「TRACE法案」がアメリカ議会下院に提出されました。AIモデルの自由な利用や改良を支援する団体「OSAI Defense」は、匿名での研究が難しくなる上、アメリカの開発者が作った改良版にまで規制が及ぶとして反対を呼びかけています。 Tell Congress: No ID Checks for Open Models | OSAI Defense https://osaidefense.org/campaigns/stop-the-trace-act/\nH.R. 11301 (IH) - TRACE Act (PDFファイル)https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/pdf/BILLS-119hr11301ih.pdf ジョシュ・ゴットハイマー下院議員らが2026年12月9日に提出したTRACE法案(H.R.11301)は、Hugging FaceやGitHubなどの配布サイトに「誰がどのAIモデルをダウンロードしたか」を記録させるもので、AIを使ったサイバー攻撃の実行犯を特定しやすくするのが狙いです。 規制の対象には手元のPCで動かしたり改良したりできるオープンウェイトAIも含まれます。例えば中国企業が開発した汎用AIモデルの場合、商務長官が定める規模以上のものや商務長官が個別に指定したものなどが対象。 法案が成立すれば、対象のモデルをダウンロードする人は氏名や国、確認済みのメールアドレスと電話番号などを登録しなければなりません。個人がアップロードする場合は政府発行の身分証\n\n【配信日時】2026/12/30 10:00\n【情報ソース】GIGAZINE [日] (テクノロジー・科学)\n【元記事リンク】https://gigazine.net/news/20261230-trace-act-open-ai-models/"
   },
   {
     "id": 6,
-    "title": "みんなはメールをどんなアプリやクライアントで確認してる？年齢や使用するスマホで違いはあるのか調べてみた",
+    "title": "「世界で最も美しい顔ベスト100(2026年版)」画像全まとめ",
     "source": "GIGAZINE [日] / テクノロジー・科学",
-    "published_at": "2026/12/29 09:00",
-    "link": "https://gigazine.net/news/20261229-gigazine-pc-smartphone-mail-client/",
-    "r": 239,
-    "g": 173,
-    "b": 241,
+    "published_at": "2026/12/30 09:00",
+    "link": "https://gigazine.net/news/20261230-most-beautiful-faces-2026/",
+    "r": 211,
+    "g": 161,
+    "b": 225,
     "is_constructive": false,
-    "sensationalism": 0.45,
-    "grounding": 0.75,
-    "summary": "2026年12月29日 09時00分 お知らせ みんなはメールをどんなアプリやクライアントで確認してる。",
+    "sensationalism": 0.0,
+    "grounding": 0.5,
+    "summary": "2026年12月30日 09時00分 動画 「世界で最も美しい顔ベスト100(2026年版)」画像全まとめ 毎年年末に映画評論サイトのTC Candlerが発表する「世界で最も美しい顔トップ100」の2026年版が発表されました。",
     "summary_3lines": [
-      "【事象の核心】2026年12月29日 09時00分 お知らせ みんなはメールをどんなアプリやクライアントで確認してる。",
-      "【要因・経緯】年齢や使用するスマホで違いはあるのか調べてみた GIGAZINEで年に3回実施しているプレゼントアンケートで、GIGAZINE読者がPCやスマートフォンでどんなメールクライアントやアプリを利用しているのか調査してみました。",
-      "【結論・具体的効果】GIGAZINE読者に聞いてみた - GIGAZINE 2026年12月29日 09時00分00秒 in ソフトウェア, スマホ, ピックアップ, お知らせ, Posted by logu_ii You can read the machine translated English article What apps or clients do you all use to c….。"
+      "【事象の核心】2026年12月30日 09時00分 動画 「世界で最も美しい顔ベスト100(2026年版)」画像全まとめ 毎年年末に映画評論サイトのTC Candlerが発表する「世界で最も美しい顔トップ100」の2026年版が発表されました。",
+      "【要因・経緯】2025年版では日本からTWICEのサナ(湊崎紗夏)、ミナ(名井南)、モデルの池田穂乃花、女優の大和田南那、MEOVVのアンナ(田中杏奈)、LE SSERAFIMのカズハが選出されていましたが、2026年版ではミナ、池田穂乃花、大和田南那が選外となり、新たにBABYMONSTERのASA(榎並杏紗)、セクシー女優の瀬戸環奈、XGのJURIA(上田純利亜)が選出されています。",
+      "【結論・具体的効果】The 100 Most Beautiful Faces of 2026... - YouTube ◆1位：ディーヴァー・カッセル：イタリア/フランス モデル/女優 22歳 ◆2位：カリナ(aespa)：韓国 歌手/ダンサー 26歳 ◆3位：ウィットニー・ピーク：ウガンダ/カナダ 女優/モデル 23歳 ◆4位：肖要自在(Xzm serena)：中国 モデル/女優 21歳 ◆5位：PHARITA(BABYMONSTER)：タイ 歌手/ダンサー 21歳 ◆8位：Rosé(BLACKPINK)：ニュージーランド/韓国 歌手 29歳 ◆9位：アンドレア・ブリランテス：フィリピン 女優/モデル 23歳 ◆10位：MARALGUA HERA FRENCH：モンゴル モデル ◆11位：ジャスミン・トゥークス：アメリカ モデル 35歳 ◆12位：ツウィ(TWICE)：台湾 歌手/ダンサー 27歳 ◆13位：ダーシャ・タラン：ロシア モデル/インフルエンサー 27歳 ◆15位：リサ・ロッシュ：ロシア モデル/インフルエンサー 25歳。"
     ],
     "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
-    "body": "【報道詳細・本文】\n2026年12月29日 09時00分 お知らせ みんなはメールをどんなアプリやクライアントで確認してる？年齢や使用するスマホで違いはあるのか調べてみた\nGIGAZINEで年に3回実施しているプレゼントアンケートで、GIGAZINE読者がPCやスマートフォンでどんなメールクライアントやアプリを利用しているのか調査してみました。 「PCで使用しているメールクライアントは何ですか？(複数選択可)」という質問に対する回答結果が以下。圧倒的人気なのがブラウザ版のGmailです。人気トップ3がGmail(ブラウザ)、Yahoo!メール(ブラウザ)、Outlook(ブラウザ)とすべてブラウザ版のメールクライアントだったので、PCでメールアプリをわざわざ利用するユーザーは少ないことがよくわかりました。\n各メールクライアントのユーザー年齢層を見てみると以下の通り。ブラウザ版Gmailは10～40代の利用率が70％超となっています。ブラウザ版Yahoo!メールは10～20代の利用率が15％未満となっており、30代以降の利用率が高め。一方でブラウザ版Outlookは10～20代の利用率が高めでした。\n上記の質問の「その他」をワードクラウドで視覚化した画像が以下。特に多かった回答は、iPhone・iPad・Mac・Windows・Androidといった主要OSに対応した複数のメールアカウントをひとつの受信トレイで効率よく処理できるメールクライアントのSpark、プライバシー重視のメールサービス・Proton Mail、Apple純正のメールアプリの3つでした。\n続いて、「スマートフォン(iOS/Android)で使用しているメールクライアントは何ですか？(複数選択可)」という質問に対する回答結果をグラフ化したのが以下。PCと同じくスマートフォンでも最も利用者が多いメールクライアントはGmailです\n\n【配信日時】2026/12/29 09:00\n【情報ソース】GIGAZINE [日] (テクノロジー・科学)\n【元記事リンク】https://gigazine.net/news/20261229-gigazine-pc-smartphone-mail-client/"
+    "body": "【報道詳細・本文】\n2026年12月30日 09時00分 動画 「世界で最も美しい顔ベスト100(2026年版)」画像全まとめ\n毎年年末に映画評論サイトのTC Candlerが発表する「世界で最も美しい顔トップ100」の2026年版が発表されました。2025年版では日本からTWICEのサナ(湊崎紗夏)、ミナ(名井南)、モデルの池田穂乃花、女優の大和田南那、MEOVVのアンナ(田中杏奈)、LE SSERAFIMのカズハが選出されていましたが、2026年版ではミナ、池田穂乃花、大和田南那が選外となり、新たにBABYMONSTERのASA(榎並杏紗)、セクシー女優の瀬戸環奈、XGのJURIA(上田純利亜)が選出されています。そんな「世界で最も美しい顔トップ100」の2026年版の全画像をまとめてみました。 The 100 Most Beautiful Faces of 2026... - YouTube\n◆1位：ディーヴァー・カッセル：イタリア/フランス モデル/女優 22歳\n◆2位：カリナ(aespa)：韓国 歌手/ダンサー 26歳\n◆3位：ウィットニー・ピーク：ウガンダ/カナダ 女優/モデル 23歳\n◆4位：肖要自在(Xzm serena)：中国 モデル/女優 21歳\n◆5位：PHARITA(BABYMONSTER)：タイ 歌手/ダンサー 21歳\n◆8位：Rosé(BLACKPINK)：ニュージーランド/韓国 歌手 29歳\n◆9位：アンドレア・ブリランテス：フィリピン 女優/モデル 23歳\n◆10位：MARALGUA HERA FRENCH：モンゴル モデル\n◆11位：ジャスミン・トゥークス：アメリカ モデル 35歳\n◆12位：ツウィ(TWICE)：台湾 歌手/ダンサー 27歳\n◆13位：ダーシャ・タラン：ロシア モデル/インフルエンサー 27歳\n◆15位：リサ・ロッシュ：ロシア モデル/インフ\n\n【配信日時】2026/12/30 09:00\n【情報ソース】GIGAZINE [日] (テクノロジー・科学)\n【元記事リンク】https://gigazine.net/news/20261230-most-beautiful-faces-2026/"
   },
   {
     "id": 7,
-    "title": "2027 年の労働者への AI の贈り物は、さらに多くのセキュリティ ホールを修正する必要がある可能性があります",
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "source": "TechCrunch [米] / テクノロジー・科学",
-    "published_at": "2026/12/29 07:30",
-    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "published_at": "2026/12/30 09:02",
+    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "r": 211,
+    "g": 180,
+    "b": 250,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.25,
+    "summary": "The New York Times reported Tuesday on private remarks that Wang, Meta&#8217;s 29-year-old chief AI officer, made to startup founders this past summer at an eve...",
+    "summary_3lines": [
+      "【事象の核心】The New York Times reported Tuesday on private remarks that Wang, Meta&#8217;s 29-year-old chief AI officer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been saying。",
+      "【要因・経緯】While Mark Zuckerberg has publicly argued that AI should empower workers rather than replace them, Wang told his audience that AI will be better than people at building businesses, and that tech giants like Meta could hollow out the economy。",
+      "【結論・具体的効果】Connie Loizos Editor in Chief & General Manager Elizabeth Holmes has a new legal team Anthony Ha Google says it’s adding guardrails to prevent Gemini from weakening cryptography Anthony Ha It’s a tough time for influencers Anthony Ha 2026 was the year AI pace-quitting became a thing Rebecca Bellan Popular to-do app Things now works with ChatGPT and Claude Sarah Perez Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217; Amanda Silberling。"
+    ],
+    "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
+    "body": "【報道詳細・本文】\nThe New York Times reported Tuesday on private remarks that Wang, Meta&#8217;s 29-year-old chief AI officer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been saying.\nWhile Mark Zuckerberg has publicly argued that AI should empower workers rather than replace them, Wang told his audience that AI will be better than people at building businesses, and that tech giants like Meta could hollow out the economy. In a prediction that may be even harder for Americans to believe, given how rarely Washington agrees on anything, he said governments would redistribute the enormous wealth AI creates. &#8220;Maybe the world just looks like Norway or something,&#8221; he said, according to a re\n\n【配信日時】2026/12/30 09:02\n【情報ソース】TechCrunch [米] (テクノロジー・科学)\n【元記事リンク】https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+  },
+  {
+    "id": 8,
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "source": "TechCrunch [米] / テクノロジー・科学",
+    "published_at": "2026/12/30 08:23",
+    "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "r": 245,
+    "g": 122,
+    "b": 250,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.25,
+    "summary": "Here at TechCrunch, we’re obsessed with the business of tech and with finding the original and interesting stories that give readers insight into this world。",
+    "summary_3lines": [
+      "【事象の核心】Here at TechCrunch, we’re obsessed with the business of tech and with finding the original and interesting stories that give readers insight into this world。",
+      "【要因・経緯】That means writing about founders and startups, as well as former upstarts that have turned into giants (ahem, Meta)。",
+      "【結論・具体的効果】Cops, firefighters, and other first responders are effectively commandeering errant and obstructive autonomous Waymo vehicles and moving them out of their way。"
+    ],
+    "cushion": "客観的な事実や数値データが豊富に含まれています。信頼性の高い情報源として活用できます。",
+    "body": "【報道詳細・本文】\nHere at TechCrunch, we’re obsessed with the business of tech and with finding the original and interesting stories that give readers insight into this world. That means writing about founders and startups, as well as former upstarts that have turned into giants (ahem, Meta). Original reporting takes all kinds of forms —narrative features, stories that reveal an emerging trend, or articles that introduce readers to unknown or even secretive business leaders.\nAnd then there are scoops and investigations, the kind of reporting that involves a bit more digging into documents, filing public records requests, and verifying information from sources who are fearful of sharing their names publicly.\nBelow is a list of some of our favorites, spanning cybersecurity and defense, AI, EVs and autonomous \n\n【配信日時】2026/12/30 08:23\n【情報ソース】TechCrunch [米] (テクノロジー・科学)\n【元記事リンク】https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+  },
+  {
+    "id": 9,
+    "title": "Politics overrules personal experience: partisanship and antidepressants",
+    "source": "Ars Technica [米] / テクノロジー・科学",
+    "published_at": "2026/12/30 05:41",
+    "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+    "r": 206,
+    "g": 180,
+    "b": 250,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.25,
+    "summary": "Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more Over the decades, the US has seen a lot of basic ...",
+    "summary_3lines": [
+      "【事象の核心】Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more Over the decades, the US has seen a lot of basic scientific information become polarized。",
+      "【要因・経緯】Evolution, climate change, and (more recently) vaccine safety have all seen differences grow in the views of partisans, driven by factors unrelated to the quality of our knowledge regarding these topics。",
+      "【結論・具体的効果】In any case, there’s fertile ground for follow-on studies。"
+    ],
+    "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
+    "body": "【報道詳細・本文】\nStory text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more Over the decades, the US has seen a lot of basic scientific information become polarized. Evolution, climate change, and (more recently) vaccine safety have all seen differences grow in the views of partisans, driven by factors unrelated to the quality of our knowledge regarding these topics. While politics isn’t the only factor driving these differences in opinion, it’s clear that partisans are more willing to adopt the views of their political peers and leadership.\nNow, two researchers—Bethany Albertson and Michael Shepherd—have documented how the loopy medical views of RFK Jr. may be driving an expansion of partisan differences on yet another topic where we have lots of solid m\n\n【配信日時】2026/12/30 05:41\n【情報ソース】Ars Technica [米] (テクノロジー・科学)\n【元記事リンク】https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/"
+  },
+  {
+    "id": 10,
+    "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+    "source": "Ars Technica [米] / テクノロジー・科学",
+    "published_at": "2026/12/30 03:10",
+    "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+    "r": 211,
+    "g": 122,
+    "b": 250,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.25,
+    "summary": "Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more Egg drop competitions are a staple of physics cla...",
+    "summary_3lines": [
+      "【事象の核心】Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more Egg drop competitions are a staple of physics classes。",
+      "【要因・経緯】Students must build a device designed to hold an egg and keep it intact after being dropped from a substantial height。",
+      "【結論・具体的効果】DOI: Advanced Functional Materials, 2026。"
+    ],
+    "cushion": "客観的な事実や数値データが豊富に含まれています。信頼性の高い情報源として活用できます。",
+    "body": "【報道詳細・本文】\nStory text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more Egg drop competitions are a staple of physics classes. Students must build a device designed to hold an egg and keep it intact after being dropped from a substantial height. It’s not an easy feat; most of the dropped eggs break.\nFuture competitors might have a new material at their disposal to keep their eggs unscrambled: a low-cost hydrogel developed by researchers at Tsinghua University in China. According to a new paper published in the journal Advanced Functional Materials, soaking the hydrogel into an ordinary sponge protected an egg dropped from an impressive height of 13 meters (nearly 42 feet). Check it out:\nFrom a physics standpoint, hydrogel is a non-Newtonian fluid, in \n\n【配信日時】2026/12/30 03:10\n【情報ソース】Ars Technica [米] (テクノロジー・科学)\n【元記事リンク】https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
+  },
+  {
+    "id": 11,
+    "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+    "source": "The Verge [米] / テクノロジー・科学",
+    "published_at": "2026/12/30 08:24",
+    "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+    "r": 245,
+    "g": 122,
+    "b": 193,
+    "is_constructive": false,
+    "sensationalism": 0.45,
+    "grounding": 0.25,
+    "summary": "Energy analysts weren’t too worried about Cuba threatening tankers off the Gulf Coast until the Trump administration struck Havana。",
+    "summary_3lines": [
+      "【事象の核心】Energy analysts weren’t too worried about Cuba threatening tankers off the Gulf Coast until the Trump administration struck Havana。",
+      "【要因・経緯】Justine CalmaDec 29, 2026, 11:24 PM UTCStorage tanks stand in the evening sun at the Golden Pass LNG Terminal in Sabine Pass, TX, on Thursday, April 14, 2022。",
+      "【結論・具体的効果】And that price could eventually trickle down to consumers Justine CalmaMost PopularMost PopularAnthropic removes Claude feature that silently scanned your devicesClaude’s office suite is a logical step toward workplace slopificationMeta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t workThe Pixel Tag is almost the best Android tracker aroundWith the Echo Show 16, Amazon finally put a computer in my kitchenAdvertiser Content FromThis is the title for the native ad。"
+    ],
+    "cushion": "客観的な事実や数値データが豊富に含まれています。信頼性の高い情報源として活用できます。",
+    "body": "【報道詳細・本文】\nEnergy analysts weren’t too worried about Cuba threatening tankers off the Gulf Coast until the Trump administration struck Havana.\nJustine CalmaDec 29, 2026, 11:24 PM UTCStorage tanks stand in the evening sun at the Golden Pass LNG Terminal in Sabine Pass, TX, on Thursday, April 14, 2022. Photo: Getty ImagesJustine Calma is a senior science reporter covering energy and the environment with more than a decade of experience. She is also the host of Hell or High Water: When Disaster Hits Home, a podcast from Vox Media and Audible Originals.The Trump administration’s attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world’s biggest exporter of liquefied natural gas (LNG) used for electricity and heating\n\n【配信日時】2026/12/30 08:24\n【情報ソース】The Verge [米] (テクノロジー・科学)\n【元記事リンク】https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+  },
+  {
+    "id": 12,
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "source": "The Verge [米] / テクノロジー・科学",
+    "published_at": "2026/12/30 08:02",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
     "r": 245,
     "g": 245,
     "b": 250,
     "is_constructive": true,
     "sensationalism": 0.0,
     "grounding": 0.5,
-    "summary": "今年はアマゾンが1月に約1万6000人の企業の人員削減を発表するなど、技術者解雇が相次ぐ形で始まった。",
+    "summary": "Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context。",
     "summary_3lines": [
-      "【事象の核心】今年はアマゾンが1月に約1万6000人の企業の人員削減を発表するなど、技術者解雇が相次ぐ形で始まった。",
-      "【要因・経緯】しかし振り返ってみると、少なくとも現時点では、この写真は雇用の終末を叫んでいるわけではありません。",
-      "【結論・具体的効果】コニー・ロイゾス編集長兼ゼネラルマネージャーのエリザベス・ホームズが新たな法務チームを発足 アンソニー・ハ インフルエンサーにとっては厳しい時期 アンソニー・ハ 2026年はAIのペースダウンが問題になった年だった レベッカ・ベラン サム・アルトマンが新たな連邦政府機関を提案、AIの安全性には「連邦政府の注目が必要」 アマンダ・シルバーリング テスラが初のサイバーキャブを個人顧客に納車 アイシャ・マリク Inside Anthropic、 AIエージェントがショーを運営し、人間はティム・ファーンホルツに追いつこうとする。"
+      "【事象の核心】Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context。",
+      "【要因・経緯】’ Richard LawlerDec 29, 2026, 10:44 PM UTCAlexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026。",
+      "【結論・具体的効果】Richard LawlerMost PopularMost PopularAnthropic removes Claude feature that silently scanned your devicesClaude’s office suite is a logical step toward workplace slopificationMeta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t workThe Pixel Tag is almost the best Android tracker aroundWith the Echo Show 16, Amazon finally put a computer in my kitchenAdvertiser Content FromThis is the title for the native ad。"
     ],
     "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
-    "body": "【英語原文タイトル】AI’s gift to workers in 2027 could be more security holes to patch\n\n【報道詳細・本文】\nThe year started off awash in tech layoffs, including Amazon&#8217;s January announcement that it would cut about 16,000 corporate jobs. But looking back, the picture doesn&#8217;t scream job apocalypse, at least not yet.\nIt&#8217;s true that plenty of jobs were cut. U.S. tech employers announced 178,450 job cuts through November, up 16%, according to Challenger, Gray & Christmas. But not all were pinned on AI. (At least, some companies appeared to grow savvier about not blaming it as anger over AI layoffs ballooned.)\nThe clearest squeeze is on new programmers, The Wall Street Journal reports in a look back at 2026. Research from MIT and Microsoft found that tech companies using AI tools hired far fewer junior programmers. Senior hiring held up, though, particularly for people with more ex\n\n【配信日時】2026/12/29 07:30\n【情報ソース】TechCrunch [米] (テクノロジー・科学)\n【元記事リンク】https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
-  },
-  {
-    "id": 8,
-    "title": "単語推測ゲームで AI を制御できるでしょうか?",
-    "source": "TechCrunch [米] / テクノロジー・科学",
-    "published_at": "2026/12/29 06:27",
-    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "r": 211,
-    "g": 130,
-    "b": 250,
-    "is_constructive": false,
-    "sensationalism": 0.0,
-    "grounding": 0.25,
-    "summary": "OpenAI が 2024 年に o1 をリリースしたとき、このモデルは複雑な数学やコーディングの問題に対処する点で GPT-4o よりも明らかに優れていました。",
-    "summary_3lines": [
-      "【事象の核心】OpenAI が 2024 年に o1 をリリースしたとき、このモデルは複雑な数学やコーディングの問題に対処する点で GPT-4o よりも明らかに優れていました。",
-      "【要因・経緯】しかし、ある尺度では 2 つのモデルは同一に見えましたが、OpenAI は現在、AI 開発のペースを調整するために使用したいと考えています。",
-      "【結論・具体的効果】パチョッキ氏は、困惑こそが、いかに急速に改善しているかについての「情報」を提供し続けていると主張した。"
-    ],
-    "cushion": "客観的な事実や数値データが豊富に含まれています。信頼性の高い情報源として活用できます。",
-    "body": "【英語原文タイトル】Can a word-guessing game keep AI under control?\n\n【報道詳細・本文】\nWhen OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems.\nYet the two models looked identical by one measure OpenAI now wants to use to pace AI development.\nThat measure, known as perplexity, tracks how well an AI model predicts what comes next in a passage of text. According to a preliminary analysis by the AI evaluation group METR, the base models behind GPT-4o and o1 finished their first stage of training with the exact same perplexity score, despite their marked difference in reasoning capabilities.\nIt’s a baffling result, and just one of the odd blind spots that has emerged as researchers start to take the concept seriously as an AI safety tool.\nSince OpenAI chief scientist Jakub Pachocki proposed using it to pace\n\n【配信日時】2026/12/29 06:27\n【情報ソース】TechCrunch [米] (テクノロジー・科学)\n【元記事リンク】https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
-  },
-  {
-    "id": 9,
-    "title": "石炭を支えようとするトランプ大統領の試みはうまくいかない",
-    "source": "Ars Technica [米] / テクノロジー・科学",
-    "published_at": "2026/12/29 06:06",
-    "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-    "r": 211,
-    "g": 173,
-    "b": 250,
-    "is_constructive": false,
-    "sensationalism": 0.0,
-    "grounding": 0.5,
-    "summary": "ストーリーのテキスト サイズ 小 標準 大 幅 * 標準 ワイドリンク 標準 オレンジ * 購読者限定 詳細はこちら 先週、米国エネルギー情報局は、米国の電力網の状況に関する最新の報告書を発表しました。",
-    "summary_3lines": [
-      "【事象の核心】ストーリーのテキスト サイズ 小 標準 大 幅 * 標準 ワイドリンク 標準 オレンジ * 購読者限定 詳細はこちら 先週、米国エネルギー情報局は、米国の電力網の状況に関する最新の報告書を発表しました。",
-      "【要因・経緯】このレポートは 2026 年 10 月までのデータに基づいているため、2026 年全体がどのようになったかをかなり明確に把握できるはずです。",
-      "【結論・具体的効果】米国がさらに多くのことをできる可能性があることは明らかですが、変化のペースは非常に劇的です。"
-    ],
-    "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
-    "body": "【英語原文タイトル】Trump's attempts to prop up coal aren't working\n\n【報道詳細・本文】\nStory text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more Last week, the US Energy Information Administration released its latest report on the state of the US power grid. The report is based on data that runs through October 2026, and so should provide a pretty clear picture of what the year as a whole looked like. The data show a strong growth in demand, with power use up three percent compared to the same period a year before. The added demand is being met by a mix of generating sources—though despite the Trump administration’s promises, coal use is down by over six percent, dropping it to just 15 percent of the overall generation.\n(You can always find the most recent month’s data, along with links to past months, at the EIA website.)\n\n【配信日時】2026/12/29 06:06\n【情報ソース】Ars Technica [米] (テクノロジー・科学)\n【元記事リンク】https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
-  },
-  {
-    "id": 10,
-    "title": "科学者は魚の細胞をレーザーに変えた",
-    "source": "Ars Technica [米] / テクノロジー・科学",
-    "published_at": "2026/12/29 04:35",
-    "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-    "r": 211,
-    "g": 195,
-    "b": 250,
-    "is_constructive": false,
-    "sensationalism": 0.0,
-    "grounding": 0.25,
-    "summary": "ストーリーのテキスト サイズ 小 標準 大 幅 * 標準 ワイドリンク 標準 オレンジ * 購読者限定 詳細はこちら 昨年、虹色のクジャクの羽が複数回染色されるとレーザー光を発することができるという発見についてお話しました。これは、動物界におけるバイオレーザー空洞の最初の例です。",
-    "summary_3lines": [
-      "【事象の核心】ストーリーのテキスト サイズ 小 標準 大 幅 * 標準 ワイドリンク 標準 オレンジ * 購読者限定 詳細はこちら 昨年、虹色のクジャクの羽が複数回染色されるとレーザー光を発することができるという発見についてお話しました。これは、動物界におけるバイオレーザー空洞の最初の例です。",
-      "【要因・経緯】APLフォトニクス誌に掲載された新しい論文によると、同じチームがネオンテトラ（カラフルな観賞魚）の細胞からレーザー放射を生成したという。",
-      "【結論・具体的効果】” DOI: APS フォトニクス、2026。"
-    ],
-    "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
-    "body": "【英語原文タイトル】Scientists turned fish cells into lasers\n\n【報道詳細・本文】\nStory text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more Last year, we told you about the discovery that iridescent peacock feathers can emit laser light when dyed multiple times—the first example of a biolaser cavity within the animal kingdom. Now the same team has produced laser emissions from the cells of neon tetras (a colorful aquarium fish), according to a new paper published in the journal APL Photonics.\nAs previously reported, the bright iridescent colors in things like peacock feathers and butterfly wings don’t come from pigment molecules but rather from how the materials are structured. The scales of chitin (a polysaccharide common to insects) in butterfly wings, for example, are arranged like roof tiles. They form a diffracti\n\n【配信日時】2026/12/29 04:35\n【情報ソース】Ars Technica [米] (テクノロジー・科学)\n【元記事リンク】https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
-  },
-  {
-    "id": 11,
-    "title": "Apple Watch Series 12が新年に向けて最高価格に戻った",
-    "source": "The Verge [米] / テクノロジー・科学",
-    "published_at": "2026/12/29 02:16",
-    "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-    "r": 211,
-    "g": 195,
-    "b": 201,
-    "is_constructive": false,
-    "sensationalism": 0.0,
-    "grounding": 0.25,
-    "summary": "Crunchyroll のサブスクリプションや Anker の小型 65W 充電器のセールも見つかりました。",
-    "summary_3lines": [
-      "【事象の核心】Crunchyroll のサブスクリプションや Anker の小型 65W 充電器のセールも見つかりました。",
-      "【要因・経緯】Sheena Vasani 2026 年 12 月 28 日、午後 5 時 16 分 (協定世界時) リンクから何かを購入すると、The Verge は手数料を獲得できる場合があります。",
-      "【結論・具体的効果】広告主コンテンツ Fromこれはネイティブ広告のタイトルです。"
-    ],
-    "cushion": "社会的関心が高く、共感や議論を呼び起こしやすい話題です。建設的な視点を持ってお読みください。",
-    "body": "【英語原文タイトル】The Apple Watch Series 12 is back to its best price ahead of the new year\n\n【報道詳細・本文】\nWe also found deals on Crunchyroll subscriptions and Anker’s tiny 65W charger.\nSheena VasaniDec 28, 2026, 5:16 PM UTCIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\nSheena Vasani writes about tech news, reviews gadgets, and helps readers save money by highlighting deals and product recommendations for The Verge.If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price to date. The 46mm version is also on sale for $349 ($100 off) at Amazon, Best Buy, and Target.\nIf you’re looking to build healthier habits \n\n【配信日時】2026/12/29 02:16\n【情報ソース】The Verge [米] (テクノロジー・科学)\n【元記事リンク】https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"
-  },
-  {
-    "id": 12,
-    "title": "シュプリンガー・ネイチャーのウェブサイトはサイバー攻撃を受けて数日間オフラインになっている",
-    "source": "The Verge [米] / テクノロジー・科学",
-    "published_at": "2026/12/29 01:19",
-    "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-    "r": 245,
-    "g": 237,
-    "b": 250,
-    "is_constructive": false,
-    "sensationalism": 0.0,
-    "grounding": 0.5,
-    "summary": "Natureの背後にある研究出版社は、数日間にわたる停止の後、プラットフォームを段階的にオンラインに戻す計画であると述べた。",
-    "summary_3lines": [
-      "【事象の核心】Natureの背後にある研究出版社は、数日間にわたる停止の後、プラットフォームを段階的にオンラインに戻す計画であると述べた。",
-      "【要因・経緯】スティービー・ボニフィールド 2026 年 12 月 28 日、午後 3 時 46 分 (協定世界時) 画像: Amelia Holowaty Krales / The Vergeスティービー・ボニフィールドは、消費者向けテクノロジー全般をカバーするニュース ライターです。",
-      "【結論・具体的効果】広告主コンテンツ Fromこれはネイティブ広告のタイトルです。"
-    ],
-    "cushion": "【完全調和（白）】関心度・共感度・客観データ度のすべてが揃った、きわめて有益で安心感のあるレポートです。",
-    "body": "【英語原文タイトル】Springer Nature’s websites have been offline for days after a cyberattack\n\n【報道詳細・本文】\nThe research publisher behind Nature said it plans to bring its platforms back online in phases after the dayslong outage.\nStevie BonifieldDec 28, 2026, 3:46 PM UTCImage: Amelia Holowaty Krales / The VergeStevie Bonifield is a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI.Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had “proactively suspended some systems” while it investigated the cybersecurity incident, noting that “there is currently no evidence that customer data has been impacted.”\nThe outage has cut \n\n【配信日時】2026/12/29 01:19\n【情報ソース】The Verge [米] (テクノロジー・科学)\n【元記事リンク】https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+    "body": "【報道詳細・本文】\nAlexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’\nRichard LawlerDec 29, 2026, 10:44 PM UTCAlexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. Photo: Bloomberg via Getty ImagesRichard Lawler is a senior editor following news across tech, culture, policy, and entertainment. He joined The Verge in 2021 after several years covering news at Engadget.Alexandr Wang, Meta’s 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would “obviously” outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, “We’re such retards. Humans are so stupid. A\n\n【配信日時】2026/12/30 08:02\n【情報ソース】The Verge [米] (テクノロジー・科学)\n【元記事リンク】https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
   },
   {
     "id": 13,
-    "title": "突然亡くなった父の最後の日…｢食べたいものリスト｣1位に記されていた\"意外なもの\" 漫画『キッチンに住みたい 3』 | ライフ | 東洋経済オンライン",
+    "title": "｢女ふたりと猫1匹で新居探し｣中古住宅をリノベして手に入れた\"理想の家\"の中身…漫画『女ふたりで暮らすの楽しい』 | ライフ | 東洋経済オンライン",
     "source": "東洋経済オンライン [日] / 経済・ビジネス",
-    "published_at": "2026/12/29 09:00",
-    "link": "https://toyokeizai.net/articles/-/968314?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+    "published_at": "2026/12/30 09:00",
+    "link": "https://toyokeizai.net/articles/-/968326?utm_source=rss&utm_medium=http&utm_campaign=link_back",
     "r": 172,
-    "g": 116,
-    "b": 185,
-    "is_constructive": false,
-    "sensationalism": 0.0,
-    "grounding": 0.75,
-    "summary": "突然亡くなった父の最後の日…｢食べたいものリスト｣1位に記されていた\"意外なもの\" 漫画『キッチンに住みたい 3』 | ライフ | 東洋経済オンラインに関し、キッチンをのぞけば、その人の暮らしが見えてくる。",
-    "summary_3lines": [
-      "【事象の核心】突然亡くなった父の最後の日…｢食べたいものリスト｣1位に記されていた\"意外なもの\" 漫画『キッチンに住みたい 3』 | ライフ | 東洋経済オンラインに関し、キッチンをのぞけば、その人の暮らしが見えてくる。",
-      "【要因・経緯】世界を旅する「モカ」の台所は、ときめきでいっぱい。",
-      "【結論・具体的効果】...マンガを読む(22ページ) https://www.amazon.co.jp/o/ASIN/4824019168/toyokeizaia-22。"
-    ],
-    "cushion": "客観的な事実や数値データが豊富に含まれています。信頼性の高い情報源として活用できます。",
-    "body": "【報道詳細・本文】\nキッチンをのぞけば、その人の暮らしが見えてくる。 世界を旅する「モカ」の台所は、ときめきでいっぱい。代わり映えのしない毎日に悩む「唯」。土の魅力にとりつかれ、畑仕事に励む「羽美」。亡き父のレシピを受け継ぐ「桜子」。月とスパイスの力を借りて、元気を届ける「ララ」。そして、台所仕事を手放した「あや」――。 境遇も料理との距離感も違う6人の、それぞれの台所の物語。毎日の小さな「好き」が積み重なって、自分らしい暮らしになっていく。「第12回レシピ本大賞」コミック賞に輝いた、サトウユカさんの人気コミックエッセイ。待望のシリーズ第3巻です。漫画『キッチンに住みたい 3』（オーバーラップ／はちみつコミックエッセイ）よりお届けします。 ...マンガを読む(22ページ)\nhttps://www.amazon.co.jp/o/ASIN/4824019168/toyokeizaia-22\n\n【配信日時】2026/12/29 09:00\n【情報ソース】東洋経済オンライン [日] (経済・ビジネス)\n【元記事リンク】https://toyokeizai.net/articles/-/968314?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-  },
-  {
-    "id": 14,
-    "title": "エヌビディアの給与水準が明らかに。法務担当バイスプレジデントは最高1億円超、エンジニアや研究者は6000万円台も",
-    "source": "Business Insider Japan [日] / 経済・ビジネス",
-    "published_at": "2026/12/29 11:30",
-    "link": "https://www.businessinsider.jp/article/603f082f-8a31-49e2-8ae8-7e1a7831cd83/",
-    "r": 172,
-    "g": 116,
-    "b": 209,
-    "is_constructive": false,
-    "sensationalism": 0.0,
-    "grounding": 0.5,
-    "summary": "エヌビディアが高い報酬を払っているのは、エリートエンジニアだけではない。",
-    "summary_3lines": [
-      "【事象の核心】エヌビディアが高い報酬を払っているのは、エリートエンジニアだけではない。",
-      "【要因・経緯】新たに公開された連邦政府への提出書類によると、この半導体大手は、メリーランド州を拠点とする法務担当副社長の基本給として最高66万1250ドル（約1億710万円）を提示していた。",
-      "【結論・具体的効果】アーキテクト：12万4000ドル〜35万6500ドル（約2010万円〜約5780万円） シニア・アーキテクト：16万727ドル〜35万6500ドル（約2600万円〜約5780万円） ソリューション・アーキテクト：13万9235ドル〜35万6500ドル（約2260万円〜約5780万円） ASICエンジニア：11万9184ドル〜36万8000ドル（約1930万円〜約5960万円）。"
-    ],
-    "cushion": "客観的な事実や数値データが豊富に含まれています。信頼性の高い情報源として活用できます。",
-    "body": "【報道詳細・本文】\nエヌビディアが高い報酬を払っているのは、エリートエンジニアだけではない。\n新たに公開された連邦政府への提出書類によると、この半導体大手は、メリーランド州を拠点とする法務担当副社長の基本給として最高66万1250ドル（約1億710万円）を提示していた。書類からは、社内の主要な職種の基本給が明らかになった。\n米労働省は、2026会計年度（2025年10月〜2026年9月）の後半に、エヌビディアからのH-1Bビザ申請を1800件近く認証した。前半の約1200件から増えており、ドナルド・トランプ大統領の政権が雇用主に新たな手数料や手続き上のハードルを課すなかでの増加だ。\nこの提出書類は、エヌビディアが主要な職種にどれだけ支払っているかを知る手がかりになるが、最終的に米移民当局が承認したビザの数や、同社が実際に採用した人数を示すものではない。\n書類によると、エヌビディアのソフトウェアエンジニアやAI研究者は、40万ドル（約6480万円）を超える基本給を得られる。顧客と接する職種も高収入になり得る。\nグローバル・アカウントマネジャーの基本給は最高43万1250ドル（約6990万円）、シニア・セールス・ディレクターは最高50万250ドル（約8100万円）だ。\nこれに加えて、エヌビディアの報酬の代名詞となった株式報酬がある。急騰した株価は多くの富裕層を生んだが、同社の株価は2026年11月初め以降、およそ3分の1下落している。\n米労働省の最新のデータは2026年9月までを対象としているため、エヌビディアのジェンスン・フアンCEOをめぐる騒動よりも前のものだ。Business Insiderが以前報じたように、エヌビディアはその後、従業員の士気を高めて人材を引き留めるため、人事評価を前倒しし、特別な株式報酬を付与した。\n会計年度後半のデータから、同社が最も多く募集し、報酬も高い職種の一部につ\n\n【配信日時】2026/12/29 11:30\n【情報ソース】Business Insider Japan [日] (経済・ビジネス)\n【元記事リンク】https://www.businessinsider.jp/article/603f082f-8a31-49e2-8ae8-7e1a7831cd83/"
-  },
-  {
-    "id": 15,
-    "title": "サンタの株式選び：専門家10人が今年のホリデーシーズンに贈りたい株式",
-    "source": "Business Insider Japan [日] / 経済・ビジネス",
-    "published_at": "2026/12/29 11:30",
-    "link": "https://www.businessinsider.jp/article/2612-best-stock-picks-holiday-seaon-ibm-echo-mmm/",
-    "r": 172,
-    "g": 187,
-    "b": 185,
-    "is_constructive": true,
-    "sensationalism": 0.0,
-    "grounding": 0.75,
-    "summary": "サンタの株式選び：専門家10人が今年のホリデーシーズンに贈りたい株式に関し、サンタクロース・ラリー期間が始まった。",
-    "summary_3lines": [
-      "【事象の核心】サンタの株式選び：専門家10人が今年のホリデーシーズンに贈りたい株式に関し、サンタクロース・ラリー期間が始まった。",
-      "【要因・経緯】ウォール街では、年末の数日と年始の数日から成るこの期間に、新年を前向きなムードで迎える流れができることを期待している。",
-      "【結論・具体的効果】ランゴ氏は、ブロードコム（Broadcom）はAI取引の局面における勝者として、エヌビディアを凌駕する可能性が高いという。"
-    ],
-    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
-    "body": "【報道詳細・本文】\nサンタクロース・ラリー期間が始まった。ウォール街では、年末の数日と年始の数日から成るこの期間に、新年を前向きなムードで迎える流れができることを期待している。\n年末が近づくなか、10人の投資のプロに有力な投資候補を聞いた。結果は、大手ハイテク企業から大手消費関連、産業関連銘柄まで幅広かった。\n米国株、サンタクロースラリー初日はそろって上昇。AI株と高金利の不安が残る中、反発は続くのか | Business Insider Japan\n推奨者：ナベリエ・アンド・アソシエイツ、ルイス・ナベリエ\n解説：循環的な資金調達やフアン氏をめぐる懸念が浮上し、2026年は激しい値動きとなったものの、ルイス・ナベリア（Louis Navellier）氏の回答は昨年と変わらなかった。最近は高いボラティリティが同社の重石になっているものの、依然としてエヌビディア（Nvidia）に強気だ。株価は2026年に25%下落したが、それもまた魅力が高まった理由かもしれないと同氏は述べた。\n「現在のバリュエーションは非常に魅力的だ」と言う。「同社は実質的に市場を独占しており、今後数年間は優位性を維持するとみている」\n推奨者：カーネギー・インベストメント・カウンセル、グレッグ・ハルター\n解説：カーネギー（Carnegie）でリサーチディレクターを務めるグレッグ・ハルター（Greg Halter）氏は、株価指数から農産物まで、先物やオプションの市場を運営するCMEグループ（CME Group）を挙げた。S&P 500、Russell 2000、複数のNasdaq指数に関する独占ライセンスを持ち、アメリカの先物契約取引所大手としての成長余地を評価した。\n「健全な利益率に表れた強力な競争優位性によって、CMEは高い投下資本利益率（ROI)を上げることができており、今後も当面はそれを続けられると見込んでいる」と同氏は述\n\n【配信日時】2026/12/29 11:30\n【情報ソース】Business Insider Japan [日] (経済・ビジネス)\n【元記事リンク】https://www.businessinsider.jp/article/2612-best-stock-picks-holiday-seaon-ibm-echo-mmm/"
-  },
-  {
-    "id": 16,
-    "title": "英国の監視機関、銀行ログイン情報をAIエージェントと共有しないよう消費者に警告",
-    "source": "Al Jazeera [中東/カタール] / 国際情勢",
-    "published_at": "2026/12/29 12:57",
-    "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-    "r": 128,
-    "g": 109,
-    "b": 168,
+    "g": 70,
+    "b": 136,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.25,
-    "summary": "xwhatsapp-ストロークコピーリンクアルジャジーラスタッフとロイターによる2026年12月29日公開2026年12月29日イギリスの金融監視機関は、ますます人気が高まっているAIボットに対する監視を強化しているため、銀行のパスワードやログイン情報を人工知能（AI）エージェントと共有しないよう消費者に警告した。",
+    "summary": "｢女ふたりと猫1匹で新居探し｣中古住宅をリノベして手に入れた\"理想の家\"の中身…漫画『女ふたりで暮らすの楽しい』 | ライフ | 東洋経済オンラインに関し、毎日が、終わらないお泊まり会みたいだ。",
     "summary_3lines": [
-      "【事象の核心】xwhatsapp-ストロークコピーリンクアルジャジーラスタッフとロイターによる2026年12月29日公開2026年12月29日イギリスの金融監視機関は、ますます人気が高まっているAIボットに対する監視を強化しているため、銀行のパスワードやログイン情報を人工知能（AI）エージェントと共有しないよう消費者に警告した。",
-      "【要因・経緯】金融行為監視機構（FCA）からの火曜日の警告は、調査対象となった成人の8人に1人が、すべての取引を承認しなくてもAIエージェントに自分に代わって100英国ポンド（約127ドル）の投資を喜んで行うとの調査結果を同機関が発表した後に発せられた。",
-      "【結論・具体的効果】これらには、AI の動作に対する人間による制御が含まれます。潜在的なリスクに関する透明性。それらのリスクを管理するための独立した検証。 AI が善のための力となることを保証します。"
+      "【事象の核心】｢女ふたりと猫1匹で新居探し｣中古住宅をリノベして手に入れた\"理想の家\"の中身…漫画『女ふたりで暮らすの楽しい』 | ライフ | 東洋経済オンラインに関し、毎日が、終わらないお泊まり会みたいだ。",
+      "【要因・経緯】せっかちなたこさんと、おっとりしたたけちゃん。",
+      "【結論・具体的効果】...マンガを読む(12ページ) https://www.amazon.co.jp/o/ASIN/4824017742/toyokeizaia-22/。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【英語原文タイトル】UK watchdog warns consumers against sharing bank logins with AI agents\n\n【報道詳細・本文】\nxwhatsapp-strokecopylinkBy Al Jazeera Staff and ReutersPublished On 29 Dec 202629 Dec 2026The United Kingdom’s financial watchdog has warned consumers not to share banking passwords or login details with artificial intelligence (AI) agents, as it intensifies scrutiny of the increasingly popular AI bots.\nTuesday’s warning from the Financial Conduct Authority (FCA) comes after the body published research showing one in eight adults surveyed would be happy to let an AI agent invest 100 British pounds ($127) on their behalf without approving every trade.\nThis article will be opened in a new browser windowend of listThe FCA last month warned technology and social media companies that they face regulatory action if their AI agents cross the threshold into regulated financial services, such as pr\n\n【配信日時】2026/12/29 12:57\n【情報ソース】Al Jazeera [中東/カタール] (国際情勢)\n【元記事リンク】https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss"
+    "body": "【報道詳細・本文】\n毎日が、終わらないお泊まり会みたいだ。せっかちなたこさんと、おっとりしたたけちゃん。性格は正反対でも、趣味と家へのこだわりはぴったり合う。ふたりの時間が楽しすぎて、とうとうマイホームまで手に入れた。とっておきの家具を探し、夜中のコンビニへ散歩に出かけ、服をシェアする。30歳で初めてのロリータにも挑戦。世間の「普通」に無理に合わせず、自分たちで決めたルールで暮らす。気の合う人と生きていくって、こんなに楽しい。宝箱のようなわが家に詰まった小さな幸せを描く、新しいライフスタイルのコミックエッセイです。漫画『女ふたりで暮らすの楽しい』（オーバーラップ／はちみつコミックエッセイ）よりお届けします。 ...マンガを読む(12ページ)\nhttps://www.amazon.co.jp/o/ASIN/4824017742/toyokeizaia-22/\n\n【配信日時】2026/12/30 09:00\n【情報ソース】東洋経済オンライン [日] (経済・ビジネス)\n【元記事リンク】https://toyokeizai.net/articles/-/968326?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": 14,
+    "title": "サステナ開示で問われる経営者の｢当事者能力｣､投資家がAIで企業を見極める時代に日本企業は何を示すべきか | ビジネス | 東洋経済オンライン",
+    "source": "東洋経済オンライン [日] / 経済・ビジネス",
+    "published_at": "2026/12/30 07:00",
+    "link": "https://toyokeizai.net/articles/-/967109?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+    "r": 172,
+    "g": 174,
+    "b": 209,
+    "is_constructive": true,
+    "sensationalism": 0.0,
+    "grounding": 0.5,
+    "summary": "──サステナビリティ情報の法定開示への移行は、日本の企業情報開示にとってどのような節目となるのでしょうか。",
+    "summary_3lines": [
+      "【事象の核心】──サステナビリティ情報の法定開示への移行は、日本の企業情報開示にとってどのような節目となるのでしょうか。",
+      "【要因・経緯】今回の法定化は「100年ぶりの大改革」だ。",
+      "【結論・具体的効果】数字合わせの「守りのガバナンス」ではなく、成長を目指す「攻めのガバナンス」を示す必要がある。"
+    ],
+    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
+    "body": "【報道詳細・本文】\n──サステナビリティ情報の法定開示への移行は、日本の企業情報開示にとってどのような節目となるのでしょうか。\n今回の法定化は「100年ぶりの大改革」だ。1930年代にアメリカで財務諸表の法定開示制度が作られて以来の転換で、従来の財務情報と並列して「サステナビリティ・ステートメント」を開示する時代に入った。\nノボノルディスク（デンマーク）などヨーロッパの先進企業は、すでにアニュアルレポートで財務とサステナビリティを並列に開示している。財務諸表が過去の実績を中心とするのに対し、サステナビリティ開示は将来の見通しや環境・社会・人的資本など企業の持続可能性に関わる情報を網羅している。\n日本でも2027年3月期から大手企業を皮切りに、統一基準に基づく開示が始まる。データが年々蓄積（アキュムレーション）され、企業の比較分析が急速に進むだろう。30年頃には、サステナビリティ情報は上場企業の評価に不可欠なインフラとなり、サプライチェーンを通じて未上場・中小企業にも波及していくのではないか。\n──開示の「量」が急増するなか、投資家と企業の双方にとって真に価値のある開示とは何でしょうか。\n単に数値を網羅することではない。「自社の事業リスクや将来価値への影響」と、「それに対する経営者の対処能力（当事者能力）」を明確に示す開示が求められる。\n例えば食品・ビール産業なら水資源のリスクがある。具体的なデータを示し、経営陣がどうリスクマネジメントを行っているかを説明することが必要だ。\nヨーロッパやアメリカの機関投資家は、蓄積されていくデータをAIなどで分析し、開示しない企業や対応が遅れた企業を識別している。5年・10年先を見据えてリスクに対処できるか。その「当事者能力」が厳しく評価される時代になっている。\n同じような内容を複数の報告書に載せ、アンケートでも回答している。こうした非効率は改善すべきだ。ダノン\n\n【配信日時】2026/12/30 07:00\n【情報ソース】東洋経済オンライン [日] (経済・ビジネス)\n【元記事リンク】https://toyokeizai.net/articles/-/967109?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": 15,
+    "title": "「顔に平手打ちを食らったようだった」。OpenAI会長ブレット・テイラーのキャリアを変えた、サンドバーグの助言",
+    "source": "Business Insider Japan [日] / 経済・ビジネス",
+    "published_at": "2026/12/30 11:00",
+    "link": "https://www.businessinsider.jp/article/5348dc59-d8ef-41e1-90b6-32ff77ec1672/",
+    "r": 172,
+    "g": 109,
+    "b": 160,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.5,
+    "summary": "OpenAIの取締役会長を務めるブレット・テイラー（Bret Taylor）氏は、シェリル・サンドバーグ（Sheryl Sandberg）氏との会話によって、フェイスブックでの仕事への向き合い方が変わったと話す。",
+    "summary_3lines": [
+      "【事象の核心】OpenAIの取締役会長を務めるブレット・テイラー（Bret Taylor）氏は、シェリル・サンドバーグ（Sheryl Sandberg）氏との会話によって、フェイスブックでの仕事への向き合い方が変わったと話す。",
+      "【要因・経緯】2026年12月27日に公開されたポッドキャスト「デビッド・センラ（David Senra）」のエピソードで、テイラー氏は、職業人としてのアイデンティティを手放したことがキャリアの成長につながったという教訓について語った。",
+      "【結論・具体的効果】あれはおそらく、誰かが私に与えてくれた最高の贈り物です」とテイラー氏は語った。"
+    ],
+    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
+    "body": "【報道詳細・本文】\nOpenAIの取締役会長を務めるブレット・テイラー（Bret Taylor）氏は、シェリル・サンドバーグ（Sheryl Sandberg）氏との会話によって、フェイスブックでの仕事への向き合い方が変わったと話す。\n2026年12月27日に公開されたポッドキャスト「デビッド・センラ（David Senra）」のエピソードで、テイラー氏は、職業人としてのアイデンティティを手放したことがキャリアの成長につながったという教訓について語った。\nテイラー氏は2009年、自身が共同創業したスタートアップのフレンドフィード（FriendFeed）がフェイスブックに買収されたのに伴い、プラットフォーム製品担当ディレクターとしてフェイスブックに入社した。それから1年もたたないうちに、29歳でフェイスブックの最高技術責任者（CTO）に昇進した。\n同氏は「自分のことをテクノロジストだと思っていた」と言うが、新しい役割にはなかなかなじめなかった。\n「自分がその仕事に向いていないとまでは思っていませんでしたが、毎日出社しては『自分の仕事は最高のCTOになることだ』と考えていて、それがどういうことなのか、自分なりのイメージを持っていたのです」と同氏は語った。\nテイラー氏は、当時フェイスブックの最高執行責任者（COO）だったサンドバーグ氏から、「かなり率直なフィードバック」を受けることになったという。\n「それは私に必要な厳しい話し合いでした。彼女は社内のみんなのメンターのような存在だったのです」とテイラー氏は語った。\n「私に起きた変化は、毎日出社して、最高の技術者であることにそれほどこだわらず、ただ『フェイスブックのために、今日自分にできるいちばん重要なことは何か』と考えるようになったことです」と同氏は語った。\nその助言は「文字どおりではないにせよ、事実上、私の顔に平手打ちを食らわせた」と同氏は言う。\n同\n\n【配信日時】2026/12/30 11:00\n【情報ソース】Business Insider Japan [日] (経済・ビジネス)\n【元記事リンク】https://www.businessinsider.jp/article/5348dc59-d8ef-41e1-90b6-32ff77ec1672/"
+  },
+  {
+    "id": 16,
+    "title": "AI時代に需要が高まるサイバーセキュリティ職。年収の中央値は約2110万円、求められる経験と資格は？",
+    "source": "Business Insider Japan [日] / 経済・ビジネス",
+    "published_at": "2026/12/30 10:30",
+    "link": "https://www.businessinsider.jp/article/2612-cybersecurity-jobs-tech-ai-skills-training-salaries-career-paths/",
+    "r": 172,
+    "g": 174,
+    "b": 233,
+    "is_constructive": true,
+    "sensationalism": 0.0,
+    "grounding": 0.75,
+    "summary": "サイバー攻撃のペースについていくのは、ますます難しくなっている。",
+    "summary_3lines": [
+      "【事象の核心】サイバー攻撃のペースについていくのは、ますます難しくなっている。",
+      "【要因・経緯】それは、この分野で高度なスキルを持つ人材への需要だ。",
+      "【結論・具体的効果】企業がシステムの安全確保に奔走しているとはいえ、サイバーセキュリティの分野に入るのは決して簡単ではない。"
+    ],
+    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
+    "body": "【報道詳細・本文】\nサイバー攻撃のペースについていくのは、ますます難しくなっている。数少ない明るい材料。それは、この分野で高度なスキルを持つ人材への需要だ。\n求人サイトのインディード（Indeed）のデータによると、アメリカの求人全体に占めるサイバーセキュリティ関連の求人の割合は、2026年8月から毎月上昇し、11月には過去12カ月で最も高い水準に達した。前年同月比では32％増えている。\nこの業界も自動化と無縁ではないが、脅威が増していることを考えれば、サイバーセキュリティの仕事が一夜にして消えてなくなる心配はない。\n「サイバーセキュリティがなくなることはありません」と、リスク対策企業アポジー・グローバルRMS（Apogee Global RMS）の創業者、M・K・パルモア（M.K. Palmore）氏は言う。\n米労働統計局（BLS）は、多くのサイバーセキュリティ職を含む「情報セキュリティアナリスト」という職種区分の需要が、2025年から2035年にかけて21％増えると推計している。これは「平均を大幅に上回る」伸びだという。\nサイバーセキュリティとIT人材の情報を扱うサイバーSN（CyberSN）がアメリカの求人を分析したところ、最も多い職種名は「セキュリティエンジニア」だった。\nこの分析では、2026年のサイバーセキュリティ関連の求人数は、これまでのところ2025年と比べて全体的に減っていることも報告されている。サイバーSNは、2026年1月から9月までにセキュリティエンジニアの求人を4万件以上数えた。\nこれに続いたのが、開発（Development）・セキュリティ（Security）・運用（Operations）を意味する「DevSecOps」、「サイバーセキュリティ・プライバシー担当の弁護士」、「セキュリティアナリスト」で、この期間にそれぞれ2万4000件を超える求人があった。\nサイバー\n\n【配信日時】2026/12/30 10:30\n【情報ソース】Business Insider Japan [日] (経済・ビジネス)\n【元記事リンク】https://www.businessinsider.jp/article/2612-cybersecurity-jobs-tech-ai-skills-training-salaries-career-paths/"
   },
   {
     "id": 17,
-    "title": "ドイツ西部の建物倒壊で少なくとも２人死亡、数人行方不明",
+    "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
     "source": "Al Jazeera [中東/カタール] / 国際情勢",
-    "published_at": "2026/12/29 12:20",
-    "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
-    "r": 161,
-    "g": 109,
+    "published_at": "2026/12/30 11:19",
+    "link": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+    "r": 195,
+    "g": 103,
     "b": 111,
     "is_constructive": false,
     "sensationalism": 0.45,
     "grounding": 0.25,
-    "summary": "xwhatsapp-ストロークコピーリンクAFP、DPA、ロイター通信掲載日2026年12月29日2026年12月29日ドイツ西部ケルン北のレバークーゼン市で住宅建物が倒壊し、少なくとも2人の死亡が発見され、数人が行方不明となっている。",
+    "summary": "xwhatsapp-strokecopylinkBy Al Jazeera Staff, AFP and ReutersPublished On 30 Dec 202630 Dec 2026Atiku Abubakar, Nigeria’s main opposition presidential candidate,...",
     "summary_3lines": [
-      "【事象の核心】xwhatsapp-ストロークコピーリンクAFP、DPA、ロイター通信掲載日2026年12月29日2026年12月29日ドイツ西部ケルン北のレバークーゼン市で住宅建物が倒壊し、少なくとも2人の死亡が発見され、数人が行方不明となっている。",
-      "【要因・経緯】レバークーゼンのアルケンラート地区にある４階建ての建物が月曜午前３時３３分（日本時間午後２時３３分）に倒壊し、近隣住民数人が爆発したと通報したとビルト紙が報じた。",
-      "【結論・具体的効果】DPAは、調査員が崩壊が外部要因によって引き起こされたのか、それとも技術的欠陥によって引き起こされたのかを調査していると報告した。"
+      "【事象の核心】xwhatsapp-strokecopylinkBy Al Jazeera Staff, AFP and ReutersPublished On 30 Dec 202630 Dec 2026Atiku Abubakar, Nigeria’s main opposition presidential candidate, has pledged to restore fuel subsidies if elected in January。",
+      "【要因・経緯】The African Democratic Congress (ADC) candidate first made the promise on December 8 at the launch of his manifesto and repeated it on Tuesday while campaigning in Kano, a northern city and key opposition stronghold。",
+      "【結論・具体的効果】He told supporters in April that January’s election would be his last, AFP reported。"
     ],
-    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【英語原文タイトル】At least two dead, several missing in western Germany building collapse\n\n【報道詳細・本文】\nxwhatsapp-strokecopylinkBy AFP, DPA and ReutersPublished On 29 Dec 202629 Dec 2026At least two people have been found dead, and several are missing after a residential building collapsed in the city of Leverkusen, north of Cologne in western Germany.\nThe four-storey building in Leverkusen’s Alkenrath district collapsed at 3:33am on Monday (02:33 GMT), with several nearby residents reporting explosions, the Bild daily reported.\nThree people were pulled from the rubble alive and taken to hospital. A fourth person was able to free themselves.\nGerman media said about 15 people lived in the building, and the fire department told the Reuters news agency it believed 16 people were in the building when it collapsed. DPA reported that 10 people remained missing.\nAbout 300 emergency workers were at \n\n【配信日時】2026/12/29 12:20\n【情報ソース】Al Jazeera [中東/カタール] (国際情勢)\n【元記事リンク】https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss"
+    "cushion": "感情的な対立や強い主張が含まれる可能性があります。冷静に複数の視点を比較して読むことをお勧めします。",
+    "body": "【報道詳細・本文】\nxwhatsapp-strokecopylinkBy Al Jazeera Staff, AFP and ReutersPublished On 30 Dec 202630 Dec 2026Atiku Abubakar, Nigeria’s main opposition presidential candidate, has pledged to restore fuel subsidies if elected in January.\nThe African Democratic Congress (ADC) candidate first made the promise on December 8 at the launch of his manifesto and repeated it on Tuesday while campaigning in Kano, a northern city and key opposition stronghold.\n“I will bring back subsidy,” Abubakar said at the manifesto launch, according to the Reuters news agency. “Nigerians cannot afford to live without subsidy.”\nThe January 16 election is set to be a tight three-way contest between Abubakar, President Bola Tinubu and Peter Obi of the Nigeria Democratic Congress.\nSpeaking in Kano, Abubakar also promised to restore\n\n【配信日時】2026/12/30 11:19\n【情報ソース】Al Jazeera [中東/カタール] (国際情勢)\n【元記事リンク】https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss"
   },
   {
     "id": 18,
-    "title": "ハシナ氏の帰国失敗でバングラデシュに対するインドの賭けが試される",
-    "source": "BBC World [英] / 国際情勢",
-    "published_at": "2026/12/29 09:02",
-    "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-    "r": 133,
-    "g": 159,
-    "b": 193,
-    "is_constructive": true,
-    "sensationalism": 0.0,
-    "grounding": 0.5,
-    "summary": "インド特派員公開4時間前インドは再びバングラデシュ問題を抱える。",
-    "summary_3lines": [
-      "【事象の核心】インド特派員公開4時間前インドは再びバングラデシュ問題を抱える。",
-      "【要因・経緯】ダッカとの関係がリセットされる兆しが一時的にあったとき、シェイク・ハシナの劇的な帰国の試みが計画を狂わせる恐れがある。",
-      "【結論・具体的効果】ロンドンSOAS大学の南アジア政治学者アビナシュ・パリワル氏は、ハシナ氏の失敗に終わった帰国を「前例がない」と表現することに対して警告する。"
-    ],
-    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
-    "body": "【英語原文タイトル】Hasina's foiled homecoming tests India's gamble on Bangladesh\n\n【報道詳細・本文】\nIndia correspondentPublished4 hours agoIndia has a Bangladesh problem again.\nJust when there were tentative signs of a reset with Dhaka, Sheikh Hasina&#x27;s dramatic attempt to return home has threatened to derail it.\nThe ousted prime minister failed to cross the border on Monday, but managed to turn what might have been a question of extradition and accountability into a political spectacle - with India, once again, at its centre.\nStanding at the Petrapole border crossing in India, Hasina spoke to reporters twice, demanding: \"Why can I not be allowed to enter my own country?\"\nThe 79-year-old, who fled to India in August 2024 after a student-led uprising ended her 15-year rule, returned to the Indian side after the attempted crossing failed.\nBut she had made her point. Her son, Sajeeb Waz\n\n【配信日時】2026/12/29 09:02\n【情報ソース】BBC World [英] (国際情勢)\n【元記事リンク】https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 19,
-    "title": "トランプ大統領、AIチップの輸出に厳しい制限を設ける法案には署名しないと表明",
-    "source": "BBC World [英] / 国際情勢",
-    "published_at": "2026/12/28 17:29",
-    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+    "source": "Al Jazeera [中東/カタール] / 国際情勢",
+    "published_at": "2026/12/30 10:13",
+    "link": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
     "r": 167,
-    "g": 152,
-    "b": 144,
-    "is_constructive": false,
-    "sensationalism": 0.0,
-    "grounding": 0.5,
-    "summary": "ドナルド・トランプ米大統領は、AIチップの輸出制限を強化する法案には署名しないと述べ、法案は「必要ない」とし、米中関係に「深刻なダメージ」を与えると主張した。",
-    "summary_3lines": [
-      "【事象の核心】ドナルド・トランプ米大統領は、AIチップの輸出制限を強化する法案には署名しないと述べ、法案は「必要ない」とし、米中関係に「深刻なダメージ」を与えると主張した。",
-      "【要因・経緯】同氏は、自身の署名なしでも法案を進めることを許可すると付け加えた。",
-      "【結論・具体的効果】トランプ大統領は、この法案は中国に米国に不利益をもたらす独自の半導体製造能力の加速を促し、米国の労働者に損害を与えると主張した。"
-    ],
-    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【英語原文タイトル】Trump says he will not sign bill that puts tight limits on AI chip exports\n\n【報道詳細・本文】\nUS President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the US-China relationship.\nHe added that he would allow the legislation to move forward without his signature.\nTrump&#x27;s Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December.\nThe Export Controls Modernization Act was passed unanimously by Congress, with lawmakers saying it would help protect national security and the US technology sector.\nThe legislation consolidates five separate bills into one aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered Ameri\n\n【配信日時】2026/12/28 17:29\n【情報ソース】BBC World [英] (国際情勢)\n【元記事リンク】https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 20,
-    "title": "なぜ韓国の学生たちは別の指導者への信頼を失ったのか",
-    "source": "DW News [独] / 国際情勢",
-    "published_at": "2026/12/29 02:38",
-    "link": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-xml-mrss",
-    "r": 195,
-    "g": 159,
-    "b": 160,
-    "is_constructive": true,
-    "sensationalism": 0.45,
-    "grounding": 0.75,
-    "summary": "com/p/5QxNHPrefer DW on Google広告学生たちは、2024年12月に戒厳令を布告した当時の韓国大統領ユン・ソクヨルに対する反乱の主導勢力の1つであり、ユン氏の保守政権に対する全国的な反発に加わり、新政府への交代を要求した。",
-    "summary_3lines": [
-      "【事象の核心】com/p/5QxNHPrefer DW on Google広告学生たちは、2024年12月に戒厳令を布告した当時の韓国大統領ユン・ソクヨルに対する反乱の主導勢力の1つであり、ユン氏の保守政権に対する全国的な反発に加わり、新政府への交代を要求した。",
-      "【要因・経緯】2年後、学生たちはソウルの街頭に戻ってきて、今度はユン氏の後継者であるイ・ジェミョン氏の政策に抗議している。",
-      "【結論・具体的効果】リー氏は、物議を醸している2件の不動産プロジェクトについて虚偽の陳述をした公職選挙法違反で下級裁判所で無罪判決を受けていた。"
-    ],
-    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
-    "body": "【英語原文タイトル】Why South Korea's students have lost faith in another leader\n\n【報道詳細・本文】\nhttps://p.dw.com/p/5QxNHPrefer DW on GoogleAdvertisementStudents were among the leading forces in the uprising against then-South Korean&#160;President Yoon Suk Yeol when he declared martial law in December 2024, joining the nationwide backlash against Yoon's conservative administration and demanding it be replaced by a new government.\nTwo years later, students are back on the streets of Seoul, this time protesting against the policies of Yoon's successor, Lee Jae Myung.\nOn Saturday, at least 5,000 students from 24 universities across South Korea marched on the National Assembly in central Seoul, protesting against Parliament's recent impeachment of Supreme Court Chief Justice Jo Hee De.\nOn Sunday, around 2,000 middle and high school students braved sub-zero temperatures in the South Korea\n\n【配信日時】2026/12/29 02:38\n【情報ソース】DW News [独] (国際情勢)\n【元記事リンク】https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-xml-mrss"
-  },
-  {
-    "id": 21,
-    "title": "なぜキューバ経済は崩壊しているのか",
-    "source": "DW News [独] / 国際情勢",
-    "published_at": "2026/12/29 01:33",
-    "link": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-xml-mrss",
-    "r": 195,
-    "g": 223,
-    "b": 87,
-    "is_constructive": true,
-    "sensationalism": 0.45,
-    "grounding": 0.5,
-    "summary": "com/p/5QwdkGoogle で DW を優先広告キューバの経済は現在どれほど悪いか。",
-    "summary_3lines": [
-      "【事象の核心】com/p/5QwdkGoogle で DW を優先広告キューバの経済は現在どれほど悪いか。",
-      "【要因・経緯】ここ数十年で最悪の危機に陥っているキューバ経済は、ドナルド・トランプ大統領が米国の安全保障に脅威をもたらすハバナの無人機施設を米軍が爆撃した後、さらなる悲惨な状況に直面している。",
-      "【結論・具体的効果】キューバ国民は何年にもわたって計画停電に耐えてきたが、過去 12 か月でさらに悪化した。"
-    ],
-    "cushion": "感情的な対立や強い主張が含まれる可能性があります。冷静に複数の視点を比較して読むことをお勧めします。",
-    "body": "【英語原文タイトル】Why Cuba's economy is collapsing\n\n【報道詳細・本文】\nhttps://p.dw.com/p/5QwdkPrefer DW on GoogleAdvertisementHow bad is Cuba's economy right now? Cuba's economy, which is&#160;in its worst crisis in decades, faces more misery after the United States military bombed what President Donald Trump said was a drone facility in Havana&#160;that posed&#160;a threat to US security.\nThe strike comes&#160;on top of a yearlong US fuel blockade of&#160;the Caribbean island. It deals a fresh blow to&#160;a communist country already mired in years of shortages of food and medicine, rolling blackouts and soaring inflation.\nCuban Economy Minister Joaquin Alonso Vazquez told parliament earlier this month that the government expects the economy to shrink by 12% this year.\nFor many years, Cuba relied on subsidized oil from Venezuela, which supplied about a thir\n\n【配信日時】2026/12/29 01:33\n【情報ソース】DW News [独] (国際情勢)\n【元記事リンク】https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-xml-mrss"
-  },
-  {
-    "id": 22,
-    "title": "ライブ：国連安全保障理事会、米国のキューバ攻撃に関する緊急会合を開催",
-    "source": "France 24 [仏] / 国際情勢",
-    "published_at": "2026/12/29 11:48",
-    "link": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
-    "r": 133,
-    "g": 109,
+    "g": 103,
     "b": 120,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.25,
-    "summary": "ロシア国連代表部は、ドナルド・トランプ大統領の命令による米国のキューバ攻撃を巡る緊急国連安全保障理事会が火曜日午前に開催されると発表した。",
+    "summary": "xwhatsapp-strokecopylinkBy Al Jazeera Staff and ReutersPublished On 30 Dec 202630 Dec 2026The United States has announced the arrest of a Venezuelan businessman...",
     "summary_3lines": [
-      "【事象の核心】ロシア国連代表部は、ドナルド・トランプ大統領の命令による米国のキューバ攻撃を巡る緊急国連安全保障理事会が火曜日午前に開催されると発表した。",
-      "【要因・経緯】世界中の都市で抗議活動が起きており、世界の指導者らはトランプ大統領に対し、今後の島国への攻撃を避けるよう要請した。",
-      "【結論・具体的効果】最新の更新情報についてはライブブログをフォローしてください。"
+      "【事象の核心】xwhatsapp-strokecopylinkBy Al Jazeera Staff and ReutersPublished On 30 Dec 202630 Dec 2026The United States has announced the arrest of a Venezuelan businessman with alleged links to the South American country’s former President Nicolas Maduro。",
+      "【要因・経緯】The Department of Justice said in a statement on Tuesday that 38-year-old Walid Badih El Hage made his initial appearance in federal court in Miami, Florida, to face charges related to money laundering。",
+      "【結論・具体的効果】In August, Trump also announced the US had secured “majority control” of more than 65 billion barrels of proven oil reserves in Venezuela。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【英語原文タイトル】Live: UN Security Council to hold emergency meeting on US strikes on Cuba\n\n【報道詳細・本文】\nAn emergency UN Security Council meeting over the US strikes on Cuba ordered by President Donald Trump will take place on Tuesday morning, the Russian Mission to the United Nations said. World leaders have urged Trump to avoid future strikes on the island nation, with protests taking place in cities across the globe. Follow our liveblog for the latest updates.\n\n【配信日時】2026/12/29 11:48\n【情報ソース】France 24 [仏] (国際情勢)\n【元記事リンク】https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+    "body": "【報道詳細・本文】\nxwhatsapp-strokecopylinkBy Al Jazeera Staff and ReutersPublished On 30 Dec 202630 Dec 2026The United States has announced the arrest of a Venezuelan businessman with alleged links to the South American country’s former President Nicolas Maduro.\nThe Department of Justice said in a statement on Tuesday that 38-year-old Walid Badih El Hage made his initial appearance in federal court in Miami, Florida, to face charges related to money laundering.\nIn the government’s indictment, prosecutors accuse El Hage of having “planned and executed” a scheme to “skim hundreds of millions of dollars” from a Venezuelan welfare programme called the Local Committees for Supply and Production (CLAP), which distributes food.\n“The conspirators paid bribes to Venezuelan public officials and were awarded lucrative\n\n【配信日時】2026/12/30 10:13\n【情報ソース】Al Jazeera [中東/カタール] (国際情勢)\n【元記事リンク】https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss"
+  },
+  {
+    "id": 19,
+    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "source": "BBC World [英] / 国際情勢",
+    "published_at": "2026/12/30 10:21",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "r": 167,
+    "g": 141,
+    "b": 144,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.5,
+    "summary": "The US has insisted that Cuba poses a \"growing offensive military threat\" after facing fierce criticism at the United Nations from world powers, which urged it ...",
+    "summary_3lines": [
+      "【事象の核心】The US has insisted that Cuba poses a \"growing offensive military threat\" after facing fierce criticism at the United Nations from world powers, which urged it to hold off from further strikes against the Caribbean nation。",
+      "【要因・経緯】Russia told an emergency UN Security Council meeting there \"can be no justification\" for what it called an \"entirely unprovoked and unlawful\" strike on a Havana shipyard on Monday。",
+      "【結論・具体的効果】Could have been Iran,\" he said。"
+    ],
+    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
+    "body": "【報道詳細・本文】\nThe US has insisted that Cuba poses a \"growing offensive military threat\" after facing fierce criticism at the United Nations from world powers, which urged it to hold off from further strikes against the Caribbean nation.\nRussia told an emergency UN Security Council meeting there \"can be no justification\" for what it called an \"entirely unprovoked and unlawful\" strike on a Havana shipyard on Monday.\nChina also condemned the attack, saying Cuba had just cause to safeguard its independence.\nBut US envoy Mike Waltz said the strikes were intended to protect US territory and international shipping lanes and that it would not allow Cuba to develop \"one-way suicide drones...right off our shores\".\nTrump said Cuba&#x27;s drones and weapons were a threat - what do analysts believe?\nPublished23 hour\n\n【配信日時】2026/12/30 10:21\n【情報ソース】BBC World [英] (国際情勢)\n【元記事リンク】https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 20,
+    "title": "Cuba backlash puts distance between US and European allies",
+    "source": "BBC World [英] / 国際情勢",
+    "published_at": "2026/12/30 10:33",
+    "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+    "r": 167,
+    "g": 103,
+    "b": 120,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.25,
+    "summary": "Cuba backlash at UN meeting puts distance between US and European alliesAt an emergency meeting at the United Nations Security Council, Donald Trump faced backl...",
+    "summary_3lines": [
+      "【事象の核心】Cuba backlash at UN meeting puts distance between US and European alliesAt an emergency meeting at the United Nations Security Council, Donald Trump faced backlash by its allies and others, over US strikes on Cuba。",
+      "【要因・経緯】Russia and China, who called the meeting, both condemned the attack, saying the US had violated international law, and the strikes were a flagrant violation。",
+      "【結論・具体的効果】The BBC&#x27;s Tom Bateman explains why the backlash on display at the UN meeting is putting distance between US and its European allies。"
+    ],
+    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
+    "body": "【報道詳細・本文】\nCuba backlash at UN meeting puts distance between US and European alliesAt an emergency meeting at the United Nations Security Council, Donald Trump faced backlash by its allies and others, over US strikes on Cuba.\nRussia and China, who called the meeting, both condemned the attack, saying the US had violated international law, and the strikes were a flagrant violation.\nRepresentatives from the UK and France were also critical, echoing Andy Burnham and Emmanuel Macron&#x27;s position on the strikes.\nUS envoy Mike Waltz said the strikes were necessary and intended to protect US territory and international shipping lanes.\nThe BBC&#x27;s Tom Bateman explains why the backlash on display at the UN meeting is putting distance between US and its European allies.\n\n【配信日時】2026/12/30 10:33\n【情報ソース】BBC World [英] (国際情勢)\n【元記事リンク】https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 21,
+    "title": "By attacking Cuba, what is Trump trying to achieve?",
+    "source": "DW News [独] / 国際情勢",
+    "published_at": "2026/12/30 06:04",
+    "link": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-xml-mrss",
+    "r": 195,
+    "g": 206,
+    "b": 87,
+    "is_constructive": true,
+    "sensationalism": 0.45,
+    "grounding": 0.5,
+    "summary": "com/p/5QzoOPrefer DW on GoogleAdvertisementThe US attack on Cuba marks a turning point in relations between Washington and Havana, from economic to military pre...",
+    "summary_3lines": [
+      "【事象の核心】com/p/5QzoOPrefer DW on GoogleAdvertisementThe US attack on Cuba marks a turning point in relations between Washington and Havana, from economic to military pressure。",
+      "【要因・経緯】But what is US President&#160;Donald Trump actually seeking to achieve。",
+      "【結論・具体的効果】To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video。"
+    ],
+    "cushion": "感情的な対立や強い主張が含まれる可能性があります。冷静に複数の視点を比較して読むことをお勧めします。",
+    "body": "【報道詳細・本文】\nhttps://p.dw.com/p/5QzoOPrefer DW on GoogleAdvertisementThe US attack on Cuba marks a turning point in relations between Washington and Havana, from economic to military pressure. But what is US President&#160;Donald Trump actually seeking to achieve?\nDoes Trump&#160;want to eliminate what his administration sees as a direct threat to the security of the United States, to extract political concessions, or to topple the Cuban regime entirely?\nThe US president has stated that military installations and drone production facilities in the port of Havana were destroyed in the attack. Washington has declared its mission accomplished, but has warned of further attacks if Cuba retaliates.\n\"The military strike is a continuation of the previous, economic strategy for bringing about regime change in \n\n【配信日時】2026/12/30 06:04\n【情報ソース】DW News [独] (国際情勢)\n【元記事リンク】https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-xml-mrss"
+  },
+  {
+    "id": 22,
+    "title": "After sweeping victories, Serbia's Student List must now get to work",
+    "source": "DW News [独] / 国際情勢",
+    "published_at": "2026/12/30 05:04",
+    "link": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-world-4025-xml-mrss",
+    "r": 133,
+    "g": 141,
+    "b": 168,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.75,
+    "summary": "com/p/5R09YPrefer DW on GoogleAdvertisementFor many in Serbia, the outcome of Sunday's presidential election was a foregone conclusion。",
+    "summary_3lines": [
+      "【事象の核心】com/p/5R09YPrefer DW on GoogleAdvertisementFor many in Serbia, the outcome of Sunday's presidential election was a foregone conclusion。",
+      "【要因・経緯】The only question was how many Serbians would actually go out and vote。",
+      "【結論・具体的効果】Serbia's student-led movement ends Vucic eraTo view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video。"
+    ],
+    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
+    "body": "【報道詳細・本文】\nhttps://p.dw.com/p/5R09YPrefer DW on GoogleAdvertisementFor many in Serbia, the outcome of Sunday's presidential election was a foregone conclusion. The only question was how many Serbians would actually go out and vote. In the end, voter turnout was historically low at around a third of the electorate.\nThe undisputed favorite was the Student List candidate, Radomir Saicic, a 65-year-old professor of organic chemistry&#160;and member of the Serbian Academy of Sciences and Arts. Only two other candidates were on the ballot, and neither was considered to have much of a chance. When all the votes were counted, Saicic won about 85% of the vote.\nIn his victory speech, the future head of state congratulated the people, and sent a signal to the international community when he stated that Serbia w\n\n【配信日時】2026/12/30 05:04\n【情報ソース】DW News [独] (国際情勢)\n【元記事リンク】https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-world-4025-xml-mrss"
   },
   {
     "id": 23,
-    "title": "ブラジル、カナダ、メキシコは米国に対し、キューバへのさらなる攻撃を中止するよう要請",
+    "title": "Opponents of Congo President released from 20 year prison sentence",
     "source": "France 24 [仏] / 国際情勢",
-    "published_at": "2026/12/29 11:25",
-    "link": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba",
+    "published_at": "2026/12/30 11:12",
+    "link": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
     "r": 133,
+    "g": 103,
+    "b": 120,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.25,
+    "summary": "Opponents of Congo President released from 20 year prison sentence。",
+    "summary_3lines": [
+      "【事象の核心】Opponents of Congo President released from 20 year prison sentence。",
+      "【要因・経緯】Two leading opponents of Republic of Congo President Denis Sassou Nguesso were released from prison on Tuesday after serving years behind bars, their lawyer said。",
+      "【結論・具体的効果】Former general Jean-Marie Michel Mokoko and opposition figure André Okombi Salissa were each sentenced to 20 years in prison。"
+    ],
+    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
+    "body": "【報道詳細・本文】\nTwo leading opponents of Republic of Congo President Denis Sassou Nguesso were released from prison on Tuesday after serving years behind bars, their lawyer said. Former general Jean-Marie Michel Mokoko and opposition figure André Okombi Salissa were each sentenced to 20 years in prison.\n\n【配信日時】2026/12/30 11:12\n【情報ソース】France 24 [仏] (国際情勢)\n【元記事リンク】https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence"
+  },
+  {
+    "id": 24,
+    "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+    "source": "France 24 [仏] / 国際情勢",
+    "published_at": "2026/12/30 09:59",
+    "link": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+    "r": 167,
     "g": 45,
     "b": 120,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.25,
-    "summary": "ブラジル、カナダ、メキシコは米国に対し、キューバへのさらなる攻撃を中止するよう要請。",
+    "summary": "Russian missile attack hits Kyiv hours before New Year ceasefire。",
     "summary_3lines": [
-      "【事象の核心】ブラジル、カナダ、メキシコは米国に対し、キューバへのさらなる攻撃を中止するよう要請。",
-      "【要因・経緯】ブラジル、カナダ、メキシコは月曜日、ドナルド・トランプ大統領がハバナの海軍造船所への攻撃を発表したことを受けて、キューバに対するさらなる軍事行動を避けるよう米国に呼び掛け、米国に対しキューバの主権を尊重し外交を推進するよう求めた。",
-      "【結論・具体的効果】France 24 [仏]の現地報道によると、関係機関や国際社会への波及が注視されています。"
+      "【事象の核心】Russian missile attack hits Kyiv hours before New Year ceasefire。",
+      "【要因・経緯】Russian missiles struck Kyiv early Wednesday, hours before a US-brokered 48-hour New Year ceasefire was due to begin, after Ukrainian President Volodymyr Zelensky warned Moscow was preparing a major assault。",
+      "【結論・具体的効果】The attacks came as Russian strikes continued to cripple Ukraine's power and heating infrastructure。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【英語原文タイトル】Brazil, Canada and Mexico urge US to halt further strikes on Cuba\n\n【報道詳細・本文】\nBrazil, Canada and Mexico called on the United States on Monday to avoid further military action against Cuba, urging Washington to respect the island's sovereignty and pursue diplomacy after President Donald Trump announced a strike on a Havana naval shipyard.\n\n【配信日時】2026/12/29 11:25\n【情報ソース】France 24 [仏] (国際情勢)\n【元記事リンク】https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba"
-  },
-  {
-    "id": 24,
-    "title": "トランプ氏、キューバ攻撃は「第1段階」で「終わりではない」 記者会見で説明",
-    "source": "BBC News 日本語版 [英] / 政治・社会",
-    "published_at": "2026/12/29 02:14",
-    "link": "https://www.bbc.com/japanese/articles/cwzddl9412jvo?at_medium=RSS&at_campaign=rss",
-    "r": 152,
-    "g": 102,
-    "b": 128,
-    "is_constructive": false,
-    "sensationalism": 0.0,
-    "grounding": 0.5,
-    "summary": "アメリカのドナルド・トランプ大統領は28日朝、滞在中の米フロリダ州で記者会見を開き、キューバへの攻撃について説明した。",
-    "summary_3lines": [
-      "【事象の核心】アメリカのドナルド・トランプ大統領は28日朝、滞在中の米フロリダ州で記者会見を開き、キューバへの攻撃について説明した。",
-      "【要因・経緯】キューバについて、「私たちの敵をかくまい、反米運動をあおっている」と主張し、軍事行動は「ずっと前に他の大統領が実行しておくべきだった」と述べた。",
-      "【結論・具体的効果】軍事上の目的については、キューバのドローン能力の破壊、キューバの米海軍グアンタナモ基地の防衛、米大使館員の避難の準備だったと、ケイン氏は述べた。"
-    ],
-    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\nアメリカのドナルド・トランプ大統領は28日朝、滞在中の米フロリダ州で記者会見を開き、キューバへの攻撃について説明した。キューバについて、「私たちの敵をかくまい、反米運動をあおっている」と主張し、軍事行動は「ずっと前に他の大統領が実行しておくべきだった」と述べた。また、今回の攻撃を「第1段階」だとし、「まだ終わりではない」とした。\nトランプ氏は28日午前9時半過ぎから私邸マール・ア・ラーゴで記者会見を開き、キューバが「（アメリカ国民の）命を脅かす新しい脅威」になっているとし、「アメリカがこれを放置することは許されない」と述べた。\nトランプ氏は、キューバが「航空ドローン、恐ろしいミサイル、無人水中攻撃システムなどの兵器プログラムをひそかに構築、開発、試験してきた」と主張。ドローンを使った戦争がいかに危険で多くの死者を出すか、ウクライナで目の当たりにしたとし、そうした兵器をアメリカに敵対的な政権が米本土の射程圏内で開発することは「まったく容認できない」と述べた。\nまた、魚雷など「信じられないほど洗練された」システムもキューバは開発してきたとし、脅威はアメリカの航路にも及んでいるとした。\nキューバへの攻撃については、すべての兵器が標的に命中し、破壊したとトランプ氏は説明。ハバナ港にあったキューバの攻撃用兵器は完全に破壊したと述べた。\nトランプ氏の会見より先に、ハバナで記者会見したキューバのブルーノ・ロドリゲス・パリージャ外相は、アメリカが攻撃した施設に軍事装備があったのかと記者団に質問されると、ハバナの港湾施設には攻撃用の軍事兵器はなかったと答え、「キューバはいかなる種類の攻撃用軍事装備も開発していないことを、改めて強調したい」と述べていた。\nトランプ氏はキューバに対し、報復こそ最も愚かな行為だと警告。もし報復に踏み切れば「これまで（キューバが）見たことのない武力」で迎え撃つと述べ\n\n【配信日時】2026/12/29 02:14\n【情報ソース】BBC News 日本語版 [英] (政治・社会)\n【元記事リンク】https://www.bbc.com/japanese/articles/cwzddl9412jvo?at_medium=RSS&at_campaign=rss"
+    "body": "【報道詳細・本文】\nRussian missiles struck Kyiv early Wednesday, hours before a US-brokered 48-hour New Year ceasefire was due to begin, after Ukrainian President Volodymyr Zelensky warned Moscow was preparing a major assault. The attacks came as Russian strikes continued to cripple Ukraine's power and heating infrastructure.\n\n【配信日時】2026/12/30 09:59\n【情報ソース】France 24 [仏] (国際情勢)\n【元記事リンク】https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
   },
   {
     "id": 25,
-    "title": "プーチン大統領、ロシアの巡航ミサイルがフィンランド領空に侵入したと認める",
+    "title": "米のキューバ攻撃を中ロが激しく非難、米は反論 国連安保理",
     "source": "BBC News 日本語版 [英] / 政治・社会",
-    "published_at": "2026/12/29 11:52",
-    "link": "https://www.bbc.com/japanese/articles/cmy99dq0px75o?at_medium=RSS&at_campaign=rss",
-    "r": 152,
-    "g": 102,
-    "b": 176,
-    "is_constructive": false,
-    "sensationalism": 0.0,
-    "grounding": 0.5,
-    "summary": "ロシアのウラジーミル・プーチン大統領は28日、23日にフィンランド領空に侵入した巡航ミサイルについて、ロシア側に「責任」があると認めた。",
-    "summary_3lines": [
-      "【事象の核心】ロシアのウラジーミル・プーチン大統領は28日、23日にフィンランド領空に侵入した巡航ミサイルについて、ロシア側に「責任」があると認めた。",
-      "【要因・経緯】プーチン大統領は28日、フィンランドのアレクサンデル・ストゥブ大統領と電話会談し、巡航ミサイルの侵入は「技術的な不具合」によるものだと伝えたのだと、ロシア国営メディアに明らかにした。",
-      "【結論・具体的効果】フィンランドは25日、当該物体が領空に侵入する前にロシアの航空管制から警告を受けていたと明らかにした。"
-    ],
-    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\nロシアのウラジーミル・プーチン大統領は28日、23日にフィンランド領空に侵入した巡航ミサイルについて、ロシア側に「責任」があると認めた。\nプーチン大統領は28日、フィンランドのアレクサンデル・ストゥブ大統領と電話会談し、巡航ミサイルの侵入は「技術的な不具合」によるものだと伝えたのだと、ロシア国営メディアに明らかにした。\nフィンランド空軍は23日、ロシアと接する東部国境を越えて領空に侵入した無人飛行物体を撃墜したと発表。25日には、物体はロシアのKh-101巡航ミサイルだった可能性が高いとしていた。\nこれについてプーチン大統領は28日、ストゥブ大統領との電話会談で「徹底的な調査」を開始すると約束したと、ロシア・メディアに明らかにした。さらに、ロシアは「今後このような事件が再発しないよう、あらゆる手段を講じる」と表明した。\nさらにプーチン氏は電話会談で、ロシア軍機が25日にフィンランド湾上空でフィンランド領空を「3分間」侵犯したことを認め、これも「技術的な問題」だったと、ストゥブ氏に説明したという。\nフィンランド政府は25日の領空侵犯についても、事実関係の調査に着手したと発表していた。\nフィンランド大統領府によると、電話会談はプーチン大統領の発案によるもの。会談でフィンランドは「ロシアに対し、一連の出来事の全容を明らかにすること、そしてロシア当局がフィンランド当局と協力することを要求した」という。\nストゥブ大統領は28日午後の記者会見で、プーチン大統領が「発生した事態について謝罪した」と述べ、ロシアがこのような謝罪をするのは「非常に珍しいことだ」と付け加えた。\nプーチン大統領はロシアのニュースチャンネル「ロシア24」への発言の中で、ストゥブ大統領に対し、ロシアは「今回の事案がいかに深刻なものか」理解していると伝えたと述べた。また、撃墜されたミサイルの詳細についても追認した。\n「\n\n【配信日時】2026/12/29 11:52\n【情報ソース】BBC News 日本語版 [英] (政治・社会)\n【元記事リンク】https://www.bbc.com/japanese/articles/cmy99dq0px75o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 26,
-    "title": "フロリダのキューバ人は米国の攻撃に希望の光を感じて喜ぶ",
-    "source": "NPR News [米] / 政治・社会",
-    "published_at": "2026/12/29 08:12",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-    "r": 186,
-    "g": 237,
-    "b": 176,
-    "is_constructive": true,
-    "sensationalism": 0.0,
-    "grounding": 0.5,
-    "summary": "U の字で身を包む人。",
-    "summary_3lines": [
-      "【事象の核心】U の字で身を包む人。",
-      "【要因・経緯】米国を支持するデモ中のドナルド・トランプ大統領とマルコ・ルビオ国務長官の肖像が描かれた旗。",
-      "【結論・具体的効果】「人々はキューバに何かが起こるのを68年間待ち続けてきた。"
-    ],
-    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
-    "body": "【英語原文タイトル】Cubans in Florida rejoice, see glimmer of hope in US strike\n\n【報道詳細・本文】\nA person wraps himself with a U.S. flag bearing an image of President Donald Trump and Secretary of State Marco Rubio, during a demonstration in support of U.S. military strikes in Cuba, in Miami's Little Havana neighborhood, Monday, Dec. 28, 2026. Rebecca Blackwell/AP hide caption\nMIAMI — Hundreds of Cubans gathered before dawn Monday outside a restaurant and bakery in the streets of Florida's Little Havana, known as the hub of the diaspora in Miami.\nThey were euphoric at the news that President Donald Trump had launched a strike on Cuba to destroy a military facility. Many have been waiting decades for an end to Communist rule on the island.\nCubans and Cuban-Americans carried flags and signs of \"Patria y Vida,\" or \"Homeland and Life,\" the rallying cry for anti-government protests that er\n\n【配信日時】2026/12/29 08:12\n【情報ソース】NPR News [米] (政治・社会)\n【元記事リンク】https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
-  },
-  {
-    "id": 27,
-    "title": "キューバ、米軍攻撃を受け反抗を誓う",
-    "source": "NPR News [米] / 政治・社会",
-    "published_at": "2026/12/29 06:59",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
-    "r": 152,
-    "g": 102,
+    "published_at": "2026/12/30 11:16",
+    "link": "https://www.bbc.com/japanese/articles/c6d992pd583wo?at_medium=RSS&at_campaign=rss",
+    "r": 113,
+    "g": 96,
     "b": 128,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.5,
-    "summary": "キューバ、米軍攻撃を受け反抗を誓う。",
+    "summary": "アメリカがキューバを攻撃したことを受け、国連安全保障理事会は29日、緊急会合を開いた。",
     "summary_3lines": [
-      "【事象の核心】キューバ、米軍攻撃を受け反抗を誓う。",
-      "【要因・経緯】トランプ大統領がキューバの攻撃を破壊するための「精密攻撃」と呼んだもので、軍がキューバ海軍の造船所を攻撃した。",
-      "【結論・具体的効果】キューバは攻撃的な軍事能力や願望を否定している。"
+      "【事象の核心】アメリカがキューバを攻撃したことを受け、国連安全保障理事会は29日、緊急会合を開いた。",
+      "【要因・経緯】攻撃は国際法違反で正当性がないという非難のほか、追加の攻撃を控えるよう求める声が複数の加盟国から相次いだ。",
+      "【結論・具体的効果】あらゆる国家の領土の一体性もしくは政治的独立に対して、武力で威嚇したり、武力を行使することを禁じている」と、事務総長は述べた。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【英語原文タイトル】Cuba vows defiance after U.S. military strikes\n\n【報道詳細・本文】\nThe U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.\n\n【配信日時】2026/12/29 06:59\n【情報ソース】NPR News [米] (政治・社会)\n【元記事リンク】https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes"
+    "body": "【報道詳細・本文】\nアメリカがキューバを攻撃したことを受け、国連安全保障理事会は29日、緊急会合を開いた。攻撃は国際法違反で正当性がないという非難のほか、追加の攻撃を控えるよう求める声が複数の加盟国から相次いだ。これに対してアメリカは、キューバが「増大する攻撃的な軍事的脅威」だと力説した。\nこの日の安保理緊急会合は、キューバの首都ハバナの造船所をアメリカが28日に攻撃した事態を受け、ロシアと中国が要請したもの。ロシアはこの攻撃について、「挑発の何もない違法な」もので、「正当化の余地はない」と述べた。中国も攻撃を非難し、キューバには自国の独立を守る正当な理由があったと述べた。\nこれに対してアメリカのマイク・ウォルツ国連大使は、今回の攻撃はアメリカの領土と国際航路を守るためのものだと主張。キューバがアメリカの「海岸線のすぐ先で（中略）一方通行の自爆ドローン」を開発することを、アメリカは容認しないと強調した。\nドナルド・トランプ大統領は28日、米軍がハバナの造船所に対し「精密攻撃」を行ったと発表し、キューバが同施設でアメリカとその国益を脅かす可能性のある兵器を「秘密裏に製造、開発、試験している」と非難した。\nウォルツ大使は安保理で同様に、新しい証拠を何も示さないまま、キューバが米フロリダ州や商業航路を攻撃できるドローンを製造するための「重要インフラ」を開発していると主張した。\n「一方通行の自爆攻撃ドローンの武器庫が（中略）我が国の海岸線のすぐ先で開発されていい理由など全くない」、「我が国の海岸線のすぐ先に、攻撃的な軍事能力が存在することを、我々は決して容認しない」とウォルツ大使は述べた。\n米大使はさらに、キューバ国民に対し「自分たちの指導者を自ら選ぶ自由を要求」し、カリブ海地域の他の国々と同様の自由を享受するよう呼びかけた。\n「キューバの人々は、今日ここに集まったすべての国の人々と同じ自由を享受する\n\n【配信日時】2026/12/30 11:16\n【情報ソース】BBC News 日本語版 [英] (政治・社会)\n【元記事リンク】https://www.bbc.com/japanese/articles/c6d992pd583wo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 26,
+    "title": "アメリカの対キューバ攻撃、「国際法違反」と国際社会 トランプ氏は「非常に好評」だったと反論",
+    "source": "BBC News 日本語版 [英] / 政治・社会",
+    "published_at": "2026/12/29 13:20",
+    "link": "https://www.bbc.com/japanese/articles/cq5yy0e7p2djo?at_medium=RSS&at_campaign=rss",
+    "r": 113,
+    "g": 161,
+    "b": 128,
+    "is_constructive": true,
+    "sensationalism": 0.0,
+    "grounding": 0.5,
+    "summary": "アメリカによる28日未明の対キューバ「精密攻撃」について、ドナルド・トランプ米大統領はキューバのドローンやミサイルが脅威になっていたと主張し、攻撃を正当化している。",
+    "summary_3lines": [
+      "【事象の核心】アメリカによる28日未明の対キューバ「精密攻撃」について、ドナルド・トランプ米大統領はキューバのドローンやミサイルが脅威になっていたと主張し、攻撃を正当化している。",
+      "【要因・経緯】しかし、国内外からは攻撃への反発が起き、国際社会の多くが「国際法違反」だと非難している。",
+      "【結論・具体的効果】キューバ政権に対し、国民の要求を尊重するよう求める」と続けた。"
+    ],
+    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
+    "body": "【報道詳細・本文】\nアメリカによる28日未明の対キューバ「精密攻撃」について、ドナルド・トランプ米大統領はキューバのドローンやミサイルが脅威になっていたと主張し、攻撃を正当化している。しかし、国内外からは攻撃への反発が起き、国際社会の多くが「国際法違反」だと非難している。こうした非難の声に対しトランプ氏は、キューバ系アメリカ人の間では対キューバ攻撃は「非常に好評」だったと反論した。\nトランプ大統領が記者会見で、対キューバ攻撃について説明したのと同じころ、国連のアントニオ・グテーレス事務総長はコメントを発表した。\nグテーレス氏は28日に記者団に対し、「国際法に違反するこの攻撃を非難する」と述べた。そして、国連憲章は「いかなる国家の領土保全または政治的独立性に対しても、武力による威嚇または武力行使を禁じている」と付け加えた。\nグテーレス氏は同じ声明を、ソーシャルメディアにも投稿した。\n「世界が最も必要としていないのは、いっそうの軍事衝突だ。今後の道筋は、緊張緩和、対話、そして外交でなくてはならない」とし、すべての当事者に自制を呼びかけるとともに、キューバとアメリカの両政府に意見の相違を対話で解決するよう求めた。\n今回の事態を受け、国連安全保障理事会は米東部時間29日午前10時に緊急会合を開く。\nロシアの国連代表部がメッセージアプリ「テレグラム」に投稿した内容によると、この緊急会合はロシアと中国が要請したものという。\n28日の早い段階で、キューバの国連代表部も会合の開催を要請していた。\nフランスのエマニュエル・マクロン大統領は、今回の攻撃は「国際法に違反して実施された」と述べた。フランスは今回の攻撃を「遺憾に思う」と表明し、「国民自身にしか実現できない変革を、軍事介入は決して達成しないことを、私たちは経験から知っているからだ」と説明した。\nドイツ政府は、「軍事介入が国際法に合致することを示す十分な情\n\n【配信日時】2026/12/29 13:20\n【情報ソース】BBC News 日本語版 [英] (政治・社会)\n【元記事リンク】https://www.bbc.com/japanese/articles/cq5yy0e7p2djo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 27,
+    "title": "UN Condemns U.S. Strikes while Miami cheers",
+    "source": "NPR News [米] / 政治・社会",
+    "published_at": "2026/12/30 07:11",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+    "r": 152,
+    "g": 57,
+    "b": 103,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.25,
+    "summary": "UN Condemns U.S. Strikes while Miami cheers。",
+    "summary_3lines": [
+      "【事象の核心】UN Condemns U.S. Strikes while Miami cheers。",
+      "【要因・経緯】International criticism of the U。",
+      "【結論・具体的効果】strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions。"
+    ],
+    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
+    "body": "【報道詳細・本文】\nInternational criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.\n\n【配信日時】2026/12/30 07:11\n【情報ソース】NPR News [米] (政治・社会)\n【元記事リンク】https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
   },
   {
     "id": 28,
-    "title": "「それは決して終わっていない」：植民地主義を永続させたとして旧帝国大国が非難される",
+    "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+    "source": "NPR News [米] / 政治・社会",
+    "published_at": "2026/12/30 07:08",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+    "r": 152,
+    "g": 57,
+    "b": 152,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.25,
+    "summary": "Report says New Jersey organ transplant organization's practices put patients at risk。",
+    "summary_3lines": [
+      "【事象の核心】Report says New Jersey organ transplant organization's practices put patients at risk。",
+      "【要因・経緯】According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions。",
+      "【結論・具体的効果】NPR News [米]の現地報道によると、関係機関や国際社会への波及が注視されています。"
+    ],
+    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
+    "body": "【報道詳細・本文】\nAccording to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.\n\n【配信日時】2026/12/30 07:08\n【情報ソース】NPR News [米] (政治・社会)\n【元記事リンク】https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk"
+  },
+  {
+    "id": 29,
+    "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
     "source": "The Guardian [英] / 政治・社会",
     "published_at": "2026/12/28 22:00",
     "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
     "r": 152,
-    "g": 123,
+    "g": 115,
     "b": 103,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.25,
-    "summary": "新書によると、元植民地主義者は貧しい郡を征服する国際債務制度から恩恵を受け続けており、植民地主義は独立で終わったのではなく、旧帝国大国に利益をもたらし続ける国際債務と経済関係を通じて永続してきたと主張。",
+    "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but ...",
     "summary_3lines": [
-      "【事象の核心】新書によると、元植民地主義者は貧しい郡を征服する国際債務制度から恩恵を受け続けており、植民地主義は独立で終わったのではなく、旧帝国大国に利益をもたらし続ける国際債務と経済関係を通じて永続してきたと主張。",
-      "【要因・経緯】アマル・チャタジーは、「Prisoners of Empire: How Before Colonies Were Setup to Fail」の中で、今日の世界経済と植民地主義との関連性を考察しています。",
-      "【結論・具体的効果】チャタジー氏は、奴隷制度から解放されたフランスに支払いをさせられたハイチは、債務がどのように武器化されたかの「典型的な例」であると述べた。"
+      "【事象の核心】Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book。",
+      "【要因・経緯】In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the links between today’s global economy and colonialism。",
+      "【結論・具体的効果】Chatterjee said Haiti, made to pay France for freeing itself from slavery, was a “classic example” of how debt had been weaponised。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【英語原文タイトル】‘It never ended’: former imperial powers accused of perpetuating colonialism\n\n【報道詳細・本文】\nEx-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues\nColonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book.\nIn Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the links between today’s global economy and colonialism.\nChatterjee, a fellow of the Royal Historical Society, argues that international debt and unequal trading relationships are among the main ways in which the west has maintained economic influence over postcolonial nations.\nThe book comes amid renewed debate about Britain’s colonial legacy. Andy Burnham has indicated he is open to giving a for\n\n【配信日時】2026/12/28 22:00\n【情報ソース】The Guardian [英] (政治・社会)\n【元記事リンク】https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism"
+    "body": "【報道詳細・本文】\nEx-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues\nColonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book.\nIn Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the links between today’s global economy and colonialism.\nChatterjee, a fellow of the Royal Historical Society, argues that international debt and unequal trading relationships are among the main ways in which the west has maintained economic influence over postcolonial nations.\nThe book comes amid renewed debate about Britain’s colonial legacy. Andy Burnham has indicated he is open to giving a for\n\n【配信日時】2026/12/28 22:00\n【情報ソース】The Guardian [英] (政治・社会)\n【元記事リンク】https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism"
   },
   {
-    "id": 29,
-    "title": "「制御されたカオス」: モータースポーツを新たな高みへ引き上げようとする南アフリカのスピナー",
+    "id": 30,
+    "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
     "source": "The Guardian [英] / 政治・社会",
     "published_at": "2026/12/28 14:00",
     "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
     "r": 152,
-    "g": 123,
+    "g": 115,
     "b": 103,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.25,
-    "summary": "スピニングは南アフリカ独特のドリフト方法です。",
+    "summary": "Spinning is a uniquely South African form of drifting。",
     "summary_3lines": [
-      "【事象の核心】スピニングは南アフリカ独特のドリフト方法です。",
-      "【要因・経緯】写真: James Oatway/The Guardian スピニングは、ギャングの追求から家族向けの公式モータースポーツ、そして国際的な注目へと進化した グレードアップした車がグラベルアリーナを走り回るとタイヤが軋み、煙の雲を上げ、観客を細かい黒い粉塵で覆った。",
-      "【結論・具体的効果】コントロールされたカオスが大好きです。"
+      "【事象の核心】Spinning is a uniquely South African form of drifting。",
+      "【要因・経緯】Photograph: James Oatway/The GuardianSpinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust。",
+      "【結論・具体的効果】I love the controlled chaos。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【英語原文タイトル】‘Controlled chaos’: the South African spinners looking to take motorsport to new heights\n\n【報道詳細・本文】\nSpinning is a uniquely South African form of drifting. Photograph: James Oatway/The GuardianSpinning has evolved from gangland pursuit to family-friendly official motorsport and international attention\nTyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger jumped out of a moving vehicle, hyping up the crowd as the car pivoted around them, before diving back into the open doors.\nSpinning is a uniquely South African form of drifting that has evolved from a gangland pursuit into a wildly popular, family-friendly official motorsport. As it starts to attract top sponsors and international attention, its stars want to take the sport to even bigger heights.\nThe vehicle \n\n【配信日時】2026/12/28 14:00\n【情報ソース】The Guardian [英] (政治・社会)\n【元記事リンク】https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport"
-  },
-  {
-    "id": 30,
-    "title": "浅田真央、恩師タラソワ氏を追悼。2人の思い出ショットを添え「これからは私が次の世代へ」と決意語る",
-    "source": "ハフポスト日本版 [日] / 政治・社会",
-    "published_at": "2026/12/29 13:05",
-    "link": "https://www.huffingtonpost.jp/entry/story_jp_6b33156de4b01dd576d7a631",
-    "r": 152,
-    "g": 102,
-    "b": 152,
-    "is_constructive": false,
-    "sensationalism": 0.0,
-    "grounding": 0.75,
-    "summary": "プロフィギュアスケーターの浅田真央さんが12月28日、Instagramを更新。",
-    "summary_3lines": [
-      "【事象の核心】プロフィギュアスケーターの浅田真央さんが12月28日、Instagramを更新。",
-      "【要因・経緯】恩師のタチアナ・タラソワ氏を追悼しました。",
-      "【結論・具体的効果】タラソワ氏は同大会のフリー「鐘」や、2014年のソチ五輪のフリー「ピアノ協奏曲第2番」の振り付けも手がけました。"
-    ],
-    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\nプロフィギュアスケーターの浅田真央さんが12月28日、Instagramを更新。恩師のタチアナ・タラソワ氏を追悼しました。ロシア・フィギュアスケート連盟は27日、タラソワ氏が79歳で亡くなったことを発表しています。\n浅田さんは「タチアナ先生の訃報に、寂しさと悲しみで胸がいっぱいです」とつづり、7枚の写真を公開。\n頬を寄せ合って笑顔を見せる2人や、リンクサイドで手を握り合う姿、オリンピックで抱き合う姿など、現役時代の思い出が収められています。\nタラソワ氏を「厳しくも愛情深く、いつも大きな愛で包み込んでくださった偉大な先生」とし「リンクサイドに先生が立ってくださることが、何より心強かったです」と振り返った浅田さん。\n「本当に、本当にありがとうございました」と感謝を伝え、「先生から教えていただいたことを、これからは私が次の世代へと伝えていきたいです」と決意をつづっています。\n投稿には「真央ちゃんとタラソワ先生の二人三脚の演技を見られて、私は幸せでした！」「素晴らしいプログラムたちは永遠です」「いつも大きな温かいハグでしたね」などの声が寄せられています。\nタラソワ氏はロシア出身のフィギュアスケート指導者で、数多くの五輪金メダリストを育成。日本では荒川静香さんや浅田さんらを指導しました。\n浅田さんは2008年からタラソワ氏に師事し、2010年のバンクーバー五輪で銀メダルを獲得。タラソワ氏は同大会のフリー「鐘」や、2014年のソチ五輪のフリー「ピアノ協奏曲第2番」の振り付けも手がけました。\n\n【配信日時】2026/12/29 13:05\n【情報ソース】ハフポスト日本版 [日] (政治・社会)\n【元記事リンク】https://www.huffingtonpost.jp/entry/story_jp_6b33156de4b01dd576d7a631"
+    "body": "【報道詳細・本文】\nSpinning is a uniquely South African form of drifting. Photograph: James Oatway/The GuardianSpinning has evolved from gangland pursuit to family-friendly official motorsport and international attention\nTyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger jumped out of a moving vehicle, hyping up the crowd as the car pivoted around them, before diving back into the open doors.\nSpinning is a uniquely South African form of drifting that has evolved from a gangland pursuit into a wildly popular, family-friendly official motorsport. As it starts to attract top sponsors and international attention, its stars want to take the sport to even bigger heights.\nThe vehicle \n\n【配信日時】2026/12/28 14:00\n【情報ソース】The Guardian [英] (政治・社会)\n【元記事リンク】https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport"
   },
   {
     "id": 31,
-    "title": "【おせち、今年はこれでいいかも】忙しい年末でも無理なくできる、簡単「手作りおせち」レシピ3選",
+    "title": "キャシー中島、色鮮やかな“フレンドシップキルト”が絵画作品のよう⇒「美しい」「それぞれの色の良さが出てる」と反響",
     "source": "ハフポスト日本版 [日] / 政治・社会",
-    "published_at": "2026/12/29 13:05",
-    "link": "https://www.huffingtonpost.jp/entry/story_jp_6b28cf65e4b0246dde095636",
-    "r": 152,
-    "g": 102,
+    "published_at": "2026/12/30 11:02",
+    "link": "https://www.huffingtonpost.jp/entry/story_jp_6b327c42e4b01dd576d77a4a",
+    "r": 180,
+    "g": 96,
+    "b": 95,
+    "is_constructive": false,
+    "sensationalism": 0.45,
+    "grounding": 0.75,
+    "summary": "タレントのキャシー中島さんが12月28日、Instagramを更新。",
+    "summary_3lines": [
+      "【事象の核心】タレントのキャシー中島さんが12月28日、Instagramを更新。",
+      "【要因・経緯】色鮮やかなフレンドシップキルトの写真を公開しました。",
+      "【結論・具体的効果】トートバッグやポーチ、クッション、タペストリー、シーズンキルトなどを販売しています。"
+    ],
+    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
+    "body": "【報道詳細・本文】\nタレントのキャシー中島さんが12月28日、Instagramを更新。色鮮やかなフレンドシップキルトの写真を公開しました。\n投稿でキャシーさんは「キャシーマム」の忘年会を開催したことを報告。「スタジオの近くにあるレストラン🍽️コシラエで20人ほどが集まってワイワイガヤガヤ！！楽しかった❣️」と感想をつづりました。\nまた、クラスで作っているフレンドシップキルトを投稿。ピンクやブルーなど色とりどりの複雑な柄をしたキルトや、ブルーを基調にエンゼルトランペットと草花が入ったキルトが写っています。\nキャシーさんは「どちらも色合いが素敵💓💓みんなで協力しあって作るキルトは一期一会。縁あって一緒に作ったキルトは世界でたったひとつしかないキルトです♪」とコメントしました。\n投稿にファンからは「一枚の絵画を観てるような感覚になります❣️美しいですね」「世界にひとつだけのキルト✨」「それぞれの色の良さが出ていて素敵ですね❤️」の声が寄せられています。\nフレンドシップキルトは、友人同士がそれぞれ作ったブロックを持ち寄って繋ぎ合わせた友情キルトです。\nキャシーマムはハワイアンキルト作家であるキャシーさんがプロデュースする、ハワイアンキルトをモチーフとしたデザインのブランド。トートバッグやポーチ、クッション、タペストリー、シーズンキルトなどを販売しています。\n\n【配信日時】2026/12/30 11:02\n【情報ソース】ハフポスト日本版 [日] (政治・社会)\n【元記事リンク】https://www.huffingtonpost.jp/entry/story_jp_6b327c42e4b01dd576d77a4a"
+  },
+  {
+    "id": 32,
+    "title": "パリの地下鉄が“蜷川実花仕様”になるとこうなる⇨「日本の駅にも展示して」「パリの地下鉄の雰囲気にぴったり」",
+    "source": "ハフポスト日本版 [日] / 政治・社会",
+    "published_at": "2026/12/30 10:51",
+    "link": "https://www.huffingtonpost.jp/entry/story_jp_6b34472ee4b08ac840967aa7",
+    "r": 113,
+    "g": 96,
     "b": 128,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.5,
-    "summary": "昆布巻き最初にご紹介するのは、お正月のおせちに欠かせない定番料理、「昆布巻き」。",
+    "summary": "写真家で映画監督の蜷川実花さんが12月29日、インスタグラムを更新。",
     "summary_3lines": [
-      "【事象の核心】昆布巻き最初にご紹介するのは、お正月のおせちに欠かせない定番料理、「昆布巻き」。",
-      "【要因・経緯】ニシンを使った王道の味ももちろんおいしいですが、今年は少し趣向を変えて、いつもとは違うアレンジに挑戦してみませんか。",
-      "【結論・具体的効果】ポリポリ食感の「さっぱり浅漬け」レシピ【白菜はとろっとろがウマい】寒い日におすすめの簡単おかずレシピ3選...クリックして全文を読む。"
+      "【事象の核心】写真家で映画監督の蜷川実花さんが12月29日、インスタグラムを更新。",
+      "【要因・経緯】フランス・パリの地下鉄の駅に自身の作品が展示されていることを報告しました。",
+      "【結論・具体的効果】【あわせて読む】片岡愛之助、京都で“激レアなタクシー”に乗車「こんなカードもらえます」⇨「知りませんでした」の声。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\n昆布巻き最初にご紹介するのは、お正月のおせちに欠かせない定番料理、「昆布巻き」。ニシンを使った王道の味ももちろんおいしいですが、今年は少し趣向を変えて、いつもとは違うアレンジに挑戦してみませんか。そこでおすすめしたいのが、サーモンを巻いた昆布巻きです。昆布を水で戻してサーモンを巻き、砂糖、しょうゆ、酢、みりんで煮るだけ。ジューシーなサーモンのうま味が昆布にじっくり染み込み、ひと口食べるたびにコクとうま味が広がり、思わず箸が進みます。サーモンはニシンよりも手に入りやすく、下処理必要なく簡単なので、初めてでも失敗しにくいのが魅力。見た目は華やかでおせちの彩りも良く、味はしっかり本格派なのに、家庭で気軽に作れるのもうれしいポイントです。だて巻き次にご紹介するのは、お正月の定番料理「だて巻き」のレシピ。難しそうに見えて家庭でとても簡単に作れます。はんぺんをつぶし、砂糖、みりん、酒を入れよく混ぜ合わせ、溶き卵を少しずつ加え、なめらかになるまで混ぜ合わせます。あとは卵焼き器で焼いたら巻いて切り分けるだけ。特別な材料や専用の器具は一切不要で、いつものキッチンにあるものでOK。「失敗しそう」「手間がかかりそう」と思っている方ほど驚くはず。手作りならではのやさしい甘さと、出来たてのおいしさは格別で、市販品には戻れなくなるかもしれません。お正月はもちろん、普段のおかずやお弁当にも活躍してくれる、覚えておいて損のない一品です。干し柿入り紅白なます最後にご紹介するのは、冬の味覚、干し柿を使った上品な甘さが魅力の「干し柿入り紅白なます」のレシピです。大根とにんじん、干し柿は千切りにし、塩もみして水気を絞ります。あとは酢、砂糖、塩を和えるだけの簡単調理。干し柿を入れることで酸味がマイルドになり、子どもでも食べやすい味に仕上がりますよ。冷蔵庫で冷やすほど味がなじんでおいしくなる、おせちに欠かせない一品で\n\n【配信日時】2026/12/29 13:05\n【情報ソース】ハフポスト日本版 [日] (政治・社会)\n【元記事リンク】https://www.huffingtonpost.jp/entry/story_jp_6b28cf65e4b0246dde095636"
-  },
-  {
-    "id": 32,
-    "title": "女子ゴルフ小祝さくらが離婚、桂川有人が報告「相手への配慮が足りなかったことを深く反省」 24年オフに結婚【発表全文】",
-    "source": "THE ANSWER [日] / スポーツ",
-    "published_at": "2026/12/29 12:56",
-    "link": "https://the-ans.jp/news/770903/",
-    "r": 45,
-    "g": 159,
-    "b": 55,
-    "is_constructive": false,
-    "sensationalism": 0.45,
-    "grounding": 0.5,
-    "summary": "男子ゴルフの桂川有人（国際スポーツ振興協会）が29日、自身のインスタグラムで離婚を発表した。",
-    "summary_3lines": [
-      "【事象の核心】男子ゴルフの桂川有人（国際スポーツ振興協会）が29日、自身のインスタグラムで離婚を発表した。",
-      "【要因・経緯】今年3月、女子ゴルフの小祝さくら（ニトリ）と結婚していたことが明らかになっていた。",
-      "【結論・具体的効果】', '', （ワコール） '', （W-ANS） '', -->。"
-    ],
-    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\n男子ゴルフの桂川有人（国際スポーツ振興協会）が29日、自身のインスタグラムで離婚を発表した。今年3月、女子ゴルフの小祝さくら（ニトリ）と結婚していたことが明らかになっていた。\n【注目】新生「川崎ブレイブサンダース」が面白い！ 充実のバスケ観戦を約束する“6大トピックス”', （W-ANS） '【注目】下着・ナプキンが透ける不安「私はずっと気にしていた」 ネットで検索しても答えなき女性アスリートの悩み――陸上・佐藤友佳（W-ANS ACADEMYへ）', '【注目】本当にしんどかった重い生理痛 婦人科医に相談、服用し始めたピルが私には合った――サッカー・仲田歩夢選手（W-ANS ACADEMYへ）', '【注目】女性のバストは「激しく揺れている」 競技パフォーマンスに影響する可能性も…研究員が語る運動時の衝撃の大きさ（W-ANS ACADEMYへ）', '【注目】練習中に「横たわったりしたことも」 五十嵐有紗＆田中佑美も苦悩、女子アスリートと月経のリアル（W-ANS ACADEMYへ）', '【注目】重い生理痛で動けず…それでも言えなかった「休みたい」の言葉――五十嵐有紗×田中佑美「月経とコンディショニング」（W-ANS ACADEMYへ）', '【注目】「この体重でも跳べるんだ」 月経異常や骨密度低下を経験、引退後に気づいた数字に縛られない体作り――プロフィギュアスケーター・宮原知子さん（W-ANS ACADEMYへ）', （ABEMA） '【PR】DAZNを半額で視聴可能な学生向け「ABEMA de DAZN 学割プラン」が新登場！', '【PR】日本人選手の活躍を毎節無料で！ABEMAでブンデスリーガ放送中！', （ワコール） '【注目】マラソンには「股関節の安定が不可欠」 青学大・原晋監督も注目、CW-Xタイツはランナーの「武器になる」', （ZONE） '【注目】“\n\n【配信日時】2026/12/29 12:56\n【情報ソース】THE ANSWER [日] (スポーツ)\n【元記事リンク】https://the-ans.jp/news/770903/"
+    "body": "【報道詳細・本文】\n写真家で映画監督の蜷川実花さんが12月29日、インスタグラムを更新。フランス・パリの地下鉄の駅に自身の作品が展示されていることを報告しました。\n蜷川さんは「パリの地下鉄が蜷川実花仕様になってます❤️」とつづり、駅構内の様子を収めた複数の写真を公開。\n赤と青の椅子が並ぶホームの壁面に、鮮やかな赤いリップが印象的な女性の横顔や、モノクロのポートレートなどが大きく展示されている様子が写っています。ピンクや黄色を取り入れた大胆なデザインが目を引き、駅構内がまるでギャラリーのような空間になっています。\n蜷川さんによると、作品は地下鉄側がセレクトしたもので、複数の駅で展示されているといい、「嬉しいな、デザインもカッコよくて🥰」「なかなかない体験なのでアガりました✨」と喜びをつづっています。\nこの投稿には「素敵すぎる🥹 日本の駅にも展示して欲しい〜」「実花さんの写真がパリの地下鉄の雰囲気にぴったりですね」「多くの人が乗り降りする駅なので目に止まる人もたくさんいるでしょうね」「今すぐパリに行きたい…」などの声が寄せられています。\nパリ交通公団（RATP）によると、12月23日から地下鉄や鉄道の18駅で蜷川さんの作品を展示。パリのグラン・パレで開催中の展覧会「Alive with Shadows」との連携企画です。同展は蜷川さんにとってヨーロッパで初となる大規模展覧会で、写真や映像、インスタレーションなどが楽しめます。\n【あわせて読む】片岡愛之助、京都で“激レアなタクシー”に乗車「こんなカードもらえます」⇨「知りませんでした」の声\n\n【配信日時】2026/12/30 10:51\n【情報ソース】ハフポスト日本版 [日] (政治・社会)\n【元記事リンク】https://www.huffingtonpost.jp/entry/story_jp_6b34472ee4b08ac840967aa7"
   },
   {
     "id": 33,
-    "title": "「似てると思ったら御本人」全日本運営にいた23歳女子スケーターが話題 昨季引退「明大同期ですね」住吉と掛け合い",
+    "title": "バド20歳宮崎友花、2年ぶり日本一 高校後輩の17歳松本紗季が左膝負傷で棄権 松本は車椅子で退場【全日本総合選手権】",
     "source": "THE ANSWER [日] / スポーツ",
-    "published_at": "2026/12/29 12:03",
-    "link": "https://the-ans.jp/news/770807/",
+    "published_at": "2026/12/30 11:30",
+    "link": "https://the-ans.jp/news/771193/",
     "r": 45,
-    "g": 159,
+    "g": 148,
     "b": 55,
     "is_constructive": false,
     "sensationalism": 0.45,
     "grounding": 0.5,
-    "summary": "フィギュアスケートの全日本選手権は27日まで、大阪・東和薬品RACTABドームで競技が行われた。",
+    "summary": "バドミントンの全日本総合選手権が30日、京王アリーナTOKYOで行われた。",
     "summary_3lines": [
-      "【事象の核心】フィギュアスケートの全日本選手権は27日まで、大阪・東和薬品RACTABドームで競技が行われた。",
-      "【要因・経緯】この大会を運営の一員としてサポートした女子スケーターがファンの注目を集めた。",
-      "【結論・具体的効果】明大卒業後は海外でのアイスショーに出演していたことをインスタグラムで報告している。"
+      "【事象の核心】バドミントンの全日本総合選手権が30日、京王アリーナTOKYOで行われた。",
+      "【要因・経緯】女子シングルス決勝で、宮崎友花（ACT SAIKYO）が松本紗季（柳井商工高）と対戦。",
+      "【結論・具体的効果】（ABEMA） '', '', （ワコール） '', （W-ANS） '', -->。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\nフィギュアスケートの全日本選手権は27日まで、大阪・東和薬品RACTABドームで競技が行われた。この大会を運営の一員としてサポートした女子スケーターがファンの注目を集めた。\n【注目】新生「川崎ブレイブサンダース」が面白い！ 充実のバスケ観戦を約束する“6大トピックス”', （W-ANS） '【注目】下着・ナプキンが透ける不安「私はずっと気にしていた」 ネットで検索しても答えなき女性アスリートの悩み――陸上・佐藤友佳（W-ANS ACADEMYへ）', '【注目】本当にしんどかった重い生理痛 婦人科医に相談、服用し始めたピルが私には合った――サッカー・仲田歩夢選手（W-ANS ACADEMYへ）', '【注目】女性のバストは「激しく揺れている」 競技パフォーマンスに影響する可能性も…研究員が語る運動時の衝撃の大きさ（W-ANS ACADEMYへ）', '【注目】練習中に「横たわったりしたことも」 五十嵐有紗＆田中佑美も苦悩、女子アスリートと月経のリアル（W-ANS ACADEMYへ）', '【注目】重い生理痛で動けず…それでも言えなかった「休みたい」の言葉――五十嵐有紗×田中佑美「月経とコンディショニング」（W-ANS ACADEMYへ）', '【注目】「この体重でも跳べるんだ」 月経異常や骨密度低下を経験、引退後に気づいた数字に縛られない体作り――プロフィギュアスケーター・宮原知子さん（W-ANS ACADEMYへ）', （ABEMA） '【PR】DAZNを半額で視聴可能な学生向け「ABEMA de DAZN 学割プラン」が新登場！', '【PR】日本人選手の活躍を毎節無料で！ABEMAでブンデスリーガ放送中！', （ワコール） '【注目】マラソンには「股関節の安定が不可欠」 青学大・原晋監督も注目、CW-Xタイツはランナーの「武器になる」', （ZONE） '【注目】“予\n\n【配信日時】2026/12/29 12:03\n【情報ソース】THE ANSWER [日] (スポーツ)\n【元記事リンク】https://the-ans.jp/news/770807/"
+    "body": "【報道詳細・本文】\nバドミントンの全日本総合選手権が30日、京王アリーナTOKYOで行われた。女子シングルス決勝で、宮崎友花（ACT SAIKYO）が松本紗季（柳井商工高）と対戦。第2ゲームに松本が左膝を負傷して棄権となり、宮崎が2年ぶり日本一となった。\n【PR】アベマでNFLを無料生中継！第61回スーパーボウルを含む全9試合をお届け！\n【注目】新生「川崎ブレイブサンダース」が面白い！ 充実のバスケ観戦を約束する“6大トピックス”', （W-ANS） '【注目】下着・ナプキンが透ける不安「私はずっと気にしていた」 ネットで検索しても答えなき女性アスリートの悩み――陸上・佐藤友佳（W-ANS ACADEMYへ）', '【注目】本当にしんどかった重い生理痛 婦人科医に相談、服用し始めたピルが私には合った――サッカー・仲田歩夢選手（W-ANS ACADEMYへ）', '【注目】女性のバストは「激しく揺れている」 競技パフォーマンスに影響する可能性も…研究員が語る運動時の衝撃の大きさ（W-ANS ACADEMYへ）', '【注目】練習中に「横たわったりしたことも」 五十嵐有紗＆田中佑美も苦悩、女子アスリートと月経のリアル（W-ANS ACADEMYへ）', '【注目】重い生理痛で動けず…それでも言えなかった「休みたい」の言葉――五十嵐有紗×田中佑美「月経とコンディショニング」（W-ANS ACADEMYへ）', '【注目】「この体重でも跳べるんだ」 月経異常や骨密度低下を経験、引退後に気づいた数字に縛られない体作り――プロフィギュアスケーター・宮原知子さん（W-ANS ACADEMYへ）', （ABEMA） '【PR】DAZNを半額で視聴可能な学生向け「ABEMA de DAZN 学割プラン」が新登場！', '【PR】日本人選手の活躍を毎節無料で！ABEMAでブンデスリーガ放送中！', （ワコール） \n\n【配信日時】2026/12/30 11:30\n【情報ソース】THE ANSWER [日] (スポーツ)\n【元記事リンク】https://the-ans.jp/news/771193/"
   },
   {
     "id": 34,
-    "title": "プレミア＆セリエAから関心も…バルサは今冬のバルデ放出を望まず、代理人も残留明言",
-    "source": "サッカーキング [日] / スポーツ",
-    "published_at": "2026/12/29 11:56",
-    "link": "https://www.soccer-king.jp/news/world/esp/20261229/2243893.html",
-    "r": 55,
-    "g": 159,
-    "b": 136,
+    "title": "「腹筋の割れ方かっこよすぎ」 K-1ラウンドガール務めた27歳に視線集中 カメラに気づいた直後の仕草「破壊力半端ない」",
+    "source": "THE ANSWER [日] / スポーツ",
+    "published_at": "2026/12/30 11:07",
+    "link": "https://the-ans.jp/news/771232/",
+    "r": 73,
+    "g": 96,
+    "b": 55,
     "is_constructive": false,
-    "sensationalism": 0.0,
-    "grounding": 0.75,
-    "summary": "バルサで出場機会の少ないバルデ [写真]=Getty Images スペイン代表DFアレハンドロ・バルデは、今冬バルセロナに残留する可能性が高いようだ。",
+    "sensationalism": 0.9,
+    "grounding": 0.5,
+    "summary": "立ち技格闘技の「K-1 WORLD MAX 2026」が29日、横浜市で行われた。",
     "summary_3lines": [
-      "【事象の核心】バルサで出場機会の少ないバルデ [写真]=Getty Images スペイン代表DFアレハンドロ・バルデは、今冬バルセロナに残留する可能性が高いようだ。",
-      "【要因・経緯】現在23歳のバルデはバルセロのカンテラ出身で、2021年9月に17歳でトップチームデビューを飾り、翌年にはFIFAワールドカップカタール2022に出場した。",
-      "【結論・具体的効果】【PR】ラ・リーガを楽しむなら「ABEMA de DAZN」。"
+      "【事象の核心】立ち技格闘技の「K-1 WORLD MAX 2026」が29日、横浜市で行われた。",
+      "【要因・経緯】ラウンドガールを務めた27歳女子にファンから「破壊力半端ない」「さすが圧巻のスタイル」と賛辞が止まらない。",
+      "【結論・具体的効果】「ウインクの破壊力 半端ない」「カメラに向けてのウインクがすごく素敵」という声も多かった。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\nバルサで出場機会の少ないバルデ [写真]=Getty Images\nスペイン代表DFアレハンドロ・バルデは、今冬バルセロナに残留する可能性が高いようだ。\n現在23歳のバルデはバルセロのカンテラ出身で、2021年9月に17歳でトップチームデビューを飾り、翌年にはFIFAワールドカップカタール2022に出場した。ここまで公式戦通算177試合出場3ゴール23アシストという成績を残しているが、今シーズンはU－21スペイン代表DFチャビ・エスパールの台頭もあり序列が低下。プレータイムは309分間にとどまり、ラ・リーガでの先発起用は一度もない。\nこうした状況から、今冬の移籍市場でのバルセロナ退団の可能性が囁かれるように。左サイドバック（SB）の戦力拡充を目指すマンチェスター・ユナイテッドやリヴァプールに加え、モナコやナポリからの関心が報じられている。\nしかし、バルデ自身は今冬の移籍を検討していないようだ。スペイン紙『マルカ』によると、同選手の代理人を務めるジョルジュ・メンデス氏は現地時間28日にドバイで開催された『グローブ・サッカー・アワード』に出席した際、「バルデはバルサに残留する。何も新しい動きはない」と明言したようだ。\nまた、クラブ側にも放出の意思がない模様。スペイン紙『ムンド・デポルティーボ』によると、ハンジ・フリック監督は複数のタイトルを争うであろうシーズン終盤で戦力不足に陥ることを回避したいと考えており、バルデの残留を望んでいるとのこと。ジョアン・ラポルタ会長とデコSD（スポーツディレクター）も、そうした指揮官の意向を尊重しているという。\n一方、移籍の可能性が完全に排除されたわけではないようだ。移籍市場に精通するイタリア人ジャーナリストのファブリツィオ・ロマーノ氏は自身のYouTubeチャンネルにて、バルデがより多くの出場機会を求めており、プレミアリーグやセリエAへの移籍の\n\n【配信日時】2026/12/29 11:56\n【情報ソース】サッカーキング [日] (スポーツ)\n【元記事リンク】https://www.soccer-king.jp/news/world/esp/20261229/2243893.html"
+    "body": "【報道詳細・本文】\n立ち技格闘技の「K-1 WORLD MAX 2026」が29日、横浜市で行われた。ラウンドガールを務めた27歳女子にファンから「破壊力半端ない」「さすが圧巻のスタイル」と賛辞が止まらない。\n【PR】アベマでNFLを無料生中継！第61回スーパーボウルを含む全9試合をお届け！\n【注目】新生「川崎ブレイブサンダース」が面白い！ 充実のバスケ観戦を約束する“6大トピックス”', （W-ANS） '【注目】下着・ナプキンが透ける不安「私はずっと気にしていた」 ネットで検索しても答えなき女性アスリートの悩み――陸上・佐藤友佳（W-ANS ACADEMYへ）', '【注目】本当にしんどかった重い生理痛 婦人科医に相談、服用し始めたピルが私には合った――サッカー・仲田歩夢選手（W-ANS ACADEMYへ）', '【注目】女性のバストは「激しく揺れている」 競技パフォーマンスに影響する可能性も…研究員が語る運動時の衝撃の大きさ（W-ANS ACADEMYへ）', '【注目】練習中に「横たわったりしたことも」 五十嵐有紗＆田中佑美も苦悩、女子アスリートと月経のリアル（W-ANS ACADEMYへ）', '【注目】重い生理痛で動けず…それでも言えなかった「休みたい」の言葉――五十嵐有紗×田中佑美「月経とコンディショニング」（W-ANS ACADEMYへ）', '【注目】「この体重でも跳べるんだ」 月経異常や骨密度低下を経験、引退後に気づいた数字に縛られない体作り――プロフィギュアスケーター・宮原知子さん（W-ANS ACADEMYへ）', （ABEMA） '【PR】DAZNを半額で視聴可能な学生向け「ABEMA de DAZN 学割プラン」が新登場！', '【PR】日本人選手の活躍を毎節無料で！ABEMAでブンデスリーガ放送中！', （ワコール） '【注目】マラソンには「股関節の安定が不可欠」\n\n【配信日時】2026/12/30 11:07\n【情報ソース】THE ANSWER [日] (スポーツ)\n【元記事リンク】https://the-ans.jp/news/771232/"
   },
   {
     "id": 35,
-    "title": "シェルキ、1月のマンC退団を検討？ マレスカ監督との関係が冷え込む",
+    "title": "先発出場の田中碧を地元メディアが絶賛「攻守にわたって素晴らしいパフォーマンス」",
     "source": "サッカーキング [日] / スポーツ",
-    "published_at": "2026/12/29 11:37",
-    "link": "https://www.soccer-king.jp/news/world/eng/20261229/2243911.html",
+    "published_at": "2026/12/30 10:47",
+    "link": "https://www.soccer-king.jp/news/world/eng/20261230/2245220.html",
     "r": 55,
-    "g": 230,
+    "g": 148,
     "b": 136,
-    "is_constructive": true,
+    "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.75,
-    "summary": "マンC退団の可能性が浮上したシェルキ [写真]＝Getty Images マンチェスター・シティに所属するフランス代表MFラヤン・シェルキが、1月の移籍市場での退団を検討しているようだ。",
+    "summary": "リーズに所属する日本代表MF田中碧のパフォーマンスに高評価が与えられている。",
     "summary_3lines": [
-      "【事象の核心】マンC退団の可能性が浮上したシェルキ [写真]＝Getty Images マンチェスター・シティに所属するフランス代表MFラヤン・シェルキが、1月の移籍市場での退団を検討しているようだ。",
-      "【要因・経緯】28日、フランス紙『レキップ』が報じた。",
+      "【事象の核心】リーズに所属する日本代表MF田中碧のパフォーマンスに高評価が与えられている。",
+      "【要因・経緯】プレミアリーグ第18節が29日に行われ、リーズはハル・シティと対戦。",
       "【結論・具体的効果】サッカーもエンタメも楽しみたい方にオススメだ。"
     ],
-    "cushion": "【良質な問題提起】データや事実に基づきながら、課題や改善策について掘り下げて報じられています。",
-    "body": "【報道詳細・本文】\nマンC退団の可能性が浮上したシェルキ [写真]＝Getty Images\nマンチェスター・シティに所属するフランス代表MFラヤン・シェルキが、1月の移籍市場での退団を検討しているようだ。28日、フランス紙『レキップ』が報じた。\n現在23歳のシェルキは2025年夏にリヨンからマンチェスター・シティに加入。ここまで公式戦通算80試合に出場し、20ゴール22アシストを記録している。\nしかし、今シーズンからチームの指揮を執るエンツォ・マレスカ監督との関係は良好とは言えないようだ。11月30日のアーセナル戦でシェルキがベンチメンバーから外れた際、マレスカ監督はシェルキの練習に対する「取り組み方が気に入らなかった」と公言。その後、しばらくベンチスタートが続いた後、リーグカップのブラッドフォード戦でシェルキが1ゴール3アシストの活躍を見せた後も、次のように釘を刺していた。\n「ラヤンはほぼ常に良い取り組みをしている。今後、我々の力になってくれることを願っている。繰り返しになるが、どの監督であっても、決断を下すときの目的は常に、選手よりもチームを優先することだ。私の決断はすべて、チームの利益を考えたものだ。今日のラヤンは良かった。だが私の考えでは、毎日高いパフォーマンスを見せなければならない」\n20日のハル・シティ戦では先発に復帰したものの、27日のニューカッスル戦で再びベンチスタートになったことで、シェルキはマレスカ監督が関係改善に特段力を尽くすつもりはないのでは、との懸念を深めた模様。2030年夏まで契約を残す同選手は、残留の考えを翻し、早ければ来年1月に移籍する可能性を検討し始めたとされている。\nしかし、シェルキは同時に、シーズン真っ只中に移籍先を見つけるのが極めて難しいことも理解しているようだ。『Transfermarkt』の推定市場価値は1億1000万ユーロ（約191億円）とされて\n\n【配信日時】2026/12/29 11:37\n【情報ソース】サッカーキング [日] (スポーツ)\n【元記事リンク】https://www.soccer-king.jp/news/world/eng/20261229/2243911.html"
+    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
+    "body": "【報道詳細・本文】\nリーズに所属する日本代表MF田中碧のパフォーマンスに高評価が与えられている。\nプレミアリーグ第18節が29日に行われ、リーズはハル・シティと対戦。5分にドミニク・カルヴァート・ルーウィンがPKを決めて先制すると、37分にはジェームズ・ジャスティンが、40分にはニコ・エルヴェディが追加点をマーク。後半にはアントン・シュタッハの2得点でリードを広げ、5－0で大勝した。\nこの結果、リーズは2試合ぶりの白星を飾り、暫定4位に浮上した。16試合連続で先発に名を連ねた田中は直接得点に関与はしなかったものの、堅実なプレーでチームを支え、3点リードしていた61分にシュタッハとの交代でピッチを後にした。\n試合後、選手採点を発表した地元メディア『リーズ・ライブ』は田中に最高タイとなる「9」点をつけ、「中盤の要としてピッチ中央を完全に掌握。落ち着いたプレーで試合をコントロールし、パスは2本を除いてすべて成功させた」と絶賛している。\nまた、地元メディア『ヨークシャー・イブニング・ポスト』は田中に「8」点をつけ、「中盤で常にボールを要求し、ハル・シティの低い守備ブロックを左右に揺さぶり続けた。プレーのリズムが非常に良く、パス成功率は97%を記録。攻守にわたって素晴らしいパフォーマンスを見せた」と賛辞を送っている。\nさらに、地元メディア『ヨークシャー・ポスト』でも田中には「8」点がつけられ、「パスの精度が極めて高く、後半途中でベンチに下がったことからも、今シーズンにおける彼の重要性の高さがうかがえる」と過密日程の中で先発出場を続けている同選手を称賛している。\nリーズは次節、1月1日にホームでエヴァートンと対戦する。\n【PR】「U-NEXTサッカーパック」でプレミアリーグ全試合＆FAカップ独占配信\n「U-NEXTサッカーパック」は、U-NEXTが提供するサッカーコンテンツに特化したプラン（月額2,600\n\n【配信日時】2026/12/30 10:47\n【情報ソース】サッカーキング [日] (スポーツ)\n【元記事リンク】https://www.soccer-king.jp/news/world/eng/20261230/2245220.html"
   },
   {
     "id": 36,
-    "title": "レッドソックス、元ヤクルトのカラシティー氏を投球コーディネーターに招聘 マイナー全階級の育成担当へ",
-    "source": "ベースボールキング [日] / スポーツ",
-    "published_at": "2026/12/29 12:15",
-    "link": "https://baseballking.jp/ns/748962/",
+    "title": "マンC、スコアレスドローで3連勝ならず…エヴァートンは連敗ストップも8試合未勝利",
+    "source": "サッカーキング [日] / スポーツ",
+    "published_at": "2026/12/30 09:57",
+    "link": "https://www.soccer-king.jp/news/world/eng/20261230/2245143.html",
     "r": 55,
-    "g": 116,
-    "b": 87,
+    "g": 148,
+    "b": 136,
     "is_constructive": false,
     "sensationalism": 0.0,
-    "grounding": 0.25,
-    "summary": "現地時間28日、ボストン・レッドソックスがマット・カラシティー氏（35）を球団傘下の投球コーディネーターとして招聘したと『マスライブ』のクリス・コティーロ記者が報じた。",
+    "grounding": 0.75,
+    "summary": "マンチェスター・シティはエヴァートンと対戦 [写真]=Getty Images プレミアリーグ第18節が29日に行われ、マンチェスター・シティはエヴァートンと対戦した。",
     "summary_3lines": [
-      "【事象の核心】現地時間28日、ボストン・レッドソックスがマット・カラシティー氏（35）を球団傘下の投球コーディネーターとして招聘したと『マスライブ』のクリス・コティーロ記者が報じた。",
-      "【要因・経緯】カラシティー氏は2016年にロッキーズでMLBデビューを飾り、通算53試合に登板。",
-      "【結論・具体的効果】レッドソックスには現役時代の2021年にマイナー契約を結んで以来の所属となり、マイナー全階級に渡って投手の指導・育成に携わるという。"
+      "【事象の核心】マンチェスター・シティはエヴァートンと対戦 [写真]=Getty Images プレミアリーグ第18節が29日に行われ、マンチェスター・シティはエヴァートンと対戦した。",
+      "【要因・経緯】前節の結果、首位アーセナルとの勝ち点差が「4」に縮まった2位マンチェスター・シティは、アウェイで14位エヴァートンと激突。",
+      "【結論・具体的効果】サッカーもエンタメも楽しみたい方にオススメだ。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\n現地時間28日、ボストン・レッドソックスがマット・カラシティー氏（35）を球団傘下の投球コーディネーターとして招聘したと『マスライブ』のクリス・コティーロ記者が報じた。\nカラシティー氏は2016年にロッキーズでMLBデビューを飾り、通算53試合に登板。2018年にヤクルトで7勝を挙げると、翌2019年は米球界に戻ってマリナーズに加入。右肘手術の影響により以降3年間はメジャーから遠ざかったが、2023年に古巣ロッキーズで復帰を果たした。\n2024年に現役を引退し、昨季はマリナーズ傘下、今季はメッツ傘下で投手コーチを歴任。レッドソックスには現役時代の2021年にマイナー契約を結んで以来の所属となり、マイナー全階級に渡って投手の指導・育成に携わるという。\n\n【配信日時】2026/12/29 12:15\n【情報ソース】ベースボールキング [日] (スポーツ)\n【元記事リンク】https://baseballking.jp/ns/748962/"
+    "body": "【報道詳細・本文】\nマンチェスター・シティはエヴァートンと対戦 [写真]=Getty Images\nプレミアリーグ第18節が29日に行われ、マンチェスター・シティはエヴァートンと対戦した。\n前節の結果、首位アーセナルとの勝ち点差が「4」に縮まった2位マンチェスター・シティは、アウェイで14位エヴァートンと激突。前節もミスを犯したGKジャンルイジ・ドンナルンマは今季初めてリーグ戦でスタメンを外れ、GKヘロニモ・ルジが先発に名を連ねた。\n試合は互いに譲らず、最後まで得点が生まれないまま0－0で終了。マンチェスター・シティは今季2試合目の無得点に終わり、3連勝とはならなかった。一方のエヴァートンはリーグ戦の連敗を「3」で止めたが、8試合未勝利（3分け5敗）となった。\n次節、マンチェスター・シティは1月3日にホームでトッテナム・ホットスパーと、エヴァートンはアウェイで1月1日に田中碧が所属するリーズとそれぞれ対戦する。\n【スコア】 エヴァートン 0－0 マンチェスター・シティ\n【PR】「U-NEXTサッカーパック」でプレミアリーグ全試合＆FAカップ独占配信\n「U-NEXTサッカーパック」は、U-NEXTが提供するサッカーコンテンツに特化したプラン（月額2,600円・税込）。\n「プレミアリーグ」を全試合配信するほか、「FAカップ」「ラ・リーガ」「エールディヴィジ」なども視聴可能だ。\n「サッカーパック」単体契約も可能だが、通常の「月額プラン（月額2,189円税込）」の無料トライアル登録＆「サッカーパック」契約がとってもおトク。\n専用ページから無料トライアルに登録すると、サッカーパックの支払いに利用できる1,200ポイント（1,200円相当）が付与されるため、初月はなんと1,400円（税込）で「サッカーパック」と「月額プラン」をダブルで楽しめる！\n月額プランに加入すれば映画・アニメ・ドラマ等が見放題。サッカ\n\n【配信日時】2026/12/30 09:57\n【情報ソース】サッカーキング [日] (スポーツ)\n【元記事リンク】https://www.soccer-king.jp/news/world/eng/20261230/2245143.html"
   },
   {
     "id": 37,
-    "title": "侍ジャパン・井口監督が代表選考で重要視することは？",
+    "title": "DeNA・尾形、新天地で花開く 大矢氏「投手陣を救ってくれた」",
     "source": "ベースボールキング [日] / スポーツ",
-    "published_at": "2026/12/29 11:37",
-    "link": "https://baseballking.jp/ns/748955/",
+    "published_at": "2026/12/30 10:30",
+    "link": "https://baseballking.jp/ns/748975/",
     "r": 55,
-    "g": 159,
-    "b": 160,
+    "g": 148,
+    "b": 111,
     "is_constructive": false,
     "sensationalism": 0.0,
     "grounding": 0.5,
-    "summary": "侍ジャパンの井口資仁監督が27日に配信された日本プロ野球名球会の公式YouTubeチャンネル『名球会チャンネル』に出演し、代表選手の選考で最も重要視することについて言及した。",
+    "summary": "16日にフジテレビONEで放送された『プロ野球ニュース2026 年末大反省会SP』に出演した大矢明彦氏が、DeNA・尾形崇斗について言及した。",
     "summary_3lines": [
-      "【事象の核心】侍ジャパンの井口資仁監督が27日に配信された日本プロ野球名球会の公式YouTubeチャンネル『名球会チャンネル』に出演し、代表選手の選考で最も重要視することについて言及した。",
-      "【要因・経緯】井口監督は「選考で一番で重要にしたのはファーストストライクを振れる選手」と話し、「国際大会って対戦経験がほとんどない選手なので、映像とデータの中からファーストストライクをスイングできる選手を優先的に選んでいこうということで今回選びましたよね」と明かした。",
-      "【結論・具体的効果】「前半、攻撃的にいかないとアジアカップ（アジチャン）は違いますけど、本戦、WBCとかオリンピックといいピッチャーが出てくると、連打が難しいと思うので」と話していた。"
+      "【事象の核心】16日にフジテレビONEで放送された『プロ野球ニュース2026 年末大反省会SP』に出演した大矢明彦氏が、DeNA・尾形崇斗について言及した。",
+      "【要因・経緯】大矢氏は「ソフトバンクからDeNAに来て、先発でという形を少しずつ整えていった。",
+      "【結論・具体的効果】尾形はシーズン途中にトレードでソフトバンクからDeNAに移籍すると、DeNAでは先発の一員として、18試合・87回2/3を投げ、7勝3敗、防御率3.29だった。"
     ],
     "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
-    "body": "【報道詳細・本文】\n侍ジャパンの井口資仁監督が27日に配信された日本プロ野球名球会の公式YouTubeチャンネル『名球会チャンネル』に出演し、代表選手の選考で最も重要視することについて言及した。\n井口監督は「選考で一番で重要にしたのはファーストストライクを振れる選手」と話し、「国際大会って対戦経験がほとんどない選手なので、映像とデータの中からファーストストライクをスイングできる選手を優先的に選んでいこうということで今回選びましたよね」と明かした。\n「前半、攻撃的にいかないとアジアカップ（アジチャン）は違いますけど、本戦、WBCとかオリンピックといいピッチャーが出てくると、連打が難しいと思うので」と話していた。\n\n【配信日時】2026/12/29 11:37\n【情報ソース】ベースボールキング [日] (スポーツ)\n【元記事リンク】https://baseballking.jp/ns/748955/"
+    "body": "【報道詳細・本文】\n16日にフジテレビONEで放送された『プロ野球ニュース2026 年末大反省会SP』に出演した大矢明彦氏が、DeNA・尾形崇斗について言及した。\n大矢氏は「ソフトバンクからDeNAに来て、先発でという形を少しずつ整えていった。レギュラーの山本を出して獲ったピッチャーだったので、風当たりも強かったはずですよね。それでも自分で我慢して先発でよく頑張ってくれて、投手陣を救ってくれたピッチャーだと思いますね」と話した。\n尾形はシーズン途中にトレードでソフトバンクからDeNAに移籍すると、DeNAでは先発の一員として、18試合・87回2/3を投げ、7勝3敗、防御率3.29だった。\n\n【配信日時】2026/12/30 10:30\n【情報ソース】ベースボールキング [日] (スポーツ)\n【元記事リンク】https://baseballking.jp/ns/748975/"
+  },
+  {
+    "id": 38,
+    "title": "ロッテ・佐藤都志也「率は全然上がらなかったんですけど」…「OPSを上げることができた」2年ぶりベストナインを受賞",
+    "source": "ベースボールキング [日] / スポーツ",
+    "published_at": "2026/12/30 09:00",
+    "link": "https://baseballking.jp/ns/748969/",
+    "r": 55,
+    "g": 148,
+    "b": 111,
+    "is_constructive": false,
+    "sensationalism": 0.0,
+    "grounding": 0.5,
+    "summary": "前半戦で一番大事なところでコケていたので、守備にしてもバッティングにしても、スローも前半戦全然刺せていなかったですし、そこが全てかなと」 ロッテの佐藤都志也はシーズン自己最多の18本塁打、盗塁阻止率はリーグ3位の.319をマークしたが、厳しい今年1年の自己評価となった。",
+    "summary_3lines": [
+      "【事象の核心】前半戦で一番大事なところでコケていたので、守備にしてもバッティングにしても、スローも前半戦全然刺せていなかったですし、そこが全てかなと」 ロッテの佐藤都志也はシーズン自己最多の18本塁打、盗塁阻止率はリーグ3位の.319をマークしたが、厳しい今年1年の自己評価となった。",
+      "【要因・経緯】佐藤は24年に打率リーグ4位の.278をマークし、シーズン終了後に行われた『ラグザス presents 第3回WBSCプレミア12』の日本代表の一員として、日の丸を背負い、更なる飛躍が期待された昨季は故障に泣き68試合の出場にとどまった。",
+      "【結論・具体的効果】地元福島での試合ですし応援もたくさんいただいている中、その中で打つことができてすごい良かった」と、瀧中瞭太が投じた初球の137キロフォークを打った瞬間にそれと分かるライトスタンドに先制の第10号2ラン。"
+    ],
+    "cushion": "客観的な事実関係が整理されたニュースです。前提知識として冷静に把握するのに適しています。",
+    "body": "【報道詳細・本文】\n「ダメだったんじゃないですか。前半戦で一番大事なところでコケていたので、守備にしてもバッティングにしても、スローも前半戦全然刺せていなかったですし、そこが全てかなと」\nロッテの佐藤都志也はシーズン自己最多の18本塁打、盗塁阻止率はリーグ3位の.319をマークしたが、厳しい今年1年の自己評価となった。\n佐藤は24年に打率リーグ4位の.278をマークし、シーズン終了後に行われた『ラグザス presents 第3回WBSCプレミア12』の日本代表の一員として、日の丸を背負い、更なる飛躍が期待された昨季は故障に泣き68試合の出場にとどまった。25年10月10日に『左足有痛性三角骨除去術』を行った。\n26年シーズンに向けて、シーズンオフの自主トレは「体を絞ることと、あとはバッティング。バッティングフォームを含めてですけど。キャッチャーはスローイング、ブロッキング、バッティングはフォームの確認とどうやったら強いことを考えてやっていました」と技術向上を図った。\n都城春季キャンプでは、新加入の宮﨑颯とブルペン投球を受けた後、長い時間会話する場面も。「新加入なので、どういうスタイルでやっていくか。スタイルは知っているんですけど、ピッチャーがどういう投球スタイルをしたいか、キャッチャーとして知っとくべき情報なので、そこは話し合い。あとはそれ以外のところで他愛もない会話をしながら、そういうところが大事になってくるので、そこを含めてゲームプランを考えていくときに、自分はこうしていきたいよ、宮崎はこうしていきたいですというキャッチボール、すり合わせをしています」とコミュニケーションをはかった。\n“正捕手復権”へーー「ピッチャーの出来とかも含めてですけど、そこを見て。あとは変なミスをしない。信頼を損ねるようなプレーをしない。ボーンヘッドだったり、やれるところを絶対におろそかにしない。そこはしっかりやり\n\n【配信日時】2026/12/30 09:00\n【情報ソース】ベースボールキング [日] (スポーツ)\n【元記事リンク】https://baseballking.jp/ns/748969/"
   }
 ];
 window.NEWS_DATA = window.NEWS_DATA_TODAY;
 window.NEWS_ARCHIVE = window.NEWS_ARCHIVE || {};
-window.NEWS_ARCHIVE['2026-12-29'] = window.NEWS_DATA_TODAY;
+window.NEWS_ARCHIVE['2026-12-30'] = window.NEWS_DATA_TODAY;
